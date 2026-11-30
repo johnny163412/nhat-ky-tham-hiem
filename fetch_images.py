@@ -45,8 +45,25 @@ with tempfile.TemporaryDirectory() as tmp:
             failed.append(f); print("FAIL", f, e)
         time.sleep(3)  # stay well under upload.wikimedia.org rate limits
 
+# License link for each image, so the credit can link to it (Creative Commons asks for title, author, source, license).
+need = sorted({im["file"] for c in cards for im in pics(c) if "licenseUrl" not in im})
+lic = {}
+for i in range(0, len(need), 40):
+    q = urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata",
+                                "iiextmetadatafilter": "LicenseUrl|LicenseShortName", "titles": "|".join(need[i:i + 40])})
+    d = json.load(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers=UA), timeout=30))
+    norm = {n["to"]: n["from"] for n in d["query"].get("normalized", [])}
+    for p in d["query"]["pages"].values():
+        m = (p.get("imageinfo") or [{}])[0].get("extmetadata", {})
+        url = m.get("LicenseUrl", {}).get("value", "")
+        if not url and m.get("LicenseShortName", {}).get("value", "").lower().startswith(("public domain", "pd")):
+            url = "https://creativecommons.org/publicdomain/mark/1.0/"  # Commons gives no URL for public domain
+        if url: lic[norm.get(p["title"], p["title"])] = url.replace("http://", "https://")
+    time.sleep(1)
+
 for c in cards:  # app.js falls back to Commons for images without "img"
     for im in pics(c):
         if done(name_of(im["file"])): im["img"] = name_of(im["file"])
+        if im["file"] in lic: im["licenseUrl"] = lic[im["file"]]
 json.dump(cards, open("cards.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print(f"{len(files) - len(failed)} copied, failed: {failed}")

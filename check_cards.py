@@ -31,6 +31,36 @@ for c in cards:
         assert all(c["compare"][k].get("file", "").startswith("File:") and c["compare"][k].get("label") and c["compare"][k].get("credit") for k in ("before", "after")), f"{c['id']}: bad compare"
     assert not any(ch in p for p in c["story"] for ch in "—–"), f"{c['id']}: no em/en dashes in story (STYLE.md)"
     assert -90 <= c.get("lat", 999) <= 90 and -180 <= c.get("lng", 999) <= 180, f"{c['id']}: missing or bad lat/lng"
+    # Sources, footnotes and the reading-like-a-historian fields (STYLE.md, "Nguồn và chú thích")
+    re_ = __import__("re")
+    isodate = lambda d: bool(re_.fullmatch(r"\d{4}-\d{2}-\d{2}", d or ""))
+    srcs = c.get("sources", [])
+    for src in srcs:
+        assert src.get("type", "bachkhoa") in ("goc", "nghiencuu", "baochi", "bachkhoa"), f"{c['id']}: bad source type {src}"
+        assert "archive" not in src or (src["archive"].startswith("https://") and isodate(src.get("accessed"))), f"{c['id']}: archive needs accessed date {src}"
+    marks = [int(n) for p in c["story"] for n in re_.findall(r"\[(\d+)\]", p)]
+    assert all(1 <= n <= len(srcs) for n in marks), f"{c['id']}: footnote points past the source list"
+    assert not re_.search(r"\[\d+\]", c["story"][0]) and not any(p.startswith("## ") and "[" in p for p in c["story"]), f"{c['id']}: no footnotes in the opening or headings"
+    words = len(re_.sub(r"\[\d+\]", "", text).split())
+    heads = sum(p.startswith("## ") for p in c["story"])
+    assert words <= 1000 and 3 <= heads <= 5, f"{c['id']}: story must be at most 1,000 words in 3 to 5 sections ({words} words, {heads} sections)"
+    assert not any(ch in p for p in c["story"] for ch in "“”"), f"{c['id']}: use straight quotes"
+    assert not re_.search(r"\b\d{1,2}/\d{1,2}/\d{3,4}\b", text), f"{c['id']}: write dates out (ngày 14 tháng 7 năm 1518)"
+    assert not re_.search(r"theo Wikipedia|Wikipedia (gọi|ghi|tiếng)", text, re_.I), f"{c['id']}: cite the real source, not Wikipedia, in the prose"
+    for k in c.get("claims", []):
+        assert k.get("text") and k.get("status") in ("chac", "truyenthong", "truyenthuyet", "tranhcai"), f"{c['id']}: bad claim {k}"
+    if "primary" in c:
+        assert all(c["primary"].get(k) for k in ("text", "by", "date", "from")) and c["primary"].get("url", "").startswith("https://"), f"{c['id']}: primary needs text, by, date, from, url"
+    for d in c.get("debate", []):
+        assert d.get("view") and d.get("who") and d.get("src", "").startswith("https://"), f"{c['id']}: bad debate entry {d}"
+    for mu in c.get("museum", []):
+        assert mu.get("name") and mu.get("city") and mu.get("url", "").startswith("https://"), f"{c['id']}: bad museum {mu}"
+    assert "updated" not in c or isodate(c["updated"]), f"{c['id']}: updated must be YYYY-MM-DD"
+    assert all(isodate(k.get("date")) and k.get("text") for k in c.get("corrections", [])), f"{c['id']}: corrections need date and text"
+    for im in c.get("images", []) + ([c["compare"]["before"], c["compare"]["after"]] if c.get("compare") else []):
+        assert im.get("auth") in (None, "bansao", "phucdung", "doisau"), f"{c['id']}: bad auth {im.get('auth')}"
+        assert "obj" not in im or "url" not in im["obj"] or im["obj"]["url"].startswith("https://"), f"{c['id']}: bad object url"
+        assert len(im.get("alt", "").split()) <= 20, f"{c['id']}: alt text over 20 words"
 
 if "--links" in sys.argv:
     bad = []

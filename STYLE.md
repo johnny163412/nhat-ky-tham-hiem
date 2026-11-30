@@ -28,10 +28,19 @@ Mẫu chính: [loạt "100 người ảnh hưởng nhất lịch sử" trên Tin
 - Không bịa lời thoại. Chỉ trích lời khi có nguồn, và ghi rõ ai nói.
 - Con số không chắc thì ghi "khoảng" và ghi ai ước tính.
 - Không dùng gạch ngang dài. Dùng dấu phẩy, dấu hai chấm hoặc tách câu.
+- Ngày tháng viết đủ chữ: "ngày 14 tháng 7 năm 1518", không viết "14/7/1518".
+- Dấu ngoặc kép thẳng `"`, không dùng ngoặc cong.
+- Không viết "theo Wikipedia" trong bài. Nêu tên tác giả hoặc sử liệu thật và gắn chú thích.
 
 ## Dữ liệu
 
 - `story`: các đoạn văn. Dòng bắt đầu bằng `## ` là tiêu đề mục. Đoạn đầu tiên luôn là văn xuôi (để có chữ cái lớn đầu bài).
-- `sources`: danh sách `{"label": "...", "url": "..."}`. Chỉ ghi nguồn đã mở được; `check_cards.py --links` sẽ kiểm tra.
-- `images`: 2 đến 4 ảnh từ Wikimedia Commons. Chú thích như bài mẫu: ảnh gì, ở đâu, năm nào, vì sao đáng nhìn (một câu cụ thể, không chỉ "Ảnh minh họa"). `credit` ghi tác giả và giấy phép đúng như trang Commons.
+- `sources`: danh sách `{"label", "url", "type"}`. `type` là `goc` (sử liệu gốc), `nghiencuu` (sách, bài nghiên cứu), `baochi` (báo chí, trang bảo tàng) hoặc `bachkhoa` (Wikipedia và bách khoa). Mỗi bài cần ít nhất 2 nguồn không phải bách khoa. Chỉ ghi nguồn đã mở được; `check_cards.py --links` sẽ kiểm tra. Chạy `python3 pin_sources.py` để thêm `archive` (bản Wikipedia đã đọc hoặc bản lưu Internet Archive) và `accessed`.
+- Chú thích: `[n]` cuối câu, sau dấu chấm, trỏ tới nguồn thứ n. Gắn cho con số, ngày tháng, chi tiết còn tranh cãi, và chỉ khi nguồn đó thật sự nói điều ấy. Không gắn vào đoạn mở đầu, tiêu đề, hay bên trong lời trích.
+- `primary` (nên có): `{text, by, date, from, url}`, đoạn trích 40 đến 150 chữ từ sử liệu gốc. Chỉ dùng bản dịch đã hết bản quyền, hoặc tự dịch từ văn bản gốc và ghi "Bản dịch của Nhật Ký Thám Hiểm".
+- `claims`: 3 đến 5 nhận định chính, mỗi nhận định có `status` là `chac`, `truyenthong`, `truyenthuyet` hoặc `tranhcai`. `verdict` phải khớp với chúng.
+- `debate` (chỉ khi giới sử học thật sự tranh luận): 2 hoặc 3 `{view, who, src}`, trình bày cân bằng.
+- `museum`: nơi xem tận mắt hiện vật hoặc di tích, `{name, city, url}`.
+- `updated`: ngày kiểm tra lần cuối, `YYYY-MM-DD`. Sửa một lỗi sự kiện thì thêm `{date, text}` vào `corrections`, không xóa dấu vết.
+- `images`: 2 đến 4 ảnh từ Wikimedia Commons. Chú thích như bài mẫu: ảnh gì, ở đâu, năm nào, vì sao đáng nhìn (một câu cụ thể, không chỉ "Ảnh minh họa"). `credit` ghi vai trò ("Tranh:", "Ảnh:", "Hiện vật: ...; ảnh: ...", "Bản đồ:"), tác giả và giấy phép đúng như trang Commons. `alt` tả điều nhìn thấy, tối đa 15 chữ, không lặp chú thích. `color: true` khi màu là một phần của hiện vật. `auth` là `bansao`, `phucdung` hoặc `doisau` khi ảnh không phải bản gốc. `obj` ghi tên hiện vật, niên đại, chất liệu, nơi giữ, số hiệu.
 - `verdictNote`: một câu, nói rõ phần nào có thật, phần nào là truyền thuyết.

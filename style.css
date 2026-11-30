@@ -609,3 +609,30 @@ label.chip { display: inline-block; cursor: pointer; }
 .near-list li { margin: .2em 0; }
 .locator figcaption .chip { margin-left: .5em; font-size: .85em; padding: .15em .6em; }
 .locator figcaption .chip[aria-pressed="true"] { background: var(--ink, #3b2414); color: var(--paper, #f4ead5); }
+
+/* v21: footnotes, source types, claims, primary source, debate, museum labels */
+.fn { all: unset; cursor: pointer; vertical-align: super; font: 600 .7em/0 var(--serif); color: var(--kind); padding: 0 1px; }
+.fn::before { content: "[" attr(data-n) "]"; }
+.fn:focus-visible { outline: 2px solid var(--kind); }
+.sources li.lit { background: color-mix(in srgb, var(--ochre) 25%, transparent); transition: background .3s; }
+.src-type, .claim { display: inline-block; font: 600 .72rem/1.5 var(--serif); letter-spacing: .04em; text-transform: uppercase; padding: 0 6px; border: 1px solid currentColor; border-radius: 3px; vertical-align: .1em; }
+.src-type { color: var(--ink-soft); }
+.claims { list-style: none; padding: 0; font: 1.05rem/1.55 var(--serif); }
+.claims li { margin: 0 0 8px; }
+.claim.chac { color: var(--moss); } .claim.truyenthong { color: var(--ochre); } .claim.truyenthuyet { color: var(--rust); } .claim.tranhcai { color: var(--ink-soft); }
+.primary blockquote { margin: 0 0 8px; padding: 16px 20px; border-left: 3px solid var(--kind); background: color-mix(in srgb, var(--paper-2) 70%, transparent); }
+.primary blockquote p { margin: 0 0 8px; font: italic 1.12rem/1.6 var(--serif); }
+.primary cite { font: 1rem var(--hand); color: var(--ink-soft); }
+.primary details, .corrections { font: 1rem/1.5 var(--serif); }
+.primary summary, .corrections summary { cursor: pointer; color: var(--kind); }
+.debate ul, .museums { font: 1.05rem/1.55 var(--serif); padding-left: 20px; }
+.debate li { margin-bottom: 8px; } .debate .who { font: .95rem var(--hand); color: var(--ink-soft); }
+.checked { font: .95rem/1.5 var(--serif); color: var(--ink-soft); }
+.checked .corrections { display: inline; } .checked .corrections[open] { display: block; }
+.fig .zoom { position: relative; }
+.auth { position: absolute; top: 8px; left: 8px; font: 600 .75rem/1.6 var(--serif); letter-spacing: .05em; text-transform: uppercase; padding: 0 7px; background: var(--paper); color: var(--rust); border: 1px solid var(--rust); }
+.obj { display: block; font: .9rem/1.4 var(--serif); color: var(--ink-soft); margin: 2px 0; }
+.sketch.true-color, [data-theme="dark"] .sketch.true-color { filter: none; mix-blend-mode: normal; } /* colour is part of the object */
+.lightbox img { cursor: zoom-in; }
+.lightbox.deep { overflow: auto; }
+.lightbox.deep img { max-width: none; max-height: none; cursor: zoom-out; }

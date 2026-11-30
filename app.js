@@ -1,5 +1,12 @@
 const app = document.getElementById("app");
 const VERDICT = { that: "Đã xác thực", don: "Lời đồn", chuaro: "Chưa rõ" };
+const CLAIM = { chac: "Có bằng chứng", truyenthong: "Chép về sau", truyenthuyet: "Truyền thuyết", tranhcai: "Còn tranh cãi" };
+const SRC_TYPE = { goc: "Sử liệu gốc", nghiencuu: "Nghiên cứu", baochi: "Báo chí, bảo tàng", bachkhoa: "Bách khoa" };
+const dmy = d => { const [y, m, day] = d.split("-").map(Number); return `ngày ${day} tháng ${m} năm ${y}`; };
+const elink = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+// Errors are reported as public GitHub issues, so the reader needs no account here and nothing personal is sent by the page.
+const reportUrl = c => `https://github.com/johnny163412/nhat-ky-tham-hiem/issues/new?${new URLSearchParams({ title: `Báo lỗi: ${c.title}`,
+  body: `Bài: ${location.origin}${location.pathname}#/c/${c.id}\n\nCâu hoặc chi tiết bị sai:\n\nVì sao sai, nguồn nào cho thấy điều đó:\n` })}`;
 let cards = [];
 
 // Stories the reader has opened, kept only in this browser.
@@ -105,9 +112,14 @@ const commons = (f, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/$
 // Copies in img/ (made by fetch_images.py) load faster and do not hit Commons rate limits.
 const pic = (im, small) => im.img ? `img/${im.img}${small ? "-s" : ""}.webp` : commons(im.file, small ? 500 : 960);
 // width/height from Commons (stored in cards.json) reserve the space, so text does not jump when the image arrives.
+// Museum-style label: a replica or a later imagining is said so, and objects get their collection data.
+const AUTH = { bansao: "Bản sao", phucdung: "Phục dựng", doisau: "Hình dung đời sau" };
+const objLabel = o => { const t = [o.what, o.date, o.material, o.where, o.inv && `số hiệu ${o.inv}`].filter(Boolean).map(esc).join(" · ");
+  return t ? `<span class="obj">${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${t}</a>` : t}</span>` : ""; };
+const credit = im => `<a href="https://commons.wikimedia.org/wiki/${encodeURIComponent(im.file)}" target="_blank" rel="noopener">${esc(im.credit)}</a>${im.licenseUrl ? ` (<a href="${esc(im.licenseUrl)}" target="_blank" rel="noopener">giấy phép</a>, đã chuyển sang WebP)` : ""}`;
 const figure = im => `<figure class="fig">
-  <button type="button" class="zoom" data-file="${esc(im.file)}" aria-label="Phóng to ảnh: ${esc(im.caption)}"><span class="mount"><img class="sketch" src="${pic(im)}" alt="${esc(im.caption)}" width="${im.w || ""}" height="${im.h || ""}"${im.w ? ` style="aspect-ratio:${im.w}/${im.h}"` : ""} loading="lazy"></span></button>
-  <figcaption>${esc(im.caption)} <a href="https://commons.wikimedia.org/wiki/${encodeURIComponent(im.file)}" target="_blank" rel="noopener">${esc(im.credit)}</a></figcaption>
+  <button type="button" class="zoom" data-file="${esc(im.file)}" aria-label="Phóng to ảnh: ${esc(im.alt || im.caption)}"><span class="mount"><img class="sketch${im.color ? " true-color" : ""}" src="${pic(im)}" alt="${esc(im.alt || im.caption)}" width="${im.w || ""}" height="${im.h || ""}"${im.w ? ` style="aspect-ratio:${im.w}/${im.h}"` : ""} loading="lazy"></span>${im.auth ? `<span class="auth">${AUTH[im.auth]}</span>` : ""}</button>
+  <figcaption>${esc(im.caption)} ${im.obj ? objLabel(im.obj) : ""} ${credit(im)}</figcaption>
 </figure>`;
 
 const readMins = c => Math.max(1, Math.round(c.story.join(" ").split(/\s+/).length / 200)); // ~200 Vietnamese syllables a minute
@@ -142,13 +154,16 @@ const pullSpot = c => {
 };
 
 // images[0] is the frontispiece above the story; image k sits under section heading k (k >= 1); extras close the story.
+// "[3]" in a story paragraph points to source 3. The number is drawn by CSS, so text helpers and read-aloud never see it.
+const unmark = s => s.replace(/ ?\[\d+\]/g, "");
+const footnotes = h => h.replace(/ ?\[(\d+)\]/g, (_, n) => `<button type="button" class="fn" data-n="${n}" aria-label="Nguồn ${n}"></button>`); // a button, not #src-n: the hash is the router
 function storyBody(c) {
   const imgs = c.images || [], used = new Set(), terms = Object.keys(GLOSS).sort((a, b) => b.length - a.length), at = pullSpot(c);
   const met = new Set(), inked = { n: 0 };
   let h = 0;
   const html = c.story.map((p, i) => {
     const quote = i === at ? `<blockquote class="pull">${esc(c.pull)}</blockquote>` : "";
-    if (!p.startsWith("## ")) return quote + `<p>${i ? inkNumbers(people(gloss(esc(p), terms, used), c.people, met), inked) : esc(p)}</p>`; // keep the drop cap paragraph plain
+    if (!p.startsWith("## ")) return quote + `<p>${i ? inkNumbers(people(gloss(footnotes(esc(p)), terms, used), c.people, met), inked) : esc(unmark(p))}</p>`; // keep the drop cap paragraph plain
     const im = h ? imgs[h] : null; h++;
     const aside = h === 2 && c.fact ? factBox(c) : "";
     return aside + quote + `<div class="divider" aria-hidden="true"><i></i>${glyph(c.kind)}<i></i></div><h2>${esc(p.slice(3))}</h2>${im ? figure(im) : ""}`;
@@ -281,15 +296,26 @@ app.addEventListener("click", e => {
     big.src = commons(z.dataset.file, 1280); // 1280 is a standard Commons thumbnail size; odd sizes get rate-limited
     big.decode().then(() => { if (img.dataset.file === z.dataset.file) img.src = big.src; }).catch(() => {});
     img.alt = small.alt;
-    lightbox.querySelector("p").textContent = z.querySelector("img").alt;
+    lightbox.querySelector("p").textContent = z.closest("figure")?.querySelector("figcaption")?.textContent.trim() || small.alt;
+    lightbox.classList.remove("deep");
     return lightbox.showModal();
   }
+  const fn = e.target.closest(".fn");
+  if (fn) { const li = document.getElementById(`src-${fn.dataset.n}`); li?.scrollIntoView({ behavior: "smooth", block: "center" }); li?.classList.add("lit"); setTimeout(() => li?.classList.remove("lit"), 2000); return; }
   const who = e.target.closest(".person");
   if (who) { openPerson(who); return; }
   const g = e.target.closest(".gloss");
   if (g) { const open = g.getAttribute("aria-expanded") !== "true"; g.setAttribute("aria-expanded", open); g.nextElementSibling.hidden = !open; }
 });
-lightbox.addEventListener("click", e => { if (e.target === lightbox || e.target.closest("[data-close]")) lightbox.close(); });
+lightbox.addEventListener("click", e => {
+  if (e.target === lightbox || e.target.closest("[data-close]")) return lightbox.close();
+  const img = e.target.closest("img");
+  if (!img) return;
+  // Deep look: tap the picture to swap in a 3840 px copy at full size and pan by scrolling; tap again to fit.
+  const deep = lightbox.classList.toggle("deep");
+  if (deep) { const f = img.dataset.file, big = new Image(); big.src = commons(f, 3840);
+    big.decode().then(() => { if (img.dataset.file === f && lightbox.classList.contains("deep")) img.src = big.src; }).catch(() => {}); }
+});
 
 const BACK = { "#/do": "Về câu đố", "#/": "Về bản đồ", "#/nhat-ky": "Về nhật ký", "#/ho-chieu": "Về hộ chiếu", "#/dong-thoi-gian": "Về dòng thời gian" };
 
@@ -341,10 +367,10 @@ function drawRoute(route) {
 
 // Then and now: two pictures on top of each other, a slider wipes between them.
 const compareBox = cp => `<figure class="compare" style="--cut:50%">
-  <div class="compare-frame"><img class="sketch" src="${pic(cp.after)}" alt="${esc(cp.after.caption)}" loading="lazy"><img class="sketch before" src="${pic(cp.before)}" alt="${esc(cp.before.caption)}" loading="lazy">
+  <div class="compare-frame"><img class="sketch" src="${pic(cp.after)}" alt="${esc(cp.after.alt || cp.after.caption)}" loading="lazy"><img class="sketch before" src="${pic(cp.before)}" alt="${esc(cp.before.alt || cp.before.caption)}" loading="lazy">
     <span class="compare-tag left">${esc(cp.before.label)}</span><span class="compare-tag right">${esc(cp.after.label)}</span></div>
   <input type="range" min="0" max="100" value="50" aria-label="Kéo để so ${esc(cp.before.label)} và ${esc(cp.after.label)}">
-  <figcaption>${esc(cp.caption)} Ảnh: <a href="https://commons.wikimedia.org/wiki/${encodeURIComponent(cp.before.file)}" target="_blank" rel="noopener">${esc(cp.before.credit)}</a>; <a href="https://commons.wikimedia.org/wiki/${encodeURIComponent(cp.after.file)}" target="_blank" rel="noopener">${esc(cp.after.credit)}</a></figcaption>
+  <figcaption>${esc(cp.caption)} ${credit(cp.before)}; ${credit(cp.after)}</figcaption>
 </figure>`;
 const setupCompare = () => app.querySelectorAll(".compare").forEach(f => { f.querySelector("input").oninput = e => f.style.setProperty("--cut", `${e.target.value}%`); });
 
@@ -400,7 +426,15 @@ function renderStory(c) {
     ${c.ponder ? `<aside class="ponder"><strong>Để ngẫm</strong><p>${esc(c.ponder)}</p></aside>` : ""}
     <div class="end-stamp" aria-live="polite"></div>
     <div class="verdict ${c.verdict}"><strong>${VERDICT[c.verdict]}</strong> · ${esc(c.verdictNote)}</div>
-    ${c.sources ? `<h2 class="src-title">Nguồn</h2><ol class="sources">${c.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join("")}</ol>` : ""}
+    ${c.claims ? `<h2 class="src-title">Đâu là thật, đâu là truyền thuyết</h2><ul class="claims">${c.claims.map(k => `<li><span class="claim ${k.status}">${CLAIM[k.status]}</span> ${esc(k.text)}</li>`).join("")}</ul>` : ""}
+    ${c.primary ? `<section class="primary"><h2 class="src-title">Đọc sử liệu gốc</h2><blockquote><p>${esc(c.primary.text)}</p>
+      <cite>${esc(c.primary.by)}, ${esc(c.primary.date)}. ${elink(c.primary.url, c.primary.from)}</cite></blockquote>
+      <details><summary>Đọc như nhà sử học</summary><ol><li>Ai viết đoạn này, và người đó đứng về phía nào?</li><li>Viết khi nào: ngay lúc sự việc xảy ra, hay nhiều năm sau?</li><li>Viết để làm gì, cho ai đọc?</li><li>Nguồn nào khác xác nhận hoặc phản bác điều này?</li></ol></details></section>` : ""}
+    ${c.debate ? `<aside class="debate"><h2 class="src-title">Các nhà sử học tranh luận</h2><ul>${c.debate.map(d => `<li>${esc(d.view)} <span class="who">${elink(d.src, d.who)}</span></li>`).join("")}</ul></aside>` : ""}
+    ${c.museum ? `<h2 class="src-title">Xem tận mắt</h2><ul class="museums">${c.museum.map(m => `<li>${elink(m.url, m.name)}, ${esc(m.city)}</li>`).join("")}</ul>` : ""}
+    ${c.sources ? `<h2 class="src-title">Nguồn</h2><ol class="sources">${c.sources.map((s, i) => `<li id="src-${i + 1}">${s.type ? `<span class="src-type">${SRC_TYPE[s.type]}</span> ` : ""}<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>${s.archive ? ` · <a href="${esc(s.archive)}" target="_blank" rel="noopener">bản lưu${s.accessed ? ` ${esc(dmy(s.accessed))}` : ""}</a>` : ""}</li>`).join("")}</ol>` : ""}
+    <div class="checked">${c.updated ? `Kiểm tra lần cuối ${esc(dmy(c.updated))}. ` : ""}${c.corrections ? `<details class="corrections"><summary>Đính chính (${c.corrections.length})</summary><ul>${c.corrections.map(k => `<li>${esc(dmy(k.date))}: ${esc(k.text)}</li>`).join("")}</ul></details>` : ""}
+      <a href="${reportUrl(c)}" target="_blank" rel="noopener">Báo lỗi trong bài này</a></div>
     <h2 class="src-title">Đọc tiếp</h2>
     <ul class="next-reads">${nextReads(c).map(([label, o]) => `<li><a href="#/c/${esc(o.id)}">${o.images?.[0] ? `<img class="sketch" src="${pic(o.images[0], true)}" alt="" loading="lazy">` : ""}<span class="meta">${esc(label)}${seen.has(o.id) ? " · đã đọc" : ""}</span><strong>${esc(o.title)}</strong></a></li>`).join("")}</ul>
     <div class="actions">
@@ -711,28 +745,28 @@ const ROSE_SVG = `<svg viewBox="-50 -50 100 100" aria-hidden="true"><g stroke="#
 
 // Old maps laid over today's coastlines. Allmaps serves georeferenced scans as ordinary XYZ tiles.
 const OLD_MAPS = [
-  { name: "Thế giới, Herman Moll 1719", tiles: "https://allmaps.xyz/maps/64691d7dff6e5799/{z}/{x}/{y}.png", src: "David Rumsey Map Collection" },
-  { name: "Hải đồ thế giới, Bellin 1764", tiles: "https://allmaps.xyz/maps/d95dd826e315953d/{z}/{x}/{y}.png", src: "David Rumsey Map Collection" },
-  { name: "Hải đồ Mercator, Arrowsmith 1808", tiles: "https://allmaps.xyz/maps/1fd2f93a84e47c11/{z}/{x}/{y}.png", src: "David Rumsey Map Collection" },
+  { name: "Thế giới, Herman Moll 1719", tiles: "https://allmaps.xyz/maps/64691d7dff6e5799/{z}/{x}/{y}.png", src: "David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
+  { name: "Hải đồ thế giới, Bellin 1764", tiles: "https://allmaps.xyz/maps/d95dd826e315953d/{z}/{x}/{y}.png", src: "David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
+  { name: "Hải đồ Mercator, Arrowsmith 1808", tiles: "https://allmaps.xyz/maps/1fd2f93a84e47c11/{z}/{x}/{y}.png", src: "David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
   // Corners (top-left, top-right, bottom-left) from a least-squares affine fit on 7 landmarks
   // (Hà Nội, Huế, Đà Nẵng, Gia Định, Cam Ranh, Mũi Cà Mau, Côn Đảo); residuals 5–38 km are Taberd's own 1838 errors.
   { name: "An Nam đại quốc họa đồ, Taberd 1838", image: "An Nam Dai Quoc Hoa Do by Jean Louis Taberd 1838.jpg", img: "taberd-1838",
-    corners: [[23.5066, 102.2994], [23.3874, 112.5116], [7.4399, 101.8514]], view: [[8, 100], [24, 112]], src: "Wikimedia Commons" },
+    corners: [[23.5066, 102.2994], [23.3874, 112.5116], [7.4399, 101.8514]], view: [[8, 100], [24, 112]], src: "Jean-Louis Taberd 1838, phạm vi công cộng, Wikimedia Commons" },
   // Regional maps; "view" is the box their control points cover, so stories inside it can offer the map on their locator.
   { name: "Châu Âu và các đường trạm", tiles: "https://allmaps.xyz/maps/6fe3f990a4932705/{z}/{x}/{y}.png", view: [[36, -9], [68, 56]],
-    src: "Map Exhibiting the Great Post Roads ... of Europe, David Rumsey Map Collection" },
+    src: "Map Exhibiting the Great Post Roads ... of Europe, David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
   { name: "Biển Địa Trung Hải, hải đồ Pháp", tiles: "https://allmaps.xyz/maps/be92cf3c72cd835d/{z}/{x}/{y}.png", view: [[31, -6], [46, 36]],
-    src: "La Mer Méditerranée et les costes des Estats qui la borne, David Rumsey Map Collection" },
+    src: "La Mer Méditerranée et les costes des Estats qui la borne, David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
   { name: "Tiểu Á và Lưỡng Hà thời Ottoman", tiles: "https://allmaps.xyz/maps/621654da86005cfe/{z}/{x}/{y}.png", view: [[30, 27], [41, 50]],
     src: "Nouvelle carte générale des provinces asiatiques de l'Empire Ottoman, Library of Congress" },
   { name: "Trung Hoa, bản đồ in ở Osaka", tiles: "https://allmaps.xyz/maps/467301a03b7f7c4c/{z}/{x}/{y}.png", view: [[18, 76], [54, 141]],
-    src: "A map of China, K. Saito, Osaka, David Rumsey Map Collection" },
+    src: "A map of China, K. Saito, Osaka, David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
   { name: "Ai Cập và sông Nile", tiles: "https://allmaps.xyz/maps/b61754df017f2f6d/{z}/{x}/{y}.png", view: [[23, 29], [31, 37]],
-    src: "Egypt, David Rumsey Map Collection" },
+    src: "Egypt, David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
   { name: "Châu Phi", tiles: "https://allmaps.xyz/maps/de409abb203be3db/{z}/{x}/{y}.png", view: [[-35, -17], [37, 51]],
-    src: "Africa, David Rumsey Map Collection" },
+    src: "Africa, David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
   { name: "Bắc Mỹ, Mexico và Hoa Kỳ", tiles: "https://allmaps.xyz/maps/4f5a7eb0e452cd9d/{z}/{x}/{y}.png", view: [[7, -133], [60, -53]],
-    src: "Mexico, the British Possessions in North America and the United States, David Rumsey Map Collection" },
+    src: "Mexico, the British Possessions in North America and the United States, David Rumsey Map Collection, Stanford Libraries, CC BY-NC-SA 3.0" },
 ];
 const oldLayerOf = m => m.tiles
   ? L.tileLayer(m.tiles, { maxNativeZoom: 9, attribution: `Bản đồ cổ: <a href="https://allmaps.org">Allmaps</a>, ${m.src}` })
@@ -1155,14 +1189,26 @@ function renderAbout() {
     <h2 class="src-title">Cách đi</h2>
     <p>Chọn một dấu son trên bản đồ, hoặc bấm <em>Bất ngờ đi</em>. Đọc xong một chuyện, bạn được đóng một con dấu vào hộ chiếu và sương mù quanh nơi ấy tan đi. Thanh thời đại cho thấy biên giới thế giới ở từng mốc thời gian.</p>
     <p>Mỗi chuyện có một nhãn: <strong>Đã xác thực</strong> khi sử liệu đáng tin đều đồng ý, <strong>Lời đồn</strong> khi chuyện được kể nhiều nhưng thiếu bằng chứng, <strong>Chưa rõ</strong> khi giới sử học còn tranh cãi.</p>
-    <h2 class="src-title">Nguồn nội dung</h2>
-    <p>Các chuyện được tóm lược từ Wikipedia và các nguồn ghi ở cuối mỗi trang. Nếu thấy chỗ nào sai, hãy đối chiếu với các nguồn đó: nguồn gốc luôn đúng hơn bản tóm lược.</p>
+    <h2 class="src-title">Cách viết và kiểm chứng</h2>
+    <p>Mỗi chuyện được biên soạn với sự trợ giúp của công cụ AI, rồi đối chiếu với các nguồn ghi ở cuối bài. Quy tắc:</p>
+    <ul class="credits">
+      <li>Chỉ ghi nguồn đã mở và đọc được. Nguồn chia bốn loại: sử liệu gốc, nghiên cứu, báo chí và bảo tàng, bách khoa (như Wikipedia).</li>
+      <li>Con số, ngày tháng, chi tiết còn tranh cãi có chú thích nhỏ dẫn tới đúng nguồn ủng hộ nó. Bài Wikipedia được ghim vào phiên bản đã đọc, trang khác có bản lưu trên Internet Archive khi có.</li>
+      <li>Không bịa lời thoại. Lời trích luôn ghi ai nói, ở đâu. Sử liệu gốc chỉ dùng bản dịch đã hết bản quyền hoặc tự dịch từ văn bản gốc.</li>
+      <li>Mỗi bài tách từng nhận định: có bằng chứng, chép về sau, truyền thuyết, hay còn tranh cãi. Chủ đề còn tranh cãi thì trình bày các quan điểm cạnh nhau, kèm nguồn.</li>
+      <li>Ảnh ghi rõ là tranh, ảnh chụp, hiện vật hay bản sao, kèm tác giả, giấy phép và nơi đang giữ hiện vật.</li>
+    </ul>
+    <p>Thấy sai? Bấm <em>Báo lỗi trong bài này</em> ở cuối mỗi chuyện. Lỗi đã sửa được ghi vào mục đính chính của bài và vào danh sách dưới đây, kèm ngày sửa.</p>
+    ${(() => { const fixes = cards.flatMap(c => (c.corrections || []).map(k => ({ ...k, c }))).sort((a, b) => b.date.localeCompare(a.date));
+      return fixes.length ? `<h2 class="src-title">Đính chính</h2><ul class="credits">${fixes.map(k => `<li>${esc(dmy(k.date))}, <a href="#/c/${esc(k.c.id)}">${esc(k.c.title)}</a>: ${esc(k.text)}</li>`).join("")}</ul>` : ""; })()}
+    <h2 class="src-title">Giấy phép</h2>
+    <p>Chữ trong các bài viết dùng giấy phép ${link("https://creativecommons.org/licenses/by-sa/4.0/deed.vi", "CC BY-SA 4.0")}, cùng giấy phép với Wikipedia mà nhiều bài dựa vào: bạn được chép, sửa, dùng lại nếu ghi nguồn và giữ cùng giấy phép. Ảnh và bản đồ cổ theo giấy phép riêng ghi dưới từng ảnh và ở mục ghi công.</p>
     <h2 class="src-title">Ghi công</h2>
     <ul class="credits">
       <li>Ảnh minh họa: ${link("https://commons.wikimedia.org/", "Wikimedia Commons")}, tác giả và giấy phép ghi dưới từng ảnh.</li>
       <li>Nền bản đồ màu nước: ${link("https://stamen.com/", "Stamen Design")} qua ${link("https://stadiamaps.com/", "Stadia Maps")}, dữ liệu ${link("https://www.openstreetmap.org/copyright", "© OpenStreetMap")}.</li>
       <li>Biên giới lịch sử: ${link("https://github.com/aourednik/historical-basemaps", "historical-basemaps")} (GPL-3.0).</li>
-      <li>Bản đồ cổ: ${link("https://www.davidrumsey.com/", "David Rumsey Map Collection")} qua ${link("https://allmaps.org/", "Allmaps")}.</li>
+      <li>Bản đồ cổ: ${link("https://www.davidrumsey.com/", "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries")} (${link("https://creativecommons.org/licenses/by-nc-sa/3.0/", "CC BY-NC-SA 3.0")}, không dùng cho mục đích thương mại), ${link("https://www.loc.gov/", "Library of Congress")} và An Nam đại quốc họa đồ của Jean-Louis Taberd (1838, phạm vi công cộng, qua Wikimedia Commons), đặt khớp tọa độ bởi ${link("https://allmaps.org/", "Allmaps")}.</li>
       <li>Địa hình và bờ biển: ${link("https://www.naturalearthdata.com/", "Natural Earth")}; biểu tượng núi, rừng: ${link("https://github.com/Azgaar/Fantasy-Map-Generator", "Fantasy Map Generator")} (MIT).</li>
       <li>Hoa văn góc khung: S. H. Redmond; rồng biển, cá heo, Triton, thuyền: A. C. Fox-Davies (1904) và Jérôme de Bara (1581); dải băng: Christopher J. Fynn (CC0). Tất cả qua Wikimedia Commons.</li>
       <li>Bản đồ chạy bằng ${link("https://leafletjs.com/", "Leaflet")}; phông chữ EB Garamond, Texturina, Pinyon Script, Charm từ ${link("https://fonts.google.com/", "Google Fonts")}.</li>
