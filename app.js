@@ -490,11 +490,26 @@ function renderStory(c) {
     });
     endObs.observe(slot);
   }
+  stackNotes(); document.fonts?.ready.then(stackNotes); // again once the handwriting font loads: it changes note heights
   const focusBtn = app.querySelector("[data-focus]");
   focusBtn.onclick = () => { const on = document.body.classList.toggle("focus"); focusBtn.setAttribute("aria-pressed", on); focusBtn.textContent = on ? "Hiện lại mọi thứ" : "Chỉ đọc chữ"; };
   app.querySelector("[data-random]").onclick = goRandom;
   app.querySelector("[data-share]").onclick = e => sharePostcard(e.currentTarget, () => drawStoryCard(c), c.id, new URL(`c/${c.id}.html`, location.href).href);
 }
+
+// Wide screens put glossary notes in the margin beside their word (style.css); push a note down when it would overlap the one above.
+function stackNotes() {
+  if (!matchMedia("(min-width: 1180px)").matches) return;
+  let bottom = -Infinity;
+  app.querySelectorAll(".story .body > p .gloss-note").forEach(n => {
+    n.style.marginTop = "";
+    // offsetTop, not getBoundingClientRect: the page-turn animation rotates the page in 3D and distorts the box
+    const top = n.offsetTop + n.parentElement.offsetTop, shift = Math.max(0, bottom + 10 - top);
+    if (shift) n.style.marginTop = `${shift}px`;
+    bottom = top + shift + n.offsetHeight;
+  });
+}
+window.addEventListener("resize", stackNotes);
 
 // --- postcards: draw a story or the passport onto a canvas and share it as a PNG ---
 const PC = { w: 1080, h: 1350, paper: "#efe2c4", ink: "#3b2a1a", rust: "#8e3b1f", soft: "#6b5238" };
@@ -1295,7 +1310,7 @@ document.getElementById("random").onclick = goRandom;
 // Reader-chosen text size; everything is sized in rem so scaling the root scales the page.
 const SIZE_KEY = "nhatky-co-chu", SIZES = [87.5, 100, 112.5, 125, 140];
 let sizeIx = (() => { try { const i = SIZES.indexOf(Number(localStorage.getItem(SIZE_KEY))); return i < 0 ? 1 : i; } catch { return 1; } })();
-const applySize = () => { document.documentElement.style.fontSize = `${SIZES[sizeIx]}%`; map?.invalidateSize(); };
+const applySize = () => { document.documentElement.style.fontSize = `${SIZES[sizeIx]}%`; map?.invalidateSize(); stackNotes(); };
 document.querySelectorAll(".fontsize button").forEach(b => b.onclick = () => {
   sizeIx = Math.min(SIZES.length - 1, Math.max(0, sizeIx + Number(b.dataset.step)));
   applySize();
