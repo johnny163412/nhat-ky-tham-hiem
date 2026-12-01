@@ -33,12 +33,14 @@ for c in cards:
     assert -90 <= c.get("lat", 999) <= 90 and -180 <= c.get("lng", 999) <= 180, f"{c['id']}: missing or bad lat/lng"
     # Sources, footnotes and the reading-like-a-historian fields (STYLE.md, "Nguồn và chú thích")
     re_ = __import__("re")
+    unmk = lambda t: re_.sub(r"\[\d+\]", "", t)
     isodate = lambda d: bool(re_.fullmatch(r"\d{4}-\d{2}-\d{2}", d or ""))
     srcs = c.get("sources", [])
     for src in srcs:
         assert src.get("type", "bachkhoa") in ("goc", "nghiencuu", "baochi", "bachkhoa"), f"{c['id']}: bad source type {src}"
         assert "archive" not in src or (src["archive"].startswith("https://") and isodate(src.get("accessed"))), f"{c['id']}: archive needs accessed date {src}"
-    marks = [int(n) for p in c["story"] for n in re_.findall(r"\[(\d+)\]", p)]
+    marks = [int(n) for p in c["story"] + ([c["life"]["text"]] if c.get("life") else []) for n in re_.findall(r"\[(\d+)\]", p)]
+    assert "life" not in c or (c["life"].get("object") and 40 <= len(unmk(c["life"]["text"]).split()) <= 160 and not any(ch in c["life"]["text"] for ch in "—–“”")), f"{c['id']}: life needs object and 40 to 160 words, straight quotes, no dashes"
     assert all(1 <= n <= len(srcs) for n in marks), f"{c['id']}: footnote points past the source list"
     assert not re_.search(r"\[\d+\]", c["story"][0]) and not any(p.startswith("## ") and "[" in p for p in c["story"]), f"{c['id']}: no footnotes in the opening or headings"
     words = len(re_.sub(r"\[\d+\]", "", text).split())
@@ -55,6 +57,7 @@ for c in cards:
         assert d.get("view") and d.get("who") and d.get("src", "").startswith("https://"), f"{c['id']}: bad debate entry {d}"
     for mu in c.get("museum", []):
         assert mu.get("name") and mu.get("city") and mu.get("url", "").startswith("https://"), f"{c['id']}: bad museum {mu}"
+    assert all(re_.fullmatch(r"Q\d+", x.get("qid", "Q1")) for x in [c, *c.get("people", [])]), f"{c['id']}: qid must look like Q123"
     assert "updated" not in c or isodate(c["updated"]), f"{c['id']}: updated must be YYYY-MM-DD"
     assert all(isodate(k.get("date")) and k.get("text") for k in c.get("corrections", [])), f"{c['id']}: corrections need date and text"
     for im in c.get("images", []) + ([c["compare"]["before"], c["compare"]["after"]] if c.get("compare") else []):

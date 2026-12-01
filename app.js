@@ -97,15 +97,30 @@ function renderFeed() {
       <span>${esc(t.teaser)}</span>
       <span class="today-go">${seen.has(t.id) ? "Đã đọc, đọc lại →" : "Lật trang này →"}</span>
     </a>
+    <label class="search"><span class="sr-only">Tìm chuyện</span><input type="search" data-search placeholder="Tìm theo tên chuyện, nơi, nhân vật, năm..." autocomplete="off"></label>
+    <p class="search-none" hidden>Không thấy chuyện nào khớp. Thử gõ ít chữ hơn, hoặc gõ không dấu.</p>
     <ul class="feed">${cards.map(c => `
-    <li><a class="page" href="#/c/${esc(c.id)}">
+    <li data-id="${esc(c.id)}"><a class="page" href="#/c/${esc(c.id)}">
       <span class="stamp ${c.verdict}">${VERDICT[c.verdict]}</span>
       <img class="sketch" src="${pic(c.images[0], true)}" alt="" loading="lazy">
       <div class="meta">${yearText(c.year)} · ${esc(c.place)} · ${readMins(c)} phút đọc</div>
       <h2>${esc(c.title)}</h2>
       <p>${esc(c.teaser)}</p>
     </a></li>`).join("")}</ul>`);
+  const box = app.querySelector("[data-search]"), none = app.querySelector(".search-none");
+  let hay;
+  box.oninput = () => {
+    hay ||= new Map(cards.map(c => [c.id, fold([c.title, c.teaser, c.place, yearText(c.year), ...(c.people || []).map(p => p.name), unmark(c.story.join(" "))].join(" ").replace(/\s+/g, " "))]));
+    // the whole phrase, not each word: Vietnamese syllables are short, so "dang" alone would match every "đang"
+    const q = fold(box.value).trim().replace(/\s+/g, " ");
+    let shown = 0;
+    app.querySelectorAll(".feed li").forEach(li => { const ok = hay.get(li.dataset.id).includes(q); li.hidden = !ok; shown += ok; });
+    none.hidden = shown > 0;
+  };
 }
+// Search ignores tone marks and case, so "bach dang" finds "Bạch Đằng".
+const fold = s => s.toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/\p{M}/gu, "");
+console.assert(fold("Bạch Đằng 1288") === "bach dang 1288");
 
 // Commons serves a resized copy of any file through Special:FilePath.
 const commons = (f, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(f.replace(/^File:/, ""))}${w ? `?width=${w}` : ""}`;
@@ -420,6 +435,7 @@ function renderStory(c) {
     ${c.images?.[0] ? figure(c.images[0]) : ""}
     ${c.route ? `<figure class="route-map"><div id="route-map" role="img" aria-label="Đường đi: ${esc(c.route.map(r => r[2]).join(", "))}"></div><figcaption>Đường đi trong câu chuyện: ${esc(c.route.map(r => r[2]).join(" → "))}</figcaption></figure>` : ""}
     <div class="body">${storyBody(c)}</div>
+    ${c.life ? `<aside class="life"><h2 class="src-title">Những con người sau ${esc(c.life.object)}</h2><p>${footnotes(esc(c.life.text))}</p></aside>` : ""}
     ${c.compare ? compareBox(c.compare) : ""}
     ${c.quote ? `<blockquote class="source-quote"><p>${esc(c.quote.text)}</p><cite>${esc(c.quote.by)}</cite></blockquote>` : ""}
     <p class="finis"><span aria-hidden="true">❧</span> Hết trang nhật ký · ${esc(c.place)}, ${yearText(c.year)}</p>
@@ -439,6 +455,7 @@ function renderStory(c) {
     <ul class="next-reads">${nextReads(c).map(([label, o]) => `<li><a href="#/c/${esc(o.id)}">${o.images?.[0] ? `<img class="sketch" src="${pic(o.images[0], true)}" alt="" loading="lazy">` : ""}<span class="meta">${esc(label)}${seen.has(o.id) ? " · đã đọc" : ""}</span><strong>${esc(o.title)}</strong></a></li>`).join("")}</ul>
     <div class="actions">
       <a href="${wikiUrl(c.wiki)}" target="_blank" rel="noopener">Đọc thêm trên Wikipedia →</a>
+      ${c.qid ? `<a href="https://www.wikidata.org/wiki/${esc(c.qid)}" target="_blank" rel="noopener">Dữ liệu mở trên Wikidata</a>` : ""}
       <button class="compass" type="button" data-random>Chuyện khác bất kỳ</button>
       <button class="chip" type="button" data-share>Gửi bưu thiếp</button>
     </div>
@@ -1213,9 +1230,39 @@ function renderAbout() {
       <li>Hoa văn góc khung: S. H. Redmond; rồng biển, cá heo, Triton, thuyền: A. C. Fox-Davies (1904) và Jérôme de Bara (1581); dải băng: Christopher J. Fynn (CC0). Tất cả qua Wikimedia Commons.</li>
       <li>Bản đồ chạy bằng ${link("https://leafletjs.com/", "Leaflet")}; phông chữ EB Garamond, Texturina, Pinyon Script, Charm từ ${link("https://fonts.google.com/", "Google Fonts")}.</li>
     </ul>
+    <h2 class="src-title">Đọc khi không có mạng</h2>
+    <p>Sau lần mở đầu tiên, chữ của mọi chuyện đã nằm sẵn trên máy. Ảnh thì chỉ những ảnh bạn đã xem. Muốn mang cả cuốn nhật ký vào bảo tàng hay lên máy bay, hãy tải hết ảnh về. Gói ảnh nặng vài chục MB, nên dùng Wi-Fi. Bản đồ nền vẫn cần mạng.</p>
+    <p><button class="chip" type="button" data-offline>Tải hết ảnh về máy</button> <span class="offline-state" aria-live="polite"></span></p>
     <h2 class="src-title">Riêng tư</h2>
     <p>Trang không có tài khoản, không quảng cáo, không theo dõi. Con dấu, chuỗi ngày và lựa chọn của bạn chỉ lưu trong trình duyệt trên máy này. Xóa dữ liệu trang web là xóa hết.</p>
   </section>`);
+  setupOffline(app.querySelector("[data-offline]"), app.querySelector(".offline-state"));
+}
+
+// Every story image goes into its own cache, which sw.js keeps across versions and serves when the network is gone.
+async function setupOffline(btn, out) {
+  if (!("caches" in window) || !navigator.serviceWorker?.controller) { btn.hidden = true; out.textContent = "Trình duyệt này chưa lưu được ảnh để đọc offline. Hãy mở lại trang một lần nữa."; return; }
+  const urls = [...new Set(cards.flatMap(c => [...c.images, ...(c.compare ? [c.compare.before, c.compare.after] : [])])
+    .filter(im => im.img).flatMap(im => [`img/${im.img}.webp`, `img/${im.img}-s.webp`]))];
+  const cache = await caches.open("nhatky-offline");
+  const keep = new Set((await cache.keys()).map(r => new URL(r.url).pathname.split("/").pop()));
+  const todo = urls.filter(u => !keep.has(u.slice(4)));
+  const show = () => { out.textContent = todo.length ? `Đã có ${urls.length - todo.length}/${urls.length} ảnh trên máy.` : `Đã tải đủ ${urls.length} ảnh, đọc được khi không có mạng.`; };
+  show();
+  btn.onclick = async () => {
+    btn.disabled = true; navigator.storage?.persist?.(); // ask the browser not to clear it when space runs low
+    let mb = 0, failed = 0;
+    const queue = [...todo];
+    const worker = async () => { for (let u; (u = queue.shift());) {
+      try { const r = await fetch(u, { cache: "no-store" }); if (!r.ok) throw r.status; const b = await r.blob(); mb += b.size / 1e6; await cache.put(u, new Response(b, { headers: { "content-type": "image/webp" } })); todo.splice(todo.indexOf(u), 1); }
+      catch { failed++; }
+      out.textContent = `Đang tải ${urls.length - todo.length}/${urls.length} ảnh, ${mb.toFixed(1)} MB...`;
+    } };
+    await Promise.all([1, 2, 3, 4].map(worker));
+    show(); if (failed) out.textContent += ` ${failed} ảnh chưa tải được, bấm lại để thử tiếp.`;
+    btn.disabled = !todo.length;
+  };
+  btn.disabled = !todo.length;
 }
 
 function route() {

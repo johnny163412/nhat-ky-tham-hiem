@@ -52,7 +52,8 @@ def page(c):
     if url: meta += [f'<meta property="og:url" content="{e(url)}">', f'<link rel="canonical" href="{e(url)}">']
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": c["title"], "description": c["teaser"],
           "inLanguage": "vi", **({"image": img} if img else {}), **({"dateModified": c["updated"]} if c.get("updated") else {}),
-          "citation": [s["url"] for s in c.get("sources", [])], "license": "https://creativecommons.org/licenses/by-sa/4.0/", **({"url": url} if url else {})}
+          "citation": [s["url"] for s in c.get("sources", [])], "license": "https://creativecommons.org/licenses/by-sa/4.0/", **({"url": url} if url else {}),
+          **({"about": {"@id": f"https://www.wikidata.org/wiki/{c['qid']}"}} if c.get("qid") else {})}
     app_link = f"../#/c/{c['id']}"
     head = "\n  ".join(meta)
     ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")

@@ -143,6 +143,22 @@
           "date": "thế kỷ 1"
         },
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Statue of a Ptolemaic Queen, perhaps Cleopatra VII MET DT10854.jpg",
+        "caption": "Tượng đá một nữ hoàng nhà Ptolemy ôm sừng sung túc, làm ở Ai Cập khoảng năm 200 đến 30 TCN, nay ở Bảo tàng Metropolitan, New York. Kiểu tóc gợi ý đây có thể là Cleopatra VII, nhưng ô tên \"Cleopatra\" trên cánh tay lại khắc ngược chiều, nên bảo tàng cho rằng có lẽ do người đời sau thêm vào.",
+        "credit": "Hiện vật: Ai Cập thời Ptolemy; ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Tượng đá nhỏ một phụ nữ đứng, mặc áo bó sát, tay ôm sừng",
+        "obj": {
+          "what": "Tượng nữ hoàng nhà Ptolemy, có thể là Cleopatra VII",
+          "date": "khoảng 200 đến 30 TCN",
+          "material": "đá vôi dolomit",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "89.2.660",
+          "url": "https://www.metmuseum.org/art/collection/search/547702"
+        },
+        "img": "5ee00b7bd417",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Cassius Dio chép rằng trên tay bà có những vết châm nhỏ, và không ai biết chắc nguyên nhân.",
@@ -152,15 +168,18 @@
     "people": [
       {
         "name": "Cleopatra",
-        "wiki": "vi:Cleopatra_VII"
+        "wiki": "vi:Cleopatra_VII",
+        "qid": "Q635"
       },
       {
         "name": "Diodorus Siculus",
-        "wiki": "en:Diodorus_Siculus"
+        "wiki": "en:Diodorus_Siculus",
+        "qid": "Q171241"
       },
       {
         "name": "Mark Antony",
-        "wiki": "en:Mark_Antony"
+        "wiki": "en:Mark_Antony",
+        "qid": "Q51673"
       }
     ],
     "claims": [
@@ -214,7 +233,8 @@
         "city": "Napoli",
         "url": "https://www.museoarcheologiconapoli.it/en/"
       }
-    ]
+    ],
+    "qid": "Q635"
   },
   {
     "id": "napoleon-thap-be",
@@ -308,6 +328,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1383892565",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Metropolitan, trang hiện vật: James Gillray, The King of Brobdingnag and Gulliver (1803), số hiệu 17.3.888-313",
+        "url": "https://www.metmuseum.org/art/collection/search/391822",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260124155101/https://www.metmuseum.org/art/collection/search/391822",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "vua",
@@ -346,6 +373,40 @@
         "color": true,
         "auth": "doisau",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:The King of Brobdingnag and Gulliver.–Vide. Swift's Gulliver- Voyage to Brobdingnag MET DP809030.jpg",
+        "caption": "Tranh khắc tô màu \"Vua xứ Brobdingnag và Gulliver\" của James Gillray, in ở London ngày 26 tháng 6 năm 1803: chính bức tranh biếm họa vẽ Napoleon tí hon đứng trên lòng bàn tay vua George III, nay ở Bảo tàng Metropolitan, New York.",
+        "credit": "Hiện vật: James Gillray, theo mẫu của Thomas Braddyll, Hannah Humphrey phát hành; ảnh: The Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Vua khổng lồ cầm ống nhòm nhìn người tí hon cầm gươm trên tay mình",
+        "color": true,
+        "obj": {
+          "what": "Tranh khắc axit và aquatint tô màu bằng tay, The King of Brobdingnag and Gulliver",
+          "date": "Ngày 26 tháng 6 năm 1803",
+          "material": "Khắc axit và aquatint, tô màu bằng tay; tờ giấy 30,6 x 24,4 cm",
+          "where": "The Metropolitan Museum of Art, New York",
+          "inv": "17.3.888-313",
+          "url": "https://www.metmuseum.org/art/collection/search/391822"
+        },
+        "img": "99b71e4ddd3c",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "File:The Emperor Napoleon in His Study at the Tuileries - National Gallery of Art - A34961.jpg",
+        "caption": "\"Hoàng đế Napoleon trong phòng làm việc ở điện Tuileries\" của Jacques-Louis David, năm 1812, vẽ trên tấm vải cao 2,04 m: chân dung toàn thân vẽ ông tóc rối, má xệ, bụng hơi nhô, dù theo Phòng trưng bày Quốc gia Washington, có lẽ Napoleon không hề ngồi làm mẫu.",
+        "credit": "Hiện vật: Jacques-Louis David; ảnh: National Gallery of Art, Washington, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Napoleon đứng cạnh bàn giấy, tay đút trong áo gi lê, đồng hồ phía sau",
+        "color": true,
+        "obj": {
+          "what": "Tranh sơn dầu The Emperor Napoleon in His Study at the Tuileries",
+          "date": "Năm 1812",
+          "material": "Sơn dầu trên vải, 203,9 x 125,1 cm",
+          "where": "National Gallery of Art, Washington",
+          "inv": "1961.9.15",
+          "url": "https://www.nga.gov/artworks/46114-emperor-napoleon-his-study-tuileries"
+        },
+        "img": "80ef26347fef",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
       }
     ],
     "date": "05-05",
@@ -356,15 +417,18 @@
     "people": [
       {
         "name": "Napoleon Bonaparte",
-        "wiki": "vi:Napoléon_Bonaparte"
+        "wiki": "vi:Napoléon_Bonaparte",
+        "qid": "Q517"
       },
       {
         "name": "James Gillray",
-        "wiki": "en:James_Gillray"
+        "wiki": "en:James_Gillray",
+        "qid": "Q520806"
       },
       {
         "name": "Alfred Adler",
-        "wiki": "vi:Alfred_Adler"
+        "wiki": "vi:Alfred_Adler",
+        "qid": "Q152393"
       }
     ],
     "claims": [
@@ -413,7 +477,12 @@
         "date": "2026-11-30",
         "text": "Sửa: bài đồng dao Anh dọa rằng Napoleon ăn thịt \"những kẻ hư\", không riêng trẻ con."
       }
-    ]
+    ],
+    "qid": "Q517",
+    "life": {
+      "object": "Tranh khắc \"Vua xứ Brobdingnag và Gulliver\"",
+      "text": "Hình Napoleon tí hon không hoàn toàn là ý của Gillray. Theo Bảo tàng Metropolitan, ông khắc tờ tranh này theo mẫu của trung tá Thomas Braddyll.[11] Người phát hành là bà Hannah Humphrey, sinh khoảng năm 1745 và mất năm 1819.[11] Bản in này được tô màu bằng tay.[11] Nó ra đời ngày 26 tháng 6 năm 1803, chỉ năm tuần sau khi Hòa ước Amiens đổ vỡ.[11] Khi ấy, dân London đang lo quân Pháp đóng hạm đội xâm lược ở Boulogne, và sợ một ngày thấy lính Pháp diễu trên phố Piccadilly.[11] Bảo tàng nhận xét rằng thoạt nhìn, bức tranh rất tự tin, nhưng dáng vênh váo và thanh gươm tuốt trần của Napoleon lại gợi một mối nguy có thật.[11]"
+    }
   },
   {
     "id": "viking-mu-sung",
@@ -535,6 +604,22 @@
           "where": "Jaipur Central Museum, Jaipur"
         },
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "file": "File:Sword MET DT758.jpg",
+        "caption": "Kiếm Viking thế kỷ 10, cùng thời với mộ Gjermundbu, có lẽ làm ở Scandinavia. Theo Bảo tàng Metropolitan, chuôi trang trí cầu kỳ và lưỡi rèn từ nhiều thanh thép và sắt xoắn vào nhau cho thấy người mang nó có địa vị cao, có thể là một thủ lĩnh Viking hay một quý tộc người Frank.",
+        "credit": "Hiện vật: Scandinavia (có lẽ); ảnh: Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Thanh kiếm thẳng hai lưỡi, chuôi ngắn có núm tròn và chắn tay ngang",
+        "obj": {
+          "what": "Kiếm Viking",
+          "date": "thế kỷ 10",
+          "material": "thép, đồng, bạc, niello; dài 95,9 cm",
+          "where": "Metropolitan Museum of Art, New York",
+          "inv": "55.46.1",
+          "url": "https://www.metmuseum.org/art/collection/search/24832"
+        },
+        "img": "4d9c3fcfb39f",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "08-13",
@@ -545,11 +630,13 @@
     "people": [
       {
         "name": "Carl Emil Doepler",
-        "wiki": "en:Carl_Emil_Doepler"
+        "wiki": "en:Carl_Emil_Doepler",
+        "qid": "Q1037619"
       },
       {
         "name": "Richard Wagner",
-        "wiki": "vi:Richard_Wagner"
+        "wiki": "vi:Richard_Wagner",
+        "qid": "Q1511"
       }
     ],
     "claims": [
@@ -600,7 +687,12 @@
         "city": "Copenhagen",
         "url": "https://en.natmus.dk/"
       }
-    ]
+    ],
+    "qid": "Q3723591",
+    "life": {
+      "object": "mũ sắt Gjermundbu",
+      "text": "Người đàn ông đội chiếc mũ Gjermundbu được hỏa táng.[3] Đi theo ông xuống mộ là hai thanh kiếm, một con dao lớn, hai rìu, hai ngọn giáo, bốn tấm khiên, tên, xúc xắc và quân cờ, cùng đồ thắng cho ít nhất năm con ngựa.[3] Phần lớn đồ vật được đặt dưới một chiếc vạc sắt.[3] Chiếc mũ bị cố ý phá hỏng trong tang lễ; theo chú thích ảnh của bài viết, nó bị những ngọn giáo trong mộ đâm thủng.[3] Tấm áo giáp lưới chôn cùng có lẽ nặng 8 đến 10 kg, và người thợ có thể mất nửa năm mới làm xong.[3] Năm 2022, nhà khảo cổ Frans-Arne Stylegar cho rằng ông có lẽ là một chiến binh Na Uy từng ở trong đội cận vệ druzhina của người cai trị nước Rus ở Kyiv.[3]"
+    }
   },
   {
     "id": "chien-tranh-da-dieu",
@@ -725,7 +817,8 @@
     "people": [
       {
         "name": "George Pearce",
-        "wiki": "en:George_Pearce"
+        "wiki": "en:George_Pearce",
+        "qid": "Q364568"
       }
     ],
     "claims": [
@@ -759,7 +852,8 @@
         "city": "Canberra",
         "url": "https://www.awm.gov.au/"
       }
-    ]
+    ],
+    "qid": "Q14665"
   },
   {
     "id": "dich-nhay-mua-1518",
@@ -853,6 +947,22 @@
         "img": "cefecccc9268",
         "alt": "Bản khắc đoàn người co giật nhảy múa, người dắt đỡ hai bên",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Portret van Paracelsus, RP-P-1908-2623.jpg",
+        "caption": "Chân dung thầy thuốc Paracelsus trong khung bầu dục có viền chữ, tranh khắc đồng in ở Frankfurt am Main khoảng năm 1597 đến 1599, quy cho Robert Boissard. Ông là người đặt ra chữ \"choreomania\" cho những cơn nhảy múa như mùa hè năm 1518 ở Strasbourg.",
+        "credit": "Hiện vật: Robert Boissard (quy cho); ảnh: Rijksmuseum, Wikimedia Commons, CC0",
+        "alt": "Người đàn ông hói đầu cầm chuôi kiếm trong khung bầu dục có chữ",
+        "obj": {
+          "what": "Portret van Paracelsus (tranh khắc đồng, minh họa sách)",
+          "date": "c. 1597 - c. 1599",
+          "material": "giấy; khắc đồng; 145 x 115 mm",
+          "where": "Rijksmuseum, Amsterdam",
+          "inv": "RP-P-1908-2623",
+          "url": "https://www.rijksmuseum.nl/en/collection/RP-P-1908-2623"
+        },
+        "img": "f4e1bc6553ca",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Theo y học thời đó, bệnh do \"máu quá nóng\", và cách chữa là để người bệnh nhảy cho hết rồi nghỉ cho máu nguội.",
@@ -862,11 +972,13 @@
     "people": [
       {
         "name": "Paracelsus",
-        "wiki": "vi:Paracelsus"
+        "wiki": "vi:Paracelsus",
+        "qid": "Q83428"
       },
       {
         "name": "Jonathan Glazer",
-        "wiki": "en:Jonathan_Glazer"
+        "wiki": "en:Jonathan_Glazer",
+        "qid": "Q1703182"
       }
     ],
     "claims": [
@@ -903,7 +1015,8 @@
         "src": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q3295141"
   },
   {
     "id": "oxford-aztec",
@@ -973,6 +1086,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1385636910",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Metropolitan, Labret with eagle head (Mexica, 1325 đến 1521), số hiệu 1978.412.218",
+        "url": "https://www.metmuseum.org/art/collection/search/310663",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260402192135/https://www.metmuseum.org/art/collection/search/310663",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "khampha",
@@ -1014,6 +1134,22 @@
         "alt": "Mặt tiền đá của Balliol College nhìn qua đường Broad Street",
         "color": true,
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      {
+        "file": "File:Labret, Eagle Head MET 1978.412.218 a.jpg",
+        "caption": "Khuyên môi bằng vàng hình đầu đại bàng của người Mexica, làm trong khoảng năm 1325 đến 1521, đúng những thế kỷ Tenochtitlan tồn tại. Món đồ chưa dài tới năm phân, nhưng mang con vật trong truyền thuyết dựng thành: con đại bàng đậu trên cây xương rồng.",
+        "credit": "Hiện vật: thợ Mexica (Aztec); ảnh: Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Đầu chim đại bàng nhỏ bằng vàng, mỏ cong há rộng, mắt lồi",
+        "obj": {
+          "what": "Khuyên môi đầu đại bàng (tentetl)",
+          "date": "1325 đến 1521",
+          "material": "vàng",
+          "where": "Metropolitan Museum of Art, New York",
+          "inv": "1978.412.218",
+          "url": "https://www.metmuseum.org/art/collection/search/310663"
+        },
+        "img": "95bd8f5c85c6",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Câu \"Oxford già hơn Aztec\" phụ thuộc vào cách chọn mốc.",
@@ -1023,15 +1159,18 @@
     "people": [
       {
         "name": "Henry II",
-        "wiki": "en:Henry_II_of_England"
+        "wiki": "en:Henry_II_of_England",
+        "qid": "Q102140"
       },
       {
         "name": "Hernán Cortés",
-        "wiki": "vi:Hernán_Cortés"
+        "wiki": "vi:Hernán_Cortés",
+        "qid": "Q7326"
       },
       {
         "name": "Fatima al-Fihri",
-        "wiki": "en:Fatima_al-Fihri"
+        "wiki": "en:Fatima_al-Fihri",
+        "qid": "Q182363"
       }
     ],
     "claims": [
@@ -1075,7 +1214,12 @@
         "city": "Oxford",
         "url": "https://www.bodleian.ox.ac.uk/"
       }
-    ]
+    ],
+    "qid": "Q34433",
+    "life": {
+      "object": "khuyên môi đầu đại bàng",
+      "text": "Người Mexica gọi món đồ này là tentetl và đeo nó xuyên qua một lỗ xỏ ngay dưới môi dưới.[7] Ở Tenochtitlan, không phải ai cũng được đeo vàng. Theo Bảo tàng Metropolitan, đồ vàng chỉ dành cho huey tlatoani, tức \"người nói lớn\", vị vua của người Mexica, và các đồng minh quân sự của ông.[7] Con đại bàng nói thêm về người đeo: các giám tuyển cho rằng khuyên môi đầu đại bàng có lẽ là phù hiệu riêng của những chiến binh tinh nhuệ.[7] Một tờ trong Codex Ixtlilxochitl vẽ Nezahualcoyotl, vua xứ Tetzcoco, mặc trang phục chiến binh và đeo một chiếc khuyên môi đầu đại bàng rất giống chiếc này.[7] Người Mexica còn tin rằng vàng là chất thải của các vị thần rơi xuống mặt đất.[7]"
+    }
   },
   {
     "id": "bach-dang-1288",
@@ -1160,6 +1304,11 @@
         "type": "bachkhoa",
         "archive": "https://vi.wikipedia.org/w/index.php?oldid=75651501",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "VietNamNet, Ancient war trap shows great campaign by Tran army in 13th century (26 tháng 12 năm 2019)",
+        "url": "https://vietnamnet.vn/en/ancient-war-trap-shows-great-campaign-by-tran-army-in-13th-century-603829.html",
+        "type": "baochi"
       }
     ],
     "kind": "tran",
@@ -1199,15 +1348,18 @@
     "people": [
       {
         "name": "Trần Hưng Đạo",
-        "wiki": "vi:Trần_Hưng_Đạo"
+        "wiki": "vi:Trần_Hưng_Đạo",
+        "qid": "Q511375"
       },
       {
         "name": "Thoát Hoan",
-        "wiki": "vi:Thoát_Hoan"
+        "wiki": "vi:Thoát_Hoan",
+        "qid": "Q6727705"
       },
       {
         "name": "Ô Mã Nhi",
-        "wiki": "vi:Ô_Mã_Nhi"
+        "wiki": "vi:Ô_Mã_Nhi",
+        "qid": "Q45608859"
       }
     ],
     "route": [
@@ -1297,7 +1449,12 @@
         "city": "Hà Nội",
         "url": "https://baotanglichsu.vn/"
       }
-    ]
+    ],
+    "qid": "Q1369379",
+    "life": {
+      "object": "cọc gỗ Bạch Đằng",
+      "text": "Người gặp cọc trước tiên thường là nông dân. Năm 1970, ông Trần Văn Đô ở thôn Quỳ Khê đào được ba cây cọc, đường kính từ 35 đến 50 cm.[9] Người trong vùng còn kể một gia đình từng gặp 10 cây gần đó.[9] Đầu tháng 11 năm 2019, dân xã Liên Khê, Thủy Nguyên, Hải Phòng lại tình cờ thấy cọc gần đê sông Đá Bạc. Hố đào sau đó mở rộng lên 950 mét vuông, lộ ra 27 cây cao 3 đến 4 m.[9] Carbon phóng xạ cho niên đại từ năm 1270 đến năm 1430.[9] Nhà khảo cổ Bùi Văn Hiệu cho rằng đây là bẫy quân Trần cắm để phá thuyền giặc và nắn dòng chảy.[9] Tên những người lính đẽo và đóng cọc thì không sách nào chép."
+    }
   },
   {
     "id": "trai-dat-phang",
@@ -1381,6 +1538,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1385632656",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Metropolitan, trang hiện vật: Sphaera Mundi (Erhard Ratdolt in, Venice, 1485), số hiệu 17.45",
+        "url": "https://www.metmuseum.org/art/collection/search/356589",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260616190534/https://www.metmuseum.org/art/collection/search/356589",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "bien",
@@ -1426,6 +1590,22 @@
         "img": "6f7ef1d960ba",
         "alt": "Người quỳ chui đầu qua bầu trời, thấy bánh xe và mây phía sau",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Sphaera Mundi MET DP108936.jpg",
+        "caption": "Sphaera Mundi do Erhard Ratdolt in ở Venice năm 1485, mở ở trang hình quả cầu thiên văn và đầu chuyên luận của Sacrobosco, nay ở Bảo tàng Metropolitan: lề trang kín chữ viết tay của một người đọc thời ấy.",
+        "credit": "Hiện vật: Johannes de Sacrobosco, Erhard Ratdolt in; ảnh: The Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Sách mở: hình quả cầu thiên văn bên trái, chữ in và chữ viết tay kín lề",
+        "obj": {
+          "what": "Sách in Sphaera Mundi (chuyên luận về khối cầu của Sacrobosco, kèm Peuerbach và Regiomontanus)",
+          "date": "Năm 1485",
+          "material": "Sách in, tranh khắc gỗ in hoặc tô màu bằng khuôn tô một, hai và ba màu; nhiều ghi chú và hình phác bằng mực nâu bên lề; 19,4 x 13,6 x 1,2 cm",
+          "where": "The Metropolitan Museum of Art, New York",
+          "inv": "17.45",
+          "url": "https://www.metmuseum.org/art/collection/search/356589"
+        },
+        "img": "d71cbcf62be8",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Stephen Jay Gould viết rằng chưa bao giờ có một thời kỳ \"bóng tối Trái Đất phẳng\" trong giới học giả.",
@@ -1439,15 +1619,18 @@
     "people": [
       {
         "name": "Christopher Columbus",
-        "wiki": "vi:Cristoforo_Colombo"
+        "wiki": "vi:Cristoforo_Colombo",
+        "qid": "Q7322"
       },
       {
         "name": "Washington Irving",
-        "wiki": "en:Washington_Irving"
+        "wiki": "en:Washington_Irving",
+        "qid": "Q181667"
       },
       {
         "name": "Eratosthenes",
-        "wiki": "vi:Eratosthenes"
+        "wiki": "vi:Eratosthenes",
+        "qid": "Q43182"
       }
     ],
     "claims": [
@@ -1485,7 +1668,12 @@
         "date": "2026-11-30",
         "text": "Sửa số chương: cảnh hội đồng Salamanca nằm ở quyển II, chương III trong bản Irving sửa năm 1863 (bài trước ghi chương IV mà chưa kiểm được bản 1828)."
       }
-    ]
+    ],
+    "qid": "Q3272686",
+    "life": {
+      "object": "Cuốn Sphaera Mundi in năm 1485",
+      "text": "Cuốn sách nhỏ này chỉ cao 19,4 cm, in ở Venice năm 1485.[9] Người in là Erhard Ratdolt, sinh ở Augsburg, rời quê năm 1475 và sang năm sau đã làm việc ở Venice.[9] Ratdolt đặc biệt mê thiên văn và toán học, và dùng hình in để giảng giải các môn ấy.[9] Ấn bản này là cuốn sách đầu tiên có một hình minh họa in bằng ba màu mực.[9] Nhưng dấu vết con người rõ nhất lại nằm ở lề trang: rất nhiều dòng ghi chú và hình phác bằng mực nâu.[9] Có người đã đọc chuyên luận của Sacrobosco với cây bút trong tay, có lẽ để tự học hoặc để giảng lại cho người khác. Người đọc ấy không để lại tên, chỉ để lại nét chữ của mình bên cạnh chữ in."
+    }
   },
   {
     "id": "lich-mat-10-ngay",
@@ -1613,6 +1801,38 @@
         "alt": "Đám đông ăn uống náo loạn trong phòng tiệc bầu cử",
         "color": true,
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Portret van paus Gregorius XIII, RP-P-2002-189.jpg",
+        "caption": "Chân dung Giáo hoàng Grêgôriô XIII, bản khắc của Anton Eisenhoit năm 1581, một năm trước khi ông ban hành lịch mới. Dòng chữ dưới chân ghi năm MDLXXXI, tức 1581, theo đúng lịch Julius mà ông sắp sửa.",
+        "credit": "Hiện vật: Anton Eisenhoit; ảnh: Rijksmuseum, Wikimedia Commons, CC0",
+        "alt": "Giáo hoàng râu trắng đội mũ, giơ tay ban phép, trong khung trang trí có huy hiệu",
+        "obj": {
+          "what": "Chân dung Giáo hoàng Grêgôriô XIII",
+          "date": "1581",
+          "material": "bản khắc trên giấy, 552 x 413 mm",
+          "where": "Rijksmuseum, Amsterdam",
+          "inv": "RP-P-2002-189",
+          "url": "https://www.rijksmuseum.nl/en/collection/RP-P-2002-189"
+        },
+        "img": "b65ab9db6e7a",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "File:Portret van astronoom Christoph Clavius, RP-P-OB-38.439.jpg",
+        "caption": "Nhà toán học dòng Tên Christopher Clavius, kiến trúc sư chính của lịch Grêgôriô, trong bản khắc của Francesco Villamena năm 1606. Ông cầm compa, bên cạnh là quả cầu vòng thiên văn, thước góc phần tư và mặt đế một chiếc astrolabe: đồ nghề của người đã tính lại năm mặt trời.",
+        "credit": "Hiện vật: Francesco Villamena; ảnh: Rijksmuseum, Wikimedia Commons, CC0",
+        "alt": "Ông lão mặc áo thầy tu ngồi bên bàn, tay cầm compa, quanh là sách và dụng cụ thiên văn",
+        "obj": {
+          "what": "Chân dung nhà thiên văn Christoph Clavius",
+          "date": "1606",
+          "material": "bản khắc trên giấy, 343 x 217 mm",
+          "where": "Rijksmuseum, Amsterdam",
+          "inv": "RP-P-OB-38.439",
+          "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-38.439"
+        },
+        "img": "4271539ececa",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "10-15",
@@ -1623,15 +1843,18 @@
     "people": [
       {
         "name": "Têrêsa thành Ávila",
-        "wiki": "en:Teresa_of_Ávila"
+        "wiki": "en:Teresa_of_Ávila",
+        "qid": "Q174880"
       },
       {
         "name": "Christopher Clavius",
-        "wiki": "en:Christopher_Clavius"
+        "wiki": "en:Christopher_Clavius",
+        "qid": "Q76728"
       },
       {
         "name": "Aloysius Lilius",
-        "wiki": "en:Aloysius_Lilius"
+        "wiki": "en:Aloysius_Lilius",
+        "qid": "Q436097"
       }
     ],
     "claims": [
@@ -1666,7 +1889,8 @@
         "city": "Vatican",
         "url": "https://www.vaticanlibrary.va/"
       }
-    ]
+    ],
+    "qid": "Q12138"
   },
   {
     "id": "voi-ma-mut",
@@ -1785,7 +2009,8 @@
     "people": [
       {
         "name": "Ferdinand von Wrangel",
-        "wiki": "en:Ferdinand_von_Wrangel"
+        "wiki": "en:Ferdinand_von_Wrangel",
+        "qid": "Q135329"
       }
     ],
     "claims": [
@@ -1817,7 +2042,8 @@
       "from": "Bài của Thomas Long đăng trên The Honolulu Advertiser, tháng 11 năm 1867, được trích lại trong Wikipedia: Wrangel Island",
       "url": "https://en.wikipedia.org/wiki/Wrangel_Island"
     },
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q3699044"
   },
   {
     "id": "nam-quoc-son-ha",
@@ -1940,15 +2166,18 @@
     "people": [
       {
         "name": "Lý Thường Kiệt",
-        "wiki": "vi:Lý_Thường_Kiệt"
+        "wiki": "vi:Lý_Thường_Kiệt",
+        "qid": "Q702734"
       },
       {
         "name": "Lê Đại Hành",
-        "wiki": "vi:Lê_Đại_Hành"
+        "wiki": "vi:Lê_Đại_Hành",
+        "qid": "Q1317979"
       },
       {
         "name": "Ngô Sĩ Liên",
-        "wiki": "vi:Ngô_Sĩ_Liên"
+        "wiki": "vi:Ngô_Sĩ_Liên",
+        "qid": "Q716585"
       }
     ],
     "route": [
@@ -2014,7 +2243,8 @@
         "src": "https://vjol.info.vn/ncpt-hue/article/view/9837"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q3503425"
   },
   {
     "id": "thiet-xu-nu",
@@ -2147,15 +2377,18 @@
     "people": [
       {
         "name": "Johann Philipp Siebenkees",
-        "wiki": "en:Johann_Philipp_Siebenkees"
+        "wiki": "en:Johann_Philipp_Siebenkees",
+        "qid": "Q97432"
       },
       {
         "name": "Marcus Atilius Regulus",
-        "wiki": "en:Marcus_Atilius_Regulus"
+        "wiki": "en:Marcus_Atilius_Regulus",
+        "qid": "Q318718"
       },
       {
         "name": "Polybius",
-        "wiki": "en:Polybius"
+        "wiki": "en:Polybius",
+        "qid": "Q131169"
       }
     ],
     "claims": [
@@ -2190,7 +2423,8 @@
         "city": "Rothenburg ob der Tauber",
         "url": "https://www.kriminalmuseum.eu/"
       }
-    ]
+    ],
+    "qid": "Q685366"
   },
   {
     "id": "so-tay-marie-curie",
@@ -2311,15 +2545,18 @@
     "people": [
       {
         "name": "Marie Curie",
-        "wiki": "vi:Marie_Curie"
+        "wiki": "vi:Marie_Curie",
+        "qid": "Q7186"
       },
       {
         "name": "Pierre Curie",
-        "wiki": "vi:Pierre_Curie"
+        "wiki": "vi:Pierre_Curie",
+        "qid": "Q37463"
       },
       {
         "name": "Henri Becquerel",
-        "wiki": "vi:Henri_Becquerel"
+        "wiki": "vi:Henri_Becquerel",
+        "qid": "Q41269"
       }
     ],
     "claims": [
@@ -2364,7 +2601,12 @@
         "date": "2026-11-30",
         "text": "Chuyện giấy tờ được cất trong hộp lót chì và người xem phải mặc đồ bảo hộ nay được ghi là lời của một số nguồn; BnF chỉ nói sổ được bọc bìa nhựa khi cần và xem theo quy trình giám sát nghiêm ngặt."
       }
-    ]
+    ],
+    "qid": "Q7186",
+    "life": {
+      "object": "sổ thí nghiệm của Marie Curie",
+      "text": "Theo BnF, thứ làm trang sổ nhiễm xạ là bụi khoáng vật nghiền mịn, những hạt bụi đã thấm vào giấy và đến nay vẫn còn hoạt động.[3] Có lẽ chúng theo chính tay người ghi chép lên trang giấy. Năm 1967, con cháu và những người thừa kế của bà trao giấy tờ cho Ban Bản thảo của BnF; về sau Viện Radium và Trường Sư phạm Sèvres tặng thêm.[3] Các chuyên gia an toàn bức xạ kiểm tra ngay khi giấy tờ đến thư viện.[3] Hai cuốn sổ nay nằm trong tủ kính ở bảo tàng của BnF.[3] Chuyên gia Marc Ammerich, từng là thanh tra hạt nhân của CEA, tính rằng người khách đứng mười phút trước tủ chỉ nhận khoảng 2 nano sievert, ít hơn khoảng 5.000 lần phóng xạ tự nhiên một ngày.[3]"
+    }
   },
   {
     "id": "vomitorium",
@@ -2504,11 +2746,13 @@
     "people": [
       {
         "name": "Titus",
-        "wiki": "vi:Titus"
+        "wiki": "vi:Titus",
+        "qid": "Q1421"
       },
       {
         "name": "Dio Cassius",
-        "wiki": "en:Cassius_Dio"
+        "wiki": "en:Cassius_Dio",
+        "qid": "Q185223"
       }
     ],
     "claims": [
@@ -2553,7 +2797,8 @@
         "city": "Pompeii",
         "url": "https://pompeiisites.org/en/"
       }
-    ]
+    ],
+    "qid": "Q23127"
   },
   {
     "id": "quoc-tu-giam",
@@ -2692,15 +2937,18 @@
     "people": [
       {
         "name": "Lý Thánh Tông",
-        "wiki": "vi:Lý_Thánh_Tông"
+        "wiki": "vi:Lý_Thánh_Tông",
+        "qid": "Q68398"
       },
       {
         "name": "Lê Văn Thịnh",
-        "wiki": "vi:Lê_Văn_Thịnh"
+        "wiki": "vi:Lê_Văn_Thịnh",
+        "qid": "Q6507845"
       },
       {
         "name": "Chu Văn An",
-        "wiki": "vi:Chu_Văn_An"
+        "wiki": "vi:Chu_Văn_An",
+        "qid": "Q1155893"
       }
     ],
     "claims": [
@@ -2753,7 +3001,8 @@
         "city": "Hà Nội",
         "url": "https://vanmieu.gov.vn/"
       }
-    ]
+    ],
+    "qid": "Q1202019"
   },
   {
     "id": "tien-giay-ho-quy-ly",
@@ -2867,15 +3116,18 @@
     "people": [
       {
         "name": "Hồ Quý Ly",
-        "wiki": "vi:Hồ_Quý_Ly"
+        "wiki": "vi:Hồ_Quý_Ly",
+        "qid": "Q1319152"
       },
       {
         "name": "Hồ Nguyên Trừng",
-        "wiki": "vi:Hồ_Nguyên_Trừng"
+        "wiki": "vi:Hồ_Nguyên_Trừng",
+        "qid": "Q5965427"
       },
       {
         "name": "Phan Huy Chú",
-        "wiki": "vi:Phan_Huy_Chú"
+        "wiki": "vi:Phan_Huy_Chú",
+        "qid": "Q1154883"
       }
     ],
     "claims": [
@@ -2913,7 +3165,8 @@
         "date": "2026-11-30",
         "text": "Sửa \"Cuối năm 1406, quân Minh tràn sang\" thành: tháng 9 năm 1406, nhà Minh sai Trương Phụ và Mộc Thạnh đem quân sang đánh."
       }
-    ]
+    ],
+    "qid": "Q1319152"
   },
   {
     "id": "chien-tranh-zanzibar",
@@ -3036,15 +3289,18 @@
     "people": [
       {
         "name": "Khalid bin Barghash",
-        "wiki": "en:Khalid_bin_Barghash"
+        "wiki": "en:Khalid_bin_Barghash",
+        "qid": "Q470598"
       },
       {
         "name": "Harry Rawson",
-        "wiki": "en:Harry_Rawson"
+        "wiki": "en:Harry_Rawson",
+        "qid": "Q723992"
       },
       {
         "name": "Hamad bin Thuwaini",
-        "wiki": "en:Hamad_bin_Thuwaini"
+        "wiki": "en:Hamad_bin_Thuwaini",
+        "qid": "Q561747"
       }
     ],
     "route": [
@@ -3102,7 +3358,8 @@
         "date": "2026-11-30",
         "text": "Bỏ chi tiết chưa kiểm chứng rằng Beit al-Ajaib gần như không hư hại và tháp đồng hồ được xây năm 1897; nay chỉ ghi tháp đồng hồ thay cho ngọn hải đăng bị bắn đổ."
       }
-    ]
+    ],
+    "qid": "Q170850"
   },
   {
     "id": "nero-dan",
@@ -3228,6 +3485,22 @@
         "color": true,
         "auth": "doisau",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Gold aureus of Nero MET SF9935142f.jpg",
+        "caption": "Đồng aureus vàng của Nero, đúc ở Rome năm 66 đến 67, hai năm sau đám cháy. Mặt trước là đầu hoàng đế với dòng chữ IMP NERO CAESAR AVGVSTVS, mặt sau là thần Jupiter Custos ngồi cầm sét và quyền trượng. Đáng nhìn vì nó được đúc trong những năm triều đình giảm lượng vàng trong đồng aureus để có tiền xây lại thành.",
+        "credit": "Hiện vật: xưởng đúc tiền Rome; ảnh: Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Đồng tiền vàng nhỏ in đầu nghiêng của Nero, chữ Latin chạy quanh vành",
+        "obj": {
+          "what": "Đồng aureus vàng của Nero",
+          "date": "năm 66 đến 67",
+          "material": "vàng, đúc ở Rome",
+          "where": "Metropolitan Museum of Art, New York",
+          "inv": "99.35.142",
+          "url": "https://www.metmuseum.org/art/collection/search/246875"
+        },
+        "img": "543a9f7302b7",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "07-19",
@@ -3238,15 +3511,18 @@
     "people": [
       {
         "name": "Nero",
-        "wiki": "vi:Nero"
+        "wiki": "vi:Nero",
+        "qid": "Q1413"
       },
       {
         "name": "Tacitus",
-        "wiki": "en:Tacitus"
+        "wiki": "en:Tacitus",
+        "qid": "Q2161"
       },
       {
         "name": "Suetonius",
-        "wiki": "en:Suetonius"
+        "wiki": "en:Suetonius",
+        "qid": "Q10133"
       }
     ],
     "route": [
@@ -3307,7 +3583,8 @@
         "src": "https://www.cambridge.org/core/product/9A3B8025710993D60C140BB4131B5DC7/core-reader"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q215231"
   },
   {
     "id": "trinh-nhat-tau",
@@ -3438,15 +3715,18 @@
     "people": [
       {
         "name": "Trịnh Nhất Tẩu",
-        "wiki": "vi:Trịnh_Nhất_Tẩu"
+        "wiki": "vi:Trịnh_Nhất_Tẩu",
+        "qid": "Q266715"
       },
       {
         "name": "Trịnh Nhất",
-        "wiki": "vi:Trịnh_Nhất"
+        "wiki": "vi:Trịnh_Nhất",
+        "qid": "Q712793"
       },
       {
         "name": "Trương Bảo",
-        "wiki": "en:Cheung_Po_Tsai"
+        "wiki": "en:Cheung_Po_Tsai",
+        "qid": "Q710727"
       }
     ],
     "claims": [
@@ -3503,7 +3783,8 @@
         "city": "Hồng Kông",
         "url": "https://www.hkmaritimemuseum.org/"
       }
-    ]
+    ],
+    "qid": "Q266715"
   },
   {
     "id": "trang-quynh",
@@ -3599,11 +3880,13 @@
     "people": [
       {
         "name": "Nguyễn Quỳnh",
-        "wiki": "vi:Nguyễn_Quỳnh"
+        "wiki": "vi:Nguyễn_Quỳnh",
+        "qid": "Q10799454"
       },
       {
         "name": "Đoàn Thị Điểm",
-        "wiki": "vi:Đoàn_Thị_Điểm"
+        "wiki": "vi:Đoàn_Thị_Điểm",
+        "qid": "Q5354126"
       }
     ],
     "claims": [
@@ -3636,7 +3919,8 @@
         "src": "https://daidoanket.vn/ve-tham-que-cua-trang-quynh-10089538.html"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q7849241"
   },
   {
     "id": "hai-ba-trung",
@@ -3724,6 +4008,18 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1386785019",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Việt Nam News: Đông Hồ folk painting added to UNESCO's list of culture in urgent need of safeguarding (2025)",
+        "url": "https://vietnamnews.vn/life-style/1731568/dong-ho-folk-painting-added-to-unesco-s-list-of-culture-in-urgent-need-of-safeguarding.html",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20251213004241/https://vietnamnews.vn/life-style/1731568/dong-ho-folk-painting-added-to-unesco-s-list-of-culture-in-urgent-need-of-safeguarding.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "UNESCO, Craft of making Đông Hồ folk woodblock printings (danh sách di sản phi vật thể cần bảo vệ khẩn cấp, 2025)",
+        "url": "https://ich.unesco.org/en/USL/craft-of-making-dong-ho-folk-woodblock-printings-01737",
+        "type": "goc"
       }
     ],
     "kind": "tran",
@@ -3773,15 +4069,18 @@
     "people": [
       {
         "name": "Trưng Trắc",
-        "wiki": "vi:Trưng_Trắc"
+        "wiki": "vi:Trưng_Trắc",
+        "qid": "Q25418142"
       },
       {
         "name": "Mã Viện",
-        "wiki": "vi:Mã_Viện"
+        "wiki": "vi:Mã_Viện",
+        "qid": "Q953191"
       },
       {
         "name": "Lê Văn Hưu",
-        "wiki": "vi:Lê_Văn_Hưu"
+        "wiki": "vi:Lê_Văn_Hưu",
+        "qid": "Q1111882"
       }
     ],
     "claims": [
@@ -3838,7 +4137,12 @@
         "city": "Hà Nội",
         "url": "https://baotanglichsu.vn/"
       }
-    ]
+    ],
+    "qid": "Q4460644",
+    "life": {
+      "object": "tranh Đông Hồ Hai Bà Trưng",
+      "text": "Bức tranh Hai Bà cưỡi voi là sản phẩm của một nghề làng. Nghề tranh Đông Hồ ra đời khoảng 500 năm trước ở phố Đông Khê, tỉnh Bắc Ninh.[9] Người thợ vẽ mẫu bằng bút lông và mực tàu trên giấy dó, rồi khắc lên ván gỗ.[9] Màu lấy từ vật liệu tự nhiên: chàm cho màu xanh, bột vỏ sò cho màu trắng, tro lá tre hoặc rơm cho màu đen.[9] Mỗi màu được in theo một thứ tự cố định trên giấy phủ bột điệp, nét viền đen in sau cùng.[10] Những tấm ván khắc là vật gia truyền, đi qua nhiều đời trong một nhà.[10] Năm 2025, khi UNESCO đưa nghề này vào danh sách cần bảo vệ khẩn cấp, chỉ còn vài gia đình theo nghề, trong đó có nghệ nhân Nguyễn Đăng Chế.[9][10]"
+    }
   },
   {
     "id": "gobekli-tepe",
@@ -3961,15 +4265,18 @@
     "people": [
       {
         "name": "Klaus Schmidt",
-        "wiki": "en:Klaus_Schmidt_(archaeologist)"
+        "wiki": "en:Klaus_Schmidt_(archaeologist)",
+        "qid": "Q88419"
       },
       {
         "name": "Halet Çambel",
-        "wiki": "en:Halet_Çambel"
+        "wiki": "en:Halet_Çambel",
+        "qid": "Q274048"
       },
       {
         "name": "Thor Heyerdahl",
-        "wiki": "vi:Thor_Heyerdahl"
+        "wiki": "vi:Thor_Heyerdahl",
+        "qid": "Q133622"
       }
     ],
     "claims": [
@@ -4012,7 +4319,8 @@
         "text": "Khoảng cách từ Göbekli Tepe đến Karahan Tepe không còn ghi chắc là 46 km: các nguồn ghi khoảng 46 km, còn nhà khảo cổ Necmi Karul nói khoảng 60 km."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q214944"
   },
   {
     "id": "otzi-nguoi-bang",
@@ -4085,6 +4393,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1385705519",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Khảo cổ Nam Tyrol: Equipment",
+        "url": "https://www.iceman.it/en/oetzi/equipment",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261116205401/https://www.iceman.it/en/oetzi/equipment",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "bian",
@@ -4140,7 +4455,8 @@
     "people": [
       {
         "name": "Reinhold Messner",
-        "wiki": "en:Reinhold_Messner"
+        "wiki": "en:Reinhold_Messner",
+        "qid": "Q189307"
       }
     ],
     "claims": [
@@ -4186,7 +4502,12 @@
         "city": "Bolzano",
         "url": "https://www.iceman.it/en/"
       }
-    ]
+    ],
+    "qid": "Q171291",
+    "life": {
+      "object": "Hộp vỏ bạch dương đựng than hồng",
+      "text": "Cạnh thi thể Ötzi có hai chiếc hộp hình trụ bằng vỏ cây bạch dương, đường kính 15 đến 18 cm, cao khoảng 20 cm.[7] Mỗi hộp cuộn từ một miếng vỏ duy nhất rồi khâu lại bằng sợi libe cây đoạn.[7] Lòng một chiếc bị ám đen, bên trong còn lá phong Na Uy mới hái và vụn than.[7] Các nhà nghiên cứu cho rằng Ötzi bọc than hồng trong lá rồi đặt vào hộp, giữ lửa được nhiều giờ trên đường đi.[7] Nếu đúng vậy, mỗi lần dừng chân ông có lẽ không phải nhóm lửa lại từ đầu. Chiếc rìu bên cạnh ông cũng kể chuyện thường ngày: lưỡi đồng được đúc trong khuôn rồi nện cho chắc, và dấu mòn cho thấy nó được dùng thường xuyên, phải mài lại nhiều lần.[7]"
+    }
   },
   {
     "id": "thanh-troy",
@@ -4341,15 +4662,18 @@
     "people": [
       {
         "name": "Heinrich Schliemann",
-        "wiki": "en:Heinrich_Schliemann"
+        "wiki": "en:Heinrich_Schliemann",
+        "qid": "Q57106"
       },
       {
         "name": "Frank Calvert",
-        "wiki": "en:Frank_Calvert"
+        "wiki": "en:Frank_Calvert",
+        "qid": "Q1385967"
       },
       {
         "name": "Manfred Korfmann",
-        "wiki": "en:Manfred_Korfmann"
+        "wiki": "en:Manfred_Korfmann",
+        "qid": "Q63063"
       }
     ],
     "route": [
@@ -4419,7 +4743,8 @@
         "city": "Moskva",
         "url": "https://pushkinmuseum.art/"
       }
-    ]
+    ],
+    "qid": "Q22647"
   },
   {
     "id": "dan-bien",
@@ -4539,6 +4864,22 @@
           "what": "Bình gốm Philistine hai màu"
         },
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "file": "File:Medinet-Habu MET DT1163.jpg",
+        "caption": "Ảnh chụp năm 1854 của John Beasley Greene ở đền Medinet Habu: một góc sân thứ hai, với mười tám dòng cuối của văn khắc năm thứ 5 triều Ramesses III ca ngợi chiến thắng trước các dân tộc phương Bắc. Ảnh của Greene là thứ Emmanuel de Rougé dựa vào khi đặt ra cụm từ \"Dân Biển\"; bản in này nay ở Bảo tàng Metropolitan, New York.",
+        "credit": "Ảnh: John Beasley Greene; bản in: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Ảnh cũ màu nâu tím, góc đền đá phủ kín chữ tượng hình khắc",
+        "obj": {
+          "what": "Ảnh \"Medinet-Habu\" (in muối bạc từ âm bản giấy)",
+          "date": "1854",
+          "material": "giấy in muối bạc",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "1989.1063",
+          "url": "https://www.metmuseum.org/art/collection/search/266121"
+        },
+        "img": "19b7bb821907",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Dân Biển là ai, và họ là nguyên nhân hay chỉ là một triệu chứng, đến nay vẫn chưa có câu trả lời chung.",
@@ -4552,15 +4893,18 @@
     "people": [
       {
         "name": "Ramesses III",
-        "wiki": "vi:Ramesses_III"
+        "wiki": "vi:Ramesses_III",
+        "qid": "Q1528"
       },
       {
         "name": "Merneptah",
-        "wiki": "vi:Merneptah"
+        "wiki": "vi:Merneptah",
+        "qid": "Q158043"
       },
       {
         "name": "Emmanuel de Rougé",
-        "wiki": "en:Emmanuel_de_Rougé"
+        "wiki": "en:Emmanuel_de_Rougé",
+        "qid": "Q2087467"
       }
     ],
     "claims": [
@@ -4619,7 +4963,8 @@
         "date": "2026-11-30",
         "text": "Bỏ câu nói sách đời sau chép lặp \"mong ngài biết cho\" trong lá thư RS 19.011, vì chưa tìm được nguồn."
       }
-    ]
+    ],
+    "qid": "Q193850"
   },
   {
     "id": "hannibal-voi-alps",
@@ -4748,15 +5093,18 @@
     "people": [
       {
         "name": "Hannibal",
-        "wiki": "vi:Hannibal"
+        "wiki": "vi:Hannibal",
+        "qid": "Q36456"
       },
       {
         "name": "Polybius",
-        "wiki": "en:Polybius"
+        "wiki": "en:Polybius",
+        "qid": "Q131169"
       },
       {
         "name": "Jonathan Swift",
-        "wiki": "vi:Jonathan_Swift"
+        "wiki": "vi:Jonathan_Swift",
+        "qid": "Q41166"
       }
     ],
     "route": [
@@ -4865,7 +5213,8 @@
         "text": "Bỏ con số \"khoảng 15 năm\" Hannibal ở lại Ý vì chưa tìm được nguồn ghi đúng con số ấy."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q1337302"
   },
   {
     "id": "lang-tan-thuy-hoang",
@@ -4942,6 +5291,20 @@
         "type": "baochi",
         "archive": "https://web.archive.org/web/20260301210657/https://www.chinadaily.com.cn/a/202410/12/WS6709e6b0a310f1265a1c73c0.html",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "China Daily: Research shows how Terracotta Warriors produced (tường thuật nghiên cứu đăng trên Archaeometry, 2020)",
+        "url": "https://www.chinadaily.com.cn/a/202012/19/WS5fdd36a6a31024ad0ba9cc0b.html",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260320032740/https://www.chinadaily.com.cn/a/202012/19/WS5fdd36a6a31024ad0ba9cc0b.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Chính quyền Hồng Kông, ảnh và chú thích hiện vật triển lãm The Majesty of All Under Heaven: The Eternal Realm of China's First Emperor (2012): văn bia tù nhân trên ngói",
+        "url": "https://www.info.gov.hk/gia/general/201207/24/P201207240636_photo_1041100.htm",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20190901214417/https://www.info.gov.hk/gia/general/201207/24/P201207240636_photo_1041100.htm",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "vua",
@@ -5004,15 +5367,18 @@
     "people": [
       {
         "name": "Tần Thủy Hoàng",
-        "wiki": "vi:Tần_Thủy_Hoàng"
+        "wiki": "vi:Tần_Thủy_Hoàng",
+        "qid": "Q7192"
       },
       {
         "name": "Tư Mã Thiên",
-        "wiki": "vi:Tư_Mã_Thiên"
+        "wiki": "vi:Tư_Mã_Thiên",
+        "qid": "Q9372"
       },
       {
         "name": "Hạng Vũ",
-        "wiki": "vi:Hạng_Vũ"
+        "wiki": "vi:Hạng_Vũ",
+        "qid": "Q182266"
       }
     ],
     "claims": [
@@ -5066,7 +5432,12 @@
         "text": "Bỏ mốc \"tháng 5 năm 1974\" cho việc bắt đầu đào hố số 1 vì không tìm được nguồn; nay chỉ ghi các nhà khảo cổ vào cuộc ngay sau phát hiện."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q910180",
+    "life": {
+      "object": "đội quân đất nung",
+      "text": "Những người nặn tượng đã để lại dấu vết trên chính tác phẩm. Khi phục chế, các chuyên gia thấy những chữ khắc trên tượng như \"Cung\" và \"Hàm Dương\".[8] Theo một nghiên cứu năm 2020, \"Cung\" chỉ thợ của xưởng trong cung Tần Thủy Hoàng, những thợ cả có con dấu riêng, có lẽ phụ trách các phần cần tay nghề cao nhất.[8] \"Hàm Dương\" chỉ thợ từ vùng Hàm Dương, nay thuộc tỉnh Thiểm Tây.[8] Trên một mảnh ngói đặt phủ lên hài cốt, người ta đọc được rằng người chết tên Yu, quê ở xóm Yongli, huyện Bochang, bị đưa đến làm lao dịch thay cho tiền phạt.[9] Đó được cho là văn bia của tù nhân sớm nhất từng tìm thấy ở Trung Quốc.[9]"
+    }
   },
   {
     "id": "pompeii",
@@ -5134,6 +5505,20 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1377727528",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Khoa Nghệ thuật Hy Lạp và La Mã, Bảo tàng Metropolitan, Boscoreale: Frescoes from the Villa of P. Fannius Synistor (Heilbrunn Timeline of Art History, tháng 10 năm 2004)",
+        "url": "https://www.metmuseum.org/essays/boscoreale-frescoes-from-the-villa-of-p-fannius-synistor",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20260416182008/https://www.metmuseum.org/essays/boscoreale-frescoes-from-the-villa-of-p-fannius-synistor",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Bảo tàng Nghệ thuật Metropolitan, Bronze stamp (con dấu đồng của Lucius Herennius Florus, 30.11.2), trang hiện vật",
+        "url": "https://www.metmuseum.org/art/collection/search/253046",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260618150927/https://www.metmuseum.org/art/collection/search/253046",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "khampha",
@@ -5181,6 +5566,39 @@
         "alt": "Các khuôn thạch cao nạn nhân nằm co người trên nền đất",
         "auth": "bansao",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "File:Cubiculum (bedroom) from the Villa of P. Fannius Synistor at Boscoreale MET DP143704.jpg",
+        "caption": "Phòng ngủ của một biệt thự ở Boscoreale, ngay phía bắc Pompeii, bị tro Vesuvius vùi lấp năm 79 và đào lên đầu thế kỷ 20. Tường vẽ khoảng năm 50 đến 40 TCN, nay được lắp lại nguyên căn ở New York: đây là cảnh một người La Mã giàu có nhìn thấy mỗi sáng thức dậy.",
+        "credit": "Hiện vật: thợ vẽ La Mã vô danh; ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Căn phòng mái vòm, tường vẽ cột, nhà cửa và vườn, cửa sổ có song sắt",
+        "color": true,
+        "obj": {
+          "what": "Cubiculum (phòng ngủ) từ biệt thự của P. Fannius Synistor ở Boscoreale",
+          "date": "khoảng năm 50 đến 40 TCN",
+          "material": "bích họa, 265,4 x 334 x 583,9 cm",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "03.14.13a–g",
+          "url": "https://www.metmuseum.org/art/collection/search/247017"
+        },
+        "img": "113488622447",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "File:Bronze stamp MET DP212944.jpg",
+        "caption": "Con dấu đồng thế kỷ 1 khắc tên Lucius Herennius Florus, một chủ nhân của biệt thự Boscoreale, quai cầm khắc cây gậy có cánh của thần Mercury, vị thần buôn bán. Những con dấu như thế được tìm thấy nhiều ở Pompeii và Herculaneum.",
+        "credit": "Hiện vật: La Mã; ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Con dấu đồng xanh hình chữ nhật, quai tròn khắc hình gậy có cánh",
+        "obj": {
+          "what": "Con dấu đồng (Bronze stamp) khắc L HER FLO",
+          "date": "thế kỷ 1",
+          "material": "đồng, dài 8,7 cm",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "30.11.2",
+          "url": "https://www.metmuseum.org/art/collection/search/253046"
+        },
+        "img": "3e69fa5315fe",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Những tư thế co quắp của nạn nhân không phải dấu hiệu của cơn hấp hối kéo dài, mà là hiện tượng co cứng tử thi do sốc nhiệt.",
@@ -5194,15 +5612,18 @@
     "people": [
       {
         "name": "Pliny Trẻ",
-        "wiki": "en:Pliny_the_Younger"
+        "wiki": "en:Pliny_the_Younger",
+        "qid": "Q168707"
       },
       {
         "name": "Pliny Già",
-        "wiki": "vi:Pliny_Già"
+        "wiki": "vi:Pliny_Già",
+        "qid": "Q82778"
       },
       {
         "name": "Giuseppe Fiorelli",
-        "wiki": "en:Giuseppe_Fiorelli"
+        "wiki": "en:Giuseppe_Fiorelli",
+        "qid": "Q18913"
       }
     ],
     "route": [
@@ -5270,7 +5691,12 @@
         "city": "Napoli",
         "url": "https://www.museoarcheologiconapoli.it/en/"
       }
-    ]
+    ],
+    "qid": "Q2411998",
+    "life": {
+      "object": "Phòng ngủ biệt thự Boscoreale",
+      "text": "Căn phòng này thuộc một biệt thự nằm cách Pompeii khoảng một dặm về phía bắc.[7] Chỉ một phần nhỏ của ngôi nhà là trại nông, phần lớn là nơi chủ nhân về nghỉ hè.[7] Người đặt vẽ các bức tường là một người giàu, thích làm khách kinh ngạc bằng những chiếc bình kim loại và thủy tinh vẽ như thật.[7] Các đời chủ sau không vẽ đè lên, và bảo tàng cho rằng ngay thời ấy người ta đã biết quý những bức tranh này.[7] Một trong các chủ nhân ấy là Publius Fannius Synistor, ở nửa đầu thế kỷ 1.[7] Một con dấu đồng khắc chữ L HER FLO còn ghi tên một chủ nhân khác, Lucius Herennius Florus.[8] Theo bảo tàng, có lẽ người trong nhà dùng nó để đóng dấu lên đồ ăn dự trữ.[8]"
+    }
   },
   {
     "id": "mansa-musa",
@@ -5335,6 +5761,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1382896388",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Thư viện Quốc gia Pháp (BnF), hồ sơ thư mục: Atlas nautique, dit Atlas Catalan (Espagnol 30)",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb40670221g",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20220120071025/https://catalogue.bnf.fr/ark:/12148/cb40670221g",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "vua",
@@ -5389,11 +5822,13 @@
     "people": [
       {
         "name": "Mansa Musa",
-        "wiki": "vi:Mansa_Musa"
+        "wiki": "vi:Mansa_Musa",
+        "qid": "Q309333"
       },
       {
         "name": "al-Umari",
-        "wiki": "en:Ibn_Fadlallah_al-Umari"
+        "wiki": "en:Ibn_Fadlallah_al-Umari",
+        "qid": "Q2658869"
       }
     ],
     "route": [
@@ -5447,7 +5882,12 @@
       "from": "Bản dịch của Nhật Ký Thám Hiểm từ bản tiếng Pháp của Maurice Gaudefroy-Demombynes, L'Afrique, moins l'Égypte (Paris, 1927)",
       "url": "https://archive.org/details/india.history.resource.91094"
     },
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q309333",
+    "life": {
+      "object": "Tập bản đồ Catalan",
+      "text": "Hình Mansa Musa cầm vàng nằm trong một cuốn atlas hàng hải chép tay, gồm sáu tờ giấy da gấp đôi dán lên năm tấm gỗ, khổ 64,5 x 24,9 cm.[6] Thư viện Quốc gia Pháp không ghi một tác giả duy nhất mà ghi \"Abraham Cresques hoặc xưởng của ông\", một người vẽ bản đồ ở Majorca phục vụ vua Aragon.[6] Nghĩa là có thể nhiều người thợ trong một xưởng đã cùng tay vẽ nên vị vua Mali. Người đọc nó thì rõ hơn: cuốn atlas có tên trong danh mục thư viện của vua Pháp Charles V năm 1380, rồi trong các bản kiểm kê hoàng gia năm 1411, 1413 và 1424.[6] Chưa đầy sáu mươi năm sau chuyến hành hương, hình ảnh vị vua giàu vàng đã nằm trong thư viện của một vua Pháp.[6]"
+    }
   },
   {
     "id": "cai-chet-den",
@@ -5587,15 +6027,18 @@
     "people": [
       {
         "name": "Giovanni Boccaccio",
-        "wiki": "vi:Giovanni_Boccaccio"
+        "wiki": "vi:Giovanni_Boccaccio",
+        "qid": "Q1402"
       },
       {
         "name": "Jani Beg",
-        "wiki": "en:Jani_Beg"
+        "wiki": "en:Jani_Beg",
+        "qid": "Q735288"
       },
       {
         "name": "Clement VI",
-        "wiki": "en:Pope_Clement_VI"
+        "wiki": "en:Pope_Clement_VI",
+        "qid": "Q170863"
       }
     ],
     "route": [
@@ -5682,7 +6125,8 @@
         "date": "2026-11-30",
         "text": "Tên gọi thời hạn cách ly 30 ngày ở Ragusa được sửa từ \"trentino\" thành \"trentine\"."
       }
-    ]
+    ],
+    "qid": "Q42005"
   },
   {
     "id": "ho-guom-tra-guom",
@@ -5833,15 +6277,18 @@
     "people": [
       {
         "name": "Lê Lợi",
-        "wiki": "vi:Lê_Lợi"
+        "wiki": "vi:Lê_Lợi",
+        "qid": "Q1195391"
       },
       {
         "name": "Nguyễn Trãi",
-        "wiki": "vi:Nguyễn_Trãi"
+        "wiki": "vi:Nguyễn_Trãi",
+        "qid": "Q1347181"
       },
       {
         "name": "Lê Lai",
-        "wiki": "vi:Lê_Lai"
+        "wiki": "vi:Lê_Lai",
+        "qid": "Q10787703"
       }
     ],
     "route": [
@@ -5901,7 +6348,8 @@
         "status": "tranhcai"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q1151254"
   },
   {
     "id": "hoang-tu-trong-thap",
@@ -6027,15 +6475,18 @@
     "people": [
       {
         "name": "Edward V",
-        "wiki": "en:Edward_V_of_England"
+        "wiki": "en:Edward_V_of_England",
+        "qid": "Q170470"
       },
       {
         "name": "Richard III",
-        "wiki": "en:Richard_III_of_England"
+        "wiki": "en:Richard_III_of_England",
+        "qid": "Q133028"
       },
       {
         "name": "Thomas More",
-        "wiki": "en:Thomas_More"
+        "wiki": "en:Thomas_More",
+        "qid": "Q42544"
       }
     ],
     "route": [
@@ -6109,7 +6560,8 @@
         "date": "2026-11-30",
         "text": "Bỏ mốc \"năm 2021\" cho giả thuyết Coldridge của nhóm Philippa Langley, vì chưa xác định được năm giả thuyết được công bố lần đầu."
       }
-    ]
+    ],
+    "qid": "Q648580"
   },
   {
     "id": "thuoc-dia-roanoke",
@@ -6263,15 +6715,18 @@
     "people": [
       {
         "name": "John White",
-        "wiki": "en:John_White_(colonist_and_artist)"
+        "wiki": "en:John_White_(colonist_and_artist)",
+        "qid": "Q3182736"
       },
       {
         "name": "Virginia Dare",
-        "wiki": "en:Virginia_Dare"
+        "wiki": "en:Virginia_Dare",
+        "qid": "Q271511"
       },
       {
         "name": "Walter Raleigh",
-        "wiki": "vi:Walter_Raleigh"
+        "wiki": "vi:Walter_Raleigh",
+        "qid": "Q189144"
       }
     ],
     "route": [
@@ -6345,7 +6800,8 @@
         "date": "2026-11-30",
         "text": "Số người trong đoàn năm 1587: Cục Công viên Quốc gia Hoa Kỳ ghi 118, một số tài liệu ghi khoảng 115."
       }
-    ]
+    ],
+    "qid": "Q59222"
   },
   {
     "id": "47-ronin",
@@ -6487,6 +6943,23 @@
         "img": "466a588a110e",
         "alt": "Dãy mộ đá nhỏ xếp hàng trong sân chùa",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      {
+        "file": "File:忠臣蔵 十一段目 夜打 押寄-The Loyal Ronin Crossing the Long Bridge to Embark for the Night Attack upon Moronao MET DP123556.jpg",
+        "caption": "Tranh khắc gỗ của Utagawa Hiroshige, khoảng năm 1840, cho màn 11 vở Chūshingura: các ronin qua cầu dài trong đêm để đến dinh kẻ thù. Trên sân khấu, Kira bị đổi tên thành Moronao, đúng như luật kiểm duyệt buộc phải làm.",
+        "credit": "Hiện vật: Utagawa Hiroshige; ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Đoàn samurai mặc áo đen đi qua cây cầu gỗ dài bên bờ sông",
+        "color": true,
+        "obj": {
+          "what": "The Loyal Ronin Crossing the Long Bridge to Embark for the Night Attack upon Moronao, tranh khắc gỗ",
+          "date": "khoảng năm 1840, thời Edo",
+          "material": "tranh khắc gỗ, mực và màu trên giấy, 23,2 x 35,6 cm",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "JP567",
+          "url": "https://www.metmuseum.org/art/collection/search/37018"
+        },
+        "img": "161063ed781f",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "01-31",
@@ -6497,15 +6970,18 @@
     "people": [
       {
         "name": "Ōishi Yoshio",
-        "wiki": "en:Ōishi_Yoshio"
+        "wiki": "en:Ōishi_Yoshio",
+        "qid": "Q530128"
       },
       {
         "name": "Kira Yoshinaka",
-        "wiki": "en:Kira_Yoshinaka"
+        "wiki": "en:Kira_Yoshinaka",
+        "qid": "Q3132109"
       },
       {
         "name": "Asano Naganori",
-        "wiki": "en:Asano_Naganori"
+        "wiki": "en:Asano_Naganori",
+        "qid": "Q2866316"
       }
     ],
     "claims": [
@@ -6549,7 +7025,8 @@
         "city": "Tokyo",
         "url": "https://www.tnm.jp/?lang=en"
       }
-    ]
+    ],
+    "qid": "Q822472"
   },
   {
     "id": "dong-da-1789",
@@ -6670,15 +7147,18 @@
     "people": [
       {
         "name": "Quang Trung",
-        "wiki": "vi:Quang_Trung"
+        "wiki": "vi:Quang_Trung",
+        "qid": "Q379775"
       },
       {
         "name": "Tôn Sĩ Nghị",
-        "wiki": "vi:Tôn_Sĩ_Nghị"
+        "wiki": "vi:Tôn_Sĩ_Nghị",
+        "qid": "Q7638500"
       },
       {
         "name": "Sầm Nghi Đống",
-        "wiki": "vi:Sầm_Nghi_Đống"
+        "wiki": "vi:Sầm_Nghi_Đống",
+        "qid": "Q197679"
       }
     ],
     "route": [
@@ -6756,7 +7236,8 @@
         "text": "Số quân Thanh: thêm con số trong Thanh sử cảo, một vạn quân Lưỡng Quảng, 8.000 người tiến vào Thăng Long, bên cạnh các con số 20 vạn và 50 vạn."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q3539853"
   },
   {
     "id": "tau-essex",
@@ -6890,15 +7371,18 @@
     "people": [
       {
         "name": "George Pollard",
-        "wiki": "en:George_Pollard_Jr."
+        "wiki": "en:George_Pollard_Jr.",
+        "qid": "Q24579028"
       },
       {
         "name": "Owen Chase",
-        "wiki": "en:Owen_Chase"
+        "wiki": "en:Owen_Chase",
+        "qid": "Q687630"
       },
       {
         "name": "Herman Melville",
-        "wiki": "vi:Herman_Melville"
+        "wiki": "vi:Herman_Melville",
+        "qid": "Q4985"
       }
     ],
     "route": [
@@ -6958,7 +7442,8 @@
         "date": "2026-11-30",
         "text": "Ngày bốc thăm trên xuồng của Pollard không còn ghi chắc là ngày 6 tháng 2: Owen Chase ghi ngày 1 tháng 2, các bản tổng hợp hiện đại ghi khoảng ngày 6 tháng 2."
       }
-    ]
+    ],
+    "qid": "Q1368833"
   },
   {
     "id": "mary-celeste",
@@ -7088,11 +7573,13 @@
     "people": [
       {
         "name": "Arthur Conan Doyle",
-        "wiki": "vi:Arthur_Conan_Doyle"
+        "wiki": "vi:Arthur_Conan_Doyle",
+        "qid": "Q35610"
       },
       {
         "name": "Clive Cussler",
-        "wiki": "en:Clive_Cussler"
+        "wiki": "en:Clive_Cussler",
+        "qid": "Q366266"
       }
     ],
     "route": [
@@ -7154,7 +7641,8 @@
         "city": "Salem",
         "url": "https://www.pem.org/"
       }
-    ]
+    ],
+    "qid": "Q33209"
   },
   {
     "id": "tunguska",
@@ -7284,7 +7772,8 @@
     "people": [
       {
         "name": "Leonid Kulik",
-        "wiki": "en:Leonid_Kulik"
+        "wiki": "en:Leonid_Kulik",
+        "qid": "Q740423"
       }
     ],
     "claims": [
@@ -7335,7 +7824,8 @@
         "date": "2026-11-30",
         "text": "Sửa: bài viết năm 1982 về con số 80 triệu cây đăng trên tạp chí Origins."
       }
-    ]
+    ],
+    "qid": "Q125953"
   },
   {
     "id": "trom-mona-lisa",
@@ -7407,6 +7897,20 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1383490201",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Louvre, Portrait de Lisa Gherardini, épouse de Francesco del Giocondo, dite Monna Lisa, la Gioconda ou la Joconde (INV 779)",
+        "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261128185607/https://collections.louvre.fr/en/ark:/53355/cl010062370",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Đại học Heidelberg, thông cáo báo chí: Mona Lisa's Identity Established Beyond Doubt (2008)",
+        "url": "https://uni-heidelberg.de/press/news/press552e.html",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261111024824/https://www.uni-heidelberg.de/press/news/press552e.html",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "doi",
@@ -7462,15 +7966,18 @@
     "people": [
       {
         "name": "Vincenzo Peruggia",
-        "wiki": "en:Vincenzo_Peruggia"
+        "wiki": "en:Vincenzo_Peruggia",
+        "qid": "Q361362"
       },
       {
         "name": "Guillaume Apollinaire",
-        "wiki": "en:Guillaume_Apollinaire"
+        "wiki": "en:Guillaume_Apollinaire",
+        "qid": "Q133855"
       },
       {
         "name": "Pablo Picasso",
-        "wiki": "vi:Pablo_Picasso"
+        "wiki": "vi:Pablo_Picasso",
+        "qid": "Q5593"
       }
     ],
     "route": [
@@ -7525,7 +8032,12 @@
         "date": "2026-11-30",
         "text": "Thời gian Louvre đóng cửa sau vụ trộm nay ghi khoảng một tuần, kèm ghi chú tạp chí Time nói là chín ngày."
       }
-    ]
+    ],
+    "qid": "Q361362",
+    "life": {
+      "object": "bức Mona Lisa",
+      "text": "Theo một truyền thống lâu đời mà Louvre chấp nhận, người phụ nữ trong tranh là Lisa Gherardini, sinh ở Florence năm 1479 và mất năm 1542.[7] Chồng bà, Francesco del Giocondo, buôn tơ lụa ở Florence.[7] Bức tranh được bắt đầu muộn nhất vào khoảng năm 1503, có lẽ do chính Francesco đặt vẽ.[7] Nhiều nhà nghiên cứu cho rằng ông muốn mừng ngôi nhà mới và sự ra đời của con trai thứ hai, Andrea.[5] Tháng 10 năm 1503, viên chức Florence Agostino Vespucci ghi bên lề một cuốn sách của Cicero in năm 1477 rằng Leonardo đang vẽ chân dung Lisa del Giocondo.[8] Nhưng tranh có lẽ chưa bao giờ treo trong nhà họ: Leonardo giữ nó đến cuối đời.[7]"
+    }
   },
   {
     "id": "huu-chien-giang-sinh",
@@ -7634,15 +8146,18 @@
     "people": [
       {
         "name": "Benedict XV",
-        "wiki": "en:Pope_Benedict_XV"
+        "wiki": "en:Pope_Benedict_XV",
+        "qid": "Q4448"
       },
       {
         "name": "Adolf Hitler",
-        "wiki": "vi:Adolf_Hitler"
+        "wiki": "vi:Adolf_Hitler",
+        "qid": "Q352"
       },
       {
         "name": "Henry Williamson",
-        "wiki": "en:Henry_Williamson"
+        "wiki": "en:Henry_Williamson",
+        "qid": "Q1278677"
       }
     ],
     "claims": [
@@ -7681,7 +8196,8 @@
         "city": "Ypres",
         "url": "https://www.inflandersfields.be/en"
       }
-    ]
+    ],
+    "qid": "Q163730"
   },
   {
     "id": "apollo-13",
@@ -7753,6 +8269,20 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1386164384",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Space.com, NASA engineer Ed Smylie, who led carbon dioxide fix on Apollo 13, dies at 95 (2025)",
+        "url": "https://www.space.com/space-exploration/apollo/nasa-engineer-ed-smylie-who-led-carbon-dioxide-fix-on-apollo-13-dies-at-95",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260825133058/https://www.space.com/space-exploration/apollo/nasa-engineer-ed-smylie-who-led-carbon-dioxide-fix-on-apollo-13-dies-at-95",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Bảo tàng Hàng không và Vũ trụ Quốc gia Mỹ (Smithsonian), Conserving the Creativity that Saved the Apollo 13 Astronauts (2020)",
+        "url": "https://airandspace.si.edu/stories/editorial/conserving-creativity-saved-apollo-13-astronauts",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260220214618/https://airandspace.si.edu/stories/editorial/conserving-creativity-saved-apollo-13-astronauts",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "khampha",
@@ -7810,15 +8340,18 @@
     "people": [
       {
         "name": "Jim Lovell",
-        "wiki": "en:Jim_Lovell"
+        "wiki": "en:Jim_Lovell",
+        "qid": "Q111240"
       },
       {
         "name": "Jack Swigert",
-        "wiki": "en:Jack_Swigert"
+        "wiki": "en:Jack_Swigert",
+        "qid": "Q348358"
       },
       {
         "name": "Fred Haise",
-        "wiki": "en:Fred_Haise"
+        "wiki": "en:Fred_Haise",
+        "qid": "Q318965"
       }
     ],
     "claims": [
@@ -7863,7 +8396,12 @@
         "date": "2026-11-30",
         "text": "Hóa đơn Grumman: thêm con số hơn 400.000 đô la mà Lovell ghi, bên cạnh tổng 312.421,24 đô la."
       }
-    ]
+    ],
+    "qid": "Q182252",
+    "life": {
+      "object": "\"Cái hộp thư\" lọc khí CO2",
+      "text": "Người dẫn dắt việc chế ra \"cái hộp thư\" là Ed Smylie, khi ấy là trưởng bộ phận hệ thống phi hành đoàn của NASA.[7] Khoảng một giờ sáng, bốn giờ sau vụ nổ, ông nhận ra phải xử lý khí CO2 ngay.[7] Theo Smylie, khoảng 60 người góp tay, và các hộp lọc của khoang chỉ huy được chở gấp bằng máy bay từ Cape về để thử.[7] Ken Mattingly, người vừa bị rút khỏi phi hành đoàn, giao cho phi hành gia Tony England soạn quy trình gửi lên tàu.[7][4] Smylie về sau gọi đó là \"15 phút nổi tiếng\" của nhóm.[7] Chiếc hộp thật bị bỏ lại trên khoang đổ bộ.[8] Năm 1975, Bảo tàng Hàng không và Vũ trụ Quốc gia Mỹ nhờ chính những người từng làm cho sứ mệnh dựng lại một bản sao.[8]"
+    }
   },
   {
     "id": "hang-lascaux",
@@ -7953,6 +8491,20 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1382677671",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bộ Văn hóa Pháp, La grotte de Lascaux: Lighting (chiếu sáng trong hang)",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/lighting",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20260716092907/https://archeologie.culture.gouv.fr/lascaux/en/lighting",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Bộ Văn hóa Pháp, La grotte de Lascaux: Access to the walls (cách người xưa với tới vách hang)",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/access-walls",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20260716092907/https://archeologie.culture.gouv.fr/lascaux/en/access-walls",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "khampha",
@@ -8010,7 +8562,8 @@
     "people": [
       {
         "name": "Henri Breuil",
-        "wiki": "en:Henri_Breuil"
+        "wiki": "en:Henri_Breuil",
+        "qid": "Q366786"
       }
     ],
     "claims": [
@@ -8077,7 +8630,12 @@
         "city": "Montignac, Dordogne",
         "url": "https://www.lascaux-dordogne.com/en"
       }
-    ]
+    ],
+    "qid": "Q172125",
+    "life": {
+      "object": "tranh vẽ trên vách hang Lascaux",
+      "text": "Người vẽ Lascaux làm việc trong bóng tối, nên trước hết họ phải mang theo ánh sáng. Các nhà khảo cổ tìm thấy hơn một trăm cây đèn trong hang.[10] Phần lớn chỉ là những phiến đá vôi có lòng hơi trũng để đựng chất đốt; ở hang La Mouthe, chất đốt được xác định là mỡ động vật.[10] Dưới chân cảnh vẽ ở đáy Giếng còn có một cây đèn sa thạch đỏ, mài nhẵn, có cán và hình khắc.[10] Một số bếp lửa được nhóm lên chỉ để soi sáng.[10] Nhiều hình nằm ở chỗ vách giáp trần, cao 2,5 đến 3,5 mét.[11] André Glory cho rằng đã thấy chỗ gác xà gỗ ở Gian Trục, nhưng nghiên cứu sau này chỉ chấp nhận giàn giáo hay sào trong một số ít trường hợp.[11]"
+    }
   },
   {
     "id": "song-than-storegga",
@@ -8228,7 +8786,8 @@
     "people": [
       {
         "name": "Bryony Coles",
-        "wiki": "en:Bryony_Coles"
+        "wiki": "en:Bryony_Coles",
+        "qid": "Q4236418"
       }
     ],
     "claims": [
@@ -8284,7 +8843,8 @@
         "text": "Nghiên cứu năm 2021 (nhóm Mark Bateman) nêu thị trấn Montrose có thể bị tàn phá nếu sự kiện lặp lại; bỏ tên Aberdeen và Inverness, vì chưa mở được nguồn nêu hai thành phố này."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q1288535"
   },
   {
     "id": "vang-varna",
@@ -8416,7 +8976,8 @@
     "people": [
       {
         "name": "Marija Gimbutas",
-        "wiki": "en:Marija_Gimbutas"
+        "wiki": "en:Marija_Gimbutas",
+        "qid": "Q221084"
       }
     ],
     "claims": [
@@ -8447,7 +9008,8 @@
         "date": "2026-11-30",
         "text": "Bỏ câu \"Phân tích ADN cho thấy ông sống khoảng năm 4495 TCN\" vì không tìm được nguồn nào ghi niên đại ấy cho mộ 43."
       }
-    ]
+    ],
+    "qid": "Q946052"
   },
   {
     "id": "nhat-ky-merer",
@@ -8537,6 +9099,13 @@
         "type": "baochi",
         "archive": "https://web.archive.org/web/20230620005030/https://www.archaeology.org/issues/116-1401/features/1584-wadi-el-jarf-port-papyrus-khufu-cheops",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Robert Cioffi, In Gold and Lapis Lazuli, điểm sách Pierre Tallet và Mark Lehner, The Red Sea Scrolls (London Review of Books, tập 47 số 8, 8 tháng 5 năm 2025)",
+        "url": "https://www.lrb.co.uk/the-paper/v47/n08/robert-cioffi/in-gold-and-lapis-lazuli",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261115122428/https://www.lrb.co.uk/the-paper/v47/n08/robert-cioffi/in-gold-and-lapis-lazuli",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "bien",
@@ -8589,11 +9158,13 @@
     "people": [
       {
         "name": "Ankhhaf",
-        "wiki": "en:Ankhhaf"
+        "wiki": "en:Ankhhaf",
+        "qid": "Q387014"
       },
       {
         "name": "Herodotus",
-        "wiki": "en:Herodotus"
+        "wiki": "en:Herodotus",
+        "qid": "Q26825"
       }
     ],
     "route": [
@@ -8670,7 +9241,12 @@
         "city": "Giza",
         "url": "https://grandegyptianmuseum.org/"
       }
-    ]
+    ],
+    "qid": "Q39343893",
+    "life": {
+      "object": "nhật ký của Merer",
+      "text": "Merer có cấp trên là một thư lại tên Dedi, người trông coi bốn đội như đội của ông.[10] Sổ sách của Dedi cho thấy thợ được phát nhiều bánh mì và ngũ cốc, có cả gia cầm, cá, trái cây, mật ong và bánh ngọt.[10] Họ uống henket, một loại bia ít cồn nhưng nhiều tinh bột.[10] Dedi còn ghi những \"phần thưởng\" là các tấm vải, có lẽ chính là tiền công.[10] Con thuyền của đội mang tên \"Mũi thuyền là rắn thần của Khufu\".[10] Khi nước sông Nile rút vào tháng 12 năm ấy, đội được điều lên phía bắc, ra bờ Địa Trung Hải làm một công trình khác.[10] Ở Wadi al-Jarf, họ còn sơn tên đội mình lên hàng chục mảnh gốm.[10]"
+    }
   },
   {
     "id": "vay-jerusalem-701",
@@ -8846,15 +9422,18 @@
     "people": [
       {
         "name": "Sennacherib",
-        "wiki": "en:Sennacherib"
+        "wiki": "en:Sennacherib",
+        "qid": "Q207140"
       },
       {
         "name": "Hezekiah",
-        "wiki": "en:Hezekiah"
+        "wiki": "en:Hezekiah",
+        "qid": "Q244912"
       },
       {
         "name": "Herodotus",
-        "wiki": "en:Herodotus"
+        "wiki": "en:Herodotus",
+        "qid": "Q26825"
       }
     ],
     "route": [
@@ -8945,7 +9524,8 @@
         "text": "Cuộc chiến năm 1812 trong so sánh của Paul S. Evans được ghi rõ là giữa Mỹ và Canada thuộc Anh, theo chính bài viết của ông, thay vì \"giữa Anh và Mỹ\"."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q15089393"
   },
   {
     "id": "dao-quan-cambyses",
@@ -9094,15 +9674,18 @@
     "people": [
       {
         "name": "Herodotus",
-        "wiki": "en:Herodotus"
+        "wiki": "en:Herodotus",
+        "qid": "Q26825"
       },
       {
         "name": "Cambyses II",
-        "wiki": "en:Cambyses_II"
+        "wiki": "en:Cambyses_II",
+        "qid": "Q182483"
       },
       {
         "name": "Zahi Hawass",
-        "wiki": "en:Zahi_Hawass"
+        "wiki": "en:Zahi_Hawass",
+        "qid": "Q140575"
       }
     ],
     "claims": [
@@ -9153,7 +9736,8 @@
         "text": "Con số 50.000 quân nằm ở đoạn 25, còn trận bão cát ở đoạn 26 quyển 3 của Herodotus; sửa thành \"đoạn 25 và 26\"."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q3623040"
   },
   {
     "id": "thermopylae",
@@ -9258,6 +9842,22 @@
         "alt": "Binh lính giáo khiên giao chiến dày đặc trong hẻm núi",
         "auth": "doisau",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Helmet of the Corinthian Type and Pair of Greaves MET DP-13164-001.jpg",
+        "caption": "Mũ trụ kiểu Corinth và đôi giáp ống chân bằng đồng của một chiến binh Hy Lạp, đầu thế kỷ 5 TCN, được cho là tìm thấy ở Sicily. Bộ giáp này cùng thời với trận Thermopylae, khi kiểu mũ Corinth đã ở giai đoạn cuối. Đáng nhìn vì nó cho thấy lính bộ binh nặng Hy Lạp mang gì vào trận: riêng chiếc mũ nặng khoảng 931 gam.",
+        "credit": "Hiện vật: thợ Hy Lạp; ảnh: Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Mũ đồng che kín mặt với hai khe mắt, đặt cạnh đôi giáp ống chân",
+        "obj": {
+          "what": "Mũ trụ kiểu Corinth và đôi giáp ống chân",
+          "date": "đầu thế kỷ 5 TCN",
+          "material": "đồng",
+          "where": "Metropolitan Museum of Art, New York",
+          "inv": "2016.235a–c",
+          "url": "https://www.metmuseum.org/art/collection/search/703054"
+        },
+        "img": "52351f487a11",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Trong tiếng Hy Lạp, cái tên Ephialtes về sau mang nghĩa \"ác mộng\", và trở thành hình mẫu của kẻ phản bội.",
@@ -9267,15 +9867,18 @@
     "people": [
       {
         "name": "Leonidas",
-        "wiki": "vi:Leonidas_I"
+        "wiki": "vi:Leonidas_I",
+        "qid": "Q44228"
       },
       {
         "name": "Xerxes",
-        "wiki": "en:Xerxes_I"
+        "wiki": "en:Xerxes_I",
+        "qid": "Q129165"
       },
       {
         "name": "Herodotus",
-        "wiki": "en:Herodotus"
+        "wiki": "en:Herodotus",
+        "qid": "Q26825"
       }
     ],
     "claims": [
@@ -9320,7 +9923,8 @@
         "date": "2026-11-30",
         "text": "Thời điểm trận Salamis được ghi rõ là cuối tháng 9 năm 480 TCN, thay cho \"cuối năm 480 TCN\"."
       }
-    ]
+    ],
+    "qid": "Q131969"
   },
   {
     "id": "vay-tyre",
@@ -9445,6 +10049,23 @@
         "img": "200c1499ba65",
         "alt": "Ảnh hàng không đen trắng bán đảo Tyre nhìn từ trên cao",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Plate 7- Alexander Attacking Tyre from the Sea, from The Deeds of Alexander the Great MET DP863209.jpg",
+        "caption": "Tranh khắc \"Alexander tấn công Tyre từ biển\" của Antonio Tempesta, in ở Antwerp năm 1608 trong loạt \"Chiến công của Alexander Đại đế\", nay ở Bảo tàng Metropolitan, New York. Hai câu thơ Latin bên dưới nhắc rằng thành chỉ khuất phục sau bảy tuần trăng, khớp với bảy tháng vây hãm.",
+        "credit": "Tranh: Antonio Tempesta, nhà in Johannes Baptista Vrints; ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Tranh khắc một tướng cưỡi ngựa chỉ tay về thành có tháp, quân lính tràn lên",
+        "auth": "doisau",
+        "obj": {
+          "what": "Tranh khắc \"Alexander tấn công Tyre từ biển\", tờ số 7 trong loạt \"Chiến công của Alexander Đại đế\"",
+          "date": "1608",
+          "material": "tranh khắc axit (etching) trên giấy",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "51.501.4090",
+          "url": "https://www.metmuseum.org/art/collection/search/401385"
+        },
+        "img": "36be4550bc82",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Lần thương lượng thứ hai kết thúc tồi tệ hơn: sứ giả của Alexander bị giết và ném từ trên tường xuống biển.",
@@ -9454,15 +10075,18 @@
     "people": [
       {
         "name": "Alexander Đại đế",
-        "wiki": "vi:Alexander_Đại_đế"
+        "wiki": "vi:Alexander_Đại_đế",
+        "qid": "Q8409"
       },
       {
         "name": "Arrian",
-        "wiki": "en:Arrian"
+        "wiki": "en:Arrian",
+        "qid": "Q31845"
       },
       {
         "name": "Diodorus",
-        "wiki": "en:Diodorus_Siculus"
+        "wiki": "en:Diodorus_Siculus",
+        "qid": "Q171241"
       }
     ],
     "claims": [
@@ -9500,7 +10124,8 @@
         "date": "2026-11-30",
         "text": "Diodorus không chỉ ghi 13.000 người bị bắt mà còn ghi hơn 7.000 người bị giết và 2.000 thanh niên bị đóng đinh, tức chi tiết đóng đinh không riêng của Curtius."
       }
-    ]
+    ],
+    "qid": "Q815233"
   },
   {
     "id": "mo-alexander",
@@ -9637,6 +10262,22 @@
         "alt": "Bản đồ Alexandria cổ với các khu vực và địa danh chú thích",
         "color": true,
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "file": "File:Egypt, Greece, reign of Ptolemy I - Stater- Alexander the Great (obverse) - 1916.994.a - Cleveland Museum of Art.jpg",
+        "caption": "Đồng tetradrachm bạc đúc ở Alexandria dưới thời Ptolemy I, khoảng năm 306 TCN: người vừa cướp thi hài Alexander cho in đầu ông đội da đầu voi lên tiền, để tự nhận là người kế nghiệp chính danh.",
+        "credit": "Hiện vật: xưởng đúc Alexandria thời Ptolemy I; ảnh: Cleveland Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Mặt đồng xu bạc khắc đầu người đội da đầu voi có vòi và ngà",
+        "obj": {
+          "what": "Đồng tetradrachm: đầu Alexander III (mặt trước), nữ thần Athena (mặt sau)",
+          "date": "Năm 306 TCN",
+          "material": "Bạc, đường kính 2,9 cm, nặng 15,422 g",
+          "where": "Cleveland Museum of Art, Cleveland",
+          "inv": "1916.994",
+          "url": "https://www.clevelandart.org/art/1916.994"
+        },
+        "img": "33a78c3e750c",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "06-11",
@@ -9647,15 +10288,18 @@
     "people": [
       {
         "name": "Alexander Đại đế",
-        "wiki": "vi:Alexandros_Đại_đế"
+        "wiki": "vi:Alexandros_Đại_đế",
+        "qid": "Q8409"
       },
       {
         "name": "Ptolemy",
-        "wiki": "en:Ptolemy_I_Soter"
+        "wiki": "en:Ptolemy_I_Soter",
+        "qid": "Q168261"
       },
       {
         "name": "Perdiccas",
-        "wiki": "en:Perdiccas"
+        "wiki": "en:Perdiccas",
+        "qid": "Q202113"
       }
     ],
     "route": [
@@ -9710,7 +10354,8 @@
         "date": "2026-11-30",
         "text": "Sửa thời gian chuẩn bị cỗ xe tang thành \"gần hai năm\" và số quân Perdiccas mất ở sông Nile thành \"hơn 2.000 người\", theo Diodorus."
       }
-    ]
+    ],
+    "qid": "Q3531150"
   },
   {
     "id": "phien-da-rosetta",
@@ -9768,6 +10413,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1372772687",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Anh, Everything you ever wanted to know about the Rosetta Stone (2017, cập nhật 2026)",
+        "url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261117151706/https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "khampha",
@@ -9829,15 +10481,18 @@
     "people": [
       {
         "name": "Jean-François Champollion",
-        "wiki": "en:Jean-François_Champollion"
+        "wiki": "en:Jean-François_Champollion",
+        "qid": "Q260"
       },
       {
         "name": "Thomas Young",
-        "wiki": "en:Thomas_Young_(scientist)"
+        "wiki": "en:Thomas_Young_(scientist)",
+        "qid": "Q25820"
       },
       {
         "name": "Ptolemy V",
-        "wiki": "en:Ptolemy_V_Epiphanes"
+        "wiki": "en:Ptolemy_V_Epiphanes",
+        "qid": "Q39957"
       }
     ],
     "route": [
@@ -9913,7 +10568,12 @@
         "text": "Champollion học tiếng Copt với linh mục Youhanna Chiftichi khi đã lên Paris, không phải \"từ nhỏ\"; từ nhỏ ông chỉ bắt đầu say mê thứ tiếng này."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q48584",
+    "life": {
+      "object": "phiến đá Rosetta",
+      "text": "Theo Bảo tàng Anh, phiến đá là một trong nhiều tấm bia được làm hàng loạt để phổ biến thỏa thuận của hội nghị tư tế năm 196 TCN.[5] Đến nay đã tìm được 29 tấm bia khắc những sắc lệnh như vậy trên khắp Ai Cập.[5] Nhân vật được tôn vinh là một cậu bé 13 tuổi, vua Ptolemy V, vừa tròn một năm đăng quang.[5] Dù vậy, sắc lệnh vẫn nhắc tới chuyện thật: cuộc Đại nổi dậy của người Ai Cập chống nhà Ptolemy, kéo dài từ năm 204 đến năm 186 TCN.[5] Bản chữ tượng hình cũng không hoàn toàn theo lối cổ: theo Richard Parkinson, đôi chỗ nó trượt sang lối nói gần với chữ Demotic mà các tư tế dùng hằng ngày.[3]"
+    }
   },
   {
     "id": "may-dia-chan-truong-hanh",
@@ -10034,15 +10694,18 @@
     "people": [
       {
         "name": "Trương Hành",
-        "wiki": "vi:Trương_Hành"
+        "wiki": "vi:Trương_Hành",
+        "qid": "Q197206"
       },
       {
         "name": "Phạm Diệp",
-        "wiki": "vi:Phạm_Diệp"
+        "wiki": "vi:Phạm_Diệp",
+        "qid": "Q740373"
       },
       {
         "name": "John Milne",
-        "wiki": "en:John_Milne"
+        "wiki": "en:John_Milne",
+        "qid": "Q2739759"
       }
     ],
     "claims": [
@@ -10070,7 +10733,8 @@
       "from": "Bản dịch của Nhật Ký Thám Hiểm từ nguyên văn chữ Hán Hậu Hán thư, quyển 59, Trương Hành liệt truyện (bản Wikisource tiếng Trung)",
       "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B759"
     },
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q197206"
   },
   {
     "id": "xich-bich",
@@ -10198,15 +10862,18 @@
     "people": [
       {
         "name": "Tào Tháo",
-        "wiki": "vi:Tào_Tháo"
+        "wiki": "vi:Tào_Tháo",
+        "qid": "Q204077"
       },
       {
         "name": "Tôn Quyền",
-        "wiki": "vi:Tôn_Quyền"
+        "wiki": "vi:Tôn_Quyền",
+        "qid": "Q313327"
       },
       {
         "name": "Chu Du",
-        "wiki": "vi:Chu_Du"
+        "wiki": "vi:Chu_Du",
+        "qid": "Q198048"
       }
     ],
     "route": [
@@ -10261,7 +10928,8 @@
         "date": "2026-11-30",
         "text": "Số thuyền của Hoàng Cái: ghi rõ \"vài chục chiếc\" là của chính văn Tam quốc chí, vì phần chú của Bùi Tùng Chi (dẫn Giang biểu truyện) cũng ghi mười chiếc như Tư trị thông giám."
       }
-    ]
+    ],
+    "qid": "Q830059"
   },
   {
     "id": "adrianople",
@@ -10390,6 +11058,22 @@
           "inv": "MC494"
         },
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Gold Solidus of Valens (364–78) MET tem043524o.jpg",
+        "caption": "Đồng solidus vàng của hoàng đế Valens, đúc ở Constantinople trong thời ông trị vì, từ năm 364 đến 378. Theo Bảo tàng Metropolitan, hoàng đế trả lương cho quân đội và thu thuế bằng những đồng tiền như thế. Đáng nhìn vì đây là gương mặt chính thức của vị hoàng đế đã biến mất trên chiến trường Adrianople.",
+        "credit": "Hiện vật: xưởng đúc tiền Constantinople; ảnh: Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Đồng tiền vàng in chân dung nghiêng hoàng đế đội vương miện ngọc trai",
+        "obj": {
+          "what": "Đồng solidus vàng của Valens",
+          "date": "364 đến 378",
+          "material": "vàng",
+          "where": "Metropolitan Museum of Art, New York (The Met Fifth Avenue)",
+          "inv": "04.35.24",
+          "url": "https://www.metmuseum.org/art/collection/search/462710"
+        },
+        "img": "6a3f22ab93cd",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "08-09",
@@ -10404,15 +11088,18 @@
     "people": [
       {
         "name": "Valens",
-        "wiki": "en:Valens"
+        "wiki": "en:Valens",
+        "qid": "Q172471"
       },
       {
         "name": "Fritigern",
-        "wiki": "en:Fritigern"
+        "wiki": "en:Fritigern",
+        "qid": "Q159712"
       },
       {
         "name": "Ammianus Marcellinus",
-        "wiki": "en:Ammianus_Marcellinus"
+        "wiki": "en:Ammianus_Marcellinus",
+        "qid": "Q172198"
       }
     ],
     "route": [
@@ -10485,7 +11172,8 @@
         "date": "2026-11-30",
         "text": "Hòa ước năm 382 được mô tả là khác lệ thường, thay vì \"lần đầu tiên\" người Goth được cấp đất trong đế quốc."
       }
-    ]
+    ],
+    "qid": "Q192473"
   },
   {
     "id": "alaric-cuop-rome",
@@ -10603,6 +11291,23 @@
         "alt": "Tranh khắc cảnh chôn cất một thủ lĩnh dưới lòng sông cạn",
         "auth": "doisau",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Solidus of Honorius (r. 395–423) MET sf67-265-25s1.jpg",
+        "caption": "Đồng solidus vàng mang chân dung hoàng đế Honorius, đúc trong thời ông trị vì từ năm 395 đến năm 423, nay ở Bảo tàng Metropolitan, New York. Đây là gương mặt mà người La Mã thấy trên tiền vàng đúng vào những năm Alaric vây Rome và đòi vàng chuộc thành.",
+        "credit": "Hiện vật: La Mã muộn (Byzantine); ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Đồng tiền vàng nhỏ, chân dung nghiêng một hoàng đế đội vòng ngọc trai",
+        "color": true,
+        "obj": {
+          "what": "Đồng solidus của hoàng đế Honorius",
+          "date": "395 đến 423",
+          "material": "vàng",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "67.265.25",
+          "url": "https://www.metmuseum.org/art/collection/search/468736"
+        },
+        "img": "b02bfc6e68df",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "08-24",
@@ -10617,15 +11322,18 @@
     "people": [
       {
         "name": "Alaric",
-        "wiki": "en:Alaric_I"
+        "wiki": "en:Alaric_I",
+        "qid": "Q102371"
       },
       {
         "name": "Honorius",
-        "wiki": "en:Honorius_(emperor)"
+        "wiki": "en:Honorius_(emperor)",
+        "qid": "Q159798"
       },
       {
         "name": "Thánh Jerome",
-        "wiki": "en:Jerome"
+        "wiki": "en:Jerome",
+        "qid": "Q44248"
       }
     ],
     "route": [
@@ -10685,7 +11393,8 @@
         "date": "2026-11-30",
         "text": "Tuổi 85 của bà Marcella không có trong thư của Jerome; nay ghi là theo Sam Moorhead và David Stuttard."
       }
-    ]
+    ],
+    "qid": "Q102371"
   },
   {
     "id": "buon-lau-tam-to",
@@ -10750,6 +11459,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1373335382",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Nghệ thuật Cleveland, trang hiện vật: Rare Silk Tunic Fragment with Ornamental Sleeve Band, số hiệu 1982.77",
+        "url": "https://www.clevelandart.org/art/1982.77",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260213194216/https://www.clevelandart.org/art/1982.77",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "vua",
@@ -10796,6 +11512,23 @@
         "alt": "Tấm lụa đỏ thẫm dệt hình cỗ xe bốn ngựa",
         "color": true,
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Egypt, Byzantine period, 5th - 6th century - Rare Silk Tunic Fragment with Ornamental Sleeve Band - 1982.77 - Cleveland Museum of Art.tif",
+        "caption": "Mảnh tay áo chẽn bằng lụa từ Ai Cập thời Byzantine, thế kỷ 5 hoặc 6, nay ở Bảo tàng Nghệ thuật Cleveland: thứ lụa nhập khẩu đắt tiền mà đế quốc còn phải mua từ phương đông trước khi trứng tằm được đưa lậu về.",
+        "credit": "Hiện vật: thợ dệt Ai Cập thời Byzantine; ảnh: Cleveland Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Dải vải nền tím, hai người đàn ông đứng dưới giàn nho, hai bên là lụa",
+        "color": true,
+        "obj": {
+          "what": "Mảnh áo chẽn bằng lụa có dải trang trí ở tay áo (Rare Silk Tunic Fragment with Ornamental Sleeve Band)",
+          "date": "Thế kỷ 5 đến thế kỷ 6",
+          "material": "Lụa dệt trơn; dải dệt thảm bằng lanh mộc, len nhuộm và lụa; 27 x 7 cm",
+          "where": "Cleveland Museum of Art, Cleveland",
+          "inv": "1982.77",
+          "url": "https://www.clevelandart.org/art/1982.77"
+        },
+        "img": "44ec78eb1391",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Người Đông La Mã mặc lụa, trả giá cao cho lụa, nhưng cho đến khi ấy vẫn tưởng lụa được làm ở Ấn Độ, và không biết nó đến từ một con sâu.",
@@ -10805,11 +11538,13 @@
     "people": [
       {
         "name": "Justinian I",
-        "wiki": "en:Justinian_I"
+        "wiki": "en:Justinian_I",
+        "qid": "Q41866"
       },
       {
         "name": "Procopius",
-        "wiki": "en:Procopius"
+        "wiki": "en:Procopius",
+        "qid": "Q186153"
       }
     ],
     "route": [
@@ -10874,7 +11609,12 @@
         "text": "Thay con số \"khoảng 650 năm\" bằng \"hơn sáu thế kỷ\", vì không nguồn nào nêu đúng con số ấy; khoảng thời gian tính từ khoảng năm 553 đến năm 1204."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q16931947",
+    "life": {
+      "object": "Mảnh áo lụa Ai Cập thời Byzantine",
+      "text": "Mảnh vải này chỉ dài 27 cm, rộng 7 cm, là phần tay của một chiếc áo chẽn may ở Ai Cập vào thế kỷ 5 hoặc 6.[6] Theo Bảo tàng Nghệ thuật Cleveland, trong hàng nghìn mảnh vải dệt còn lại nhờ khí hậu khô của Ai Cập, đây là dấu tích duy nhất được biết của một chiếc áo lụa.[6] Áo ở đây thường dệt bằng lanh hoặc len bản địa.[6] Chiếc áo này thì cả nền là lụa nhập khẩu, một thứ hàng đắt tiền.[6] Trên dải tay áo, người thợ dệt điểm chỉ lụa bóng trên nền len nhuộm tím rực, vẽ hai người đàn ông đứng dưới giàn nho.[6] Người mặc nó có lẽ khá giàu, đủ sức trả cho thứ vải đã đi qua nửa vòng thế giới."
+    }
   },
   {
     "id": "lua-hy-lap",
@@ -11002,6 +11742,23 @@
           "date": "thế kỷ 10 đến 12"
         },
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "File:Byzantium, 7th century - Solidus of Constans II and Constantine IV - 2012.22 - Cleveland Museum of Art.tif",
+        "caption": "Đồng solidus vàng đúc khoảng năm 659 đến 661, vài năm sau Trận Cột buồm: hoàng đế Constans II để râu dài, hình nhỏ hơn bên cạnh là con trai ông, đồng hoàng đế Constantine IV. Hơn một thập kỷ sau, chính Constantine IV là hoàng đế khi lửa biển thiêu hạm đội Ả Rập.",
+        "credit": "Hiện vật: xưởng đúc tiền Byzantine; ảnh: Cleveland Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Đồng tiền vàng nhỏ khắc hai hoàng đế đội vương miện, một người râu dài",
+        "color": true,
+        "obj": {
+          "what": "Solidus của Constans II và Constantine IV",
+          "date": "659 đến 661",
+          "material": "vàng, đường kính 1,9 cm",
+          "where": "Cleveland Museum of Art, Cleveland",
+          "inv": "2012.22",
+          "url": "https://clevelandart.org/art/2012.22"
+        },
+        "img": "9e49a8c86e13",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Nhiều tác giả chép rằng chỉ có cát, giấm thật chua hoặc nước tiểu để lâu mới dập được nó.",
@@ -11011,15 +11768,18 @@
     "people": [
       {
         "name": "Kallinikos",
-        "wiki": "en:Callinicus_of_Heliopolis"
+        "wiki": "en:Callinicus_of_Heliopolis",
+        "qid": "Q705149"
       },
       {
         "name": "Constantine IV",
-        "wiki": "en:Constantine_IV"
+        "wiki": "en:Constantine_IV",
+        "qid": "Q41605"
       },
       {
         "name": "Anna Komnene",
-        "wiki": "en:Anna_Komnene"
+        "wiki": "en:Anna_Komnene",
+        "qid": "Q179284"
       }
     ],
     "route": [
@@ -11085,7 +11845,8 @@
         "src": "https://www.medievalists.net/2017/09/greek-fire-revisited-current-recent-research/"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q179537"
   },
   {
     "id": "tran-talas",
@@ -11210,15 +11971,18 @@
     "people": [
       {
         "name": "Cao Tiên Chi",
-        "wiki": "vi:Cao_Tiên_Chi"
+        "wiki": "vi:Cao_Tiên_Chi",
+        "qid": "Q708541"
       },
       {
         "name": "Đỗ Hoàn",
-        "wiki": "en:Du_Huan"
+        "wiki": "en:Du_Huan",
+        "qid": "Q5310056"
       },
       {
         "name": "Abu Muslim",
-        "wiki": "en:Abu_Muslim"
+        "wiki": "en:Abu_Muslim",
+        "qid": "Q335210"
       }
     ],
     "claims": [
@@ -11273,7 +12037,8 @@
         "text": "Theo nguyên văn Kinh hành ký, Fan Shu (Phàn Thục) và Liu Ci (Lưu Thử) là thợ vẽ (畫匠), không phải \"thợ thủ công\" chung chung."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q492415"
   },
   {
     "id": "viking-vay-paris",
@@ -11336,6 +12101,20 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1379615941",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Giáo xứ Vallentuna (Svenska kyrkan): Ulfs stenar",
+        "url": "https://www.svenskakyrkan.se/vallentuna/ulfs-stenar",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260517215921/https://www.svenskakyrkan.se/vallentuna/ulfs-stenar",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Runkartan: Orkestastenen eller Yttergärdestenen (U 344)",
+        "url": "https://runkartan.se/english/rune-stone-orkestastenen-eller-yttergardestenen-u344-l2015-443-orkesta-29-2-in-vallentuna-stockholm.html",
+        "type": "bachkhoa",
+        "archive": "https://web.archive.org/web/20260421172340/https://runkartan.se/english/rune-stone-orkestastenen-eller-yttergardestenen-u344-l2015-443-orkesta-29-2-in-vallentuna-stockholm.html",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "tran",
@@ -11384,15 +12163,18 @@
     "people": [
       {
         "name": "Charles Hói",
-        "wiki": "en:Charles_the_Bald"
+        "wiki": "en:Charles_the_Bald",
+        "qid": "Q71231"
       },
       {
         "name": "Ragnar Lodbrok",
-        "wiki": "en:Ragnar_Lodbrok"
+        "wiki": "en:Ragnar_Lodbrok",
+        "qid": "Q314492"
       },
       {
         "name": "Rudyard Kipling",
-        "wiki": "vi:Rudyard_Kipling"
+        "wiki": "vi:Rudyard_Kipling",
+        "qid": "Q34743"
       }
     ],
     "route": [
@@ -11459,7 +12241,12 @@
         "city": "Paris",
         "url": "https://www.crypte.paris.fr/"
       }
-    ]
+    ],
+    "qid": "Q3485986",
+    "life": {
+      "object": "Bia rune U 344",
+      "text": "Tấm bia mang tên Ulf, một người giàu có ở làng Borresta, Uppland.[6] Dòng chữ rune kể ông đã nhận ba khoản tiền ở Anh: khoản đầu do Tosti trả, rồi Þorketill, rồi Knútr.[7] Bia bằng đá granite, ban đầu dựng trên đất của Ulf, nay đứng cạnh nhà thờ Orkesta.[6][7] Một tấm thứ hai, do con trai ông là Karse cùng một người nữa dựng để tưởng nhớ cha, đã thất lạc; chữ trên đó chỉ còn nhờ một bản vẽ thế kỷ 17, kèm lời cầu Chúa phù hộ linh hồn ông.[6] Các nhà nghiên cứu cho rằng Ulf góp phần đưa đạo Cơ Đốc vào Thụy Điển.[6] Ai cầm đục thì chưa rõ: Runkartan ghi thợ khắc Åsmund, còn giáo xứ cho rằng Ulf có thể tự khắc vài tấm bia.[7][6]"
+    }
   },
   {
     "id": "erik-do-greenland",
@@ -11592,15 +12379,18 @@
     "people": [
       {
         "name": "Erik Thorvaldsson",
-        "wiki": "en:Erik_the_Red"
+        "wiki": "en:Erik_the_Red",
+        "qid": "Q172345"
       },
       {
         "name": "Leif Erikson",
-        "wiki": "en:Leif_Erikson"
+        "wiki": "en:Leif_Erikson",
+        "qid": "Q42838"
       },
       {
         "name": "Gunnbjörn Ulfsson",
-        "wiki": "en:Gunnbjörn_Ulfsson"
+        "wiki": "en:Gunnbjörn_Ulfsson",
+        "qid": "Q352985"
       }
     ],
     "route": [
@@ -11690,7 +12480,8 @@
         "date": "2026-11-30",
         "text": "Đôi cột gỗ chạm khắc được mô tả là của thừa kế, bỏ chi tiết cha Erik mang chúng từ Na Uy sang."
       }
-    ]
+    ],
+    "qid": "Q172345"
   },
   {
     "id": "sat-thu-alamut",
@@ -11822,15 +12613,18 @@
     "people": [
       {
         "name": "Hassan-i Sabbah",
-        "wiki": "en:Hassan-i_Sabbah"
+        "wiki": "en:Hassan-i_Sabbah",
+        "qid": "Q124745907"
       },
       {
         "name": "Nizam al-Mulk",
-        "wiki": "en:Nizam_al-Mulk"
+        "wiki": "en:Nizam_al-Mulk",
+        "qid": "Q298427"
       },
       {
         "name": "Marco Polo",
-        "wiki": "vi:Marco_Polo"
+        "wiki": "vi:Marco_Polo",
+        "qid": "Q6101"
       }
     ],
     "claims": [
@@ -11872,7 +12666,8 @@
         "date": "2026-11-30",
         "text": "Rukn al-Din đầu hàng năm 1256, còn tháng 12 năm 1256 là lúc quân Mông Cổ lên pháo đài Alamut."
       }
-    ]
+    ],
+    "qid": "Q187715"
   },
   {
     "id": "mong-co-danh-nhat",
@@ -12003,11 +12798,13 @@
     "people": [
       {
         "name": "Hốt Tất Liệt",
-        "wiki": "vi:Hốt_Tất_Liệt"
+        "wiki": "vi:Hốt_Tất_Liệt",
+        "qid": "Q7523"
       },
       {
         "name": "Hōjō Tokimune",
-        "wiki": "en:Hōjō_Tokimune"
+        "wiki": "en:Hōjō_Tokimune",
+        "qid": "Q430964"
       }
     ],
     "route": [
@@ -12074,7 +12871,12 @@
         "date": "2026-11-30",
         "text": "Sửa: câu \"một trận bão lớn nổi lên\" năm 1274 là lời Delgado dẫn sử Trung Hoa; phần Nhật Bản truyện của Nguyên sử không nhắc đến bão mà chỉ chép quân Nguyên rối loạn, hết tên rồi rút về."
       }
-    ]
+    ],
+    "qid": "Q208156",
+    "life": {
+      "object": "Mỏ neo và đồ vật từ xác tàu ở Takashima",
+      "text": "Mỏ neo lớn nhất tìm thấy ngoài đảo Takashima nặng hơn một tấn, thanh ngang bằng gỗ sồi đỏ dài 23 feet, khoảng 7 m, và cả gỗ lẫn đá granite đều từ Phúc Kiến.[2] Khoảng 99% hiện vật dưới đáy biển là đồ Trung Hoa.[2] Những người đầu tiên chạm vào chúng là ngư dân vịnh Imari, đời này qua đời khác kéo lưới lên những chiếc bình gốm.[2] Năm 1980, một chiếc ấn đồng vuông còn nằm lẫn trong hộp đồ nghề của một ngư dân; chữ Hán và chữ Phags-pa trên đó cho biết đây là ấn riêng của một chỉ huy quân Mông Cổ.[2] Dưới biển còn có lược đồi mồi, giáp da đỏ, và một chiếc bát vẽ tên chủ nhân, một viên chỉ huy họ Weng.[2]"
+    }
   },
   {
     "id": "tau-vasa",
@@ -12146,6 +12948,27 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1386229417",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Vasa, Life on board",
+        "url": "https://www.vasamuseet.se/en/explore/vasa-history/life-on-board/",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260606011741/https://www.vasamuseet.se/en/explore/vasa-history/life-on-board",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Bảo tàng Vasa, The skeletons (nghiên cứu về những người chết trên tàu)",
+        "url": "https://www.vasamuseet.se/en/research/skeletons",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20220119065503/https://www.vasamuseet.se/en/research/skeletons",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Đại học Uppsala, thông cáo báo chí: One of Vasa's crewmen was a woman (4 tháng 4 năm 2023)",
+        "url": "https://www.uu.se/en/press/press-releases/2023/2023-04-04-one-of-vasas-crewmen-was-a-woman",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20260813234058/https://www.uu.se/en/press/press-releases/2023/2023-04-04-one-of-vasas-crewmen-was-a-woman",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "bien",
@@ -12194,6 +13017,23 @@
         "alt": "Thân tàu gỗ nâu sẫm chạm khắc nhiều hình trong nhà bảo tàng",
         "color": true,
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "file": "File:Gustav II Adolf (1594-1632), king Gustavus Adolphus of Sweden - Nationalmuseum - 154684.tif",
+        "caption": "Chân dung toàn thân vua Gustav II Adolf, người duyệt số đo của Vasa và gửi thư thúc tàu ra khơi, sơn dầu trên vải, vẽ trong nửa đầu thế kỷ 17 bởi một họa sĩ không rõ tên. Bức tranh cao gần hai mét, cho thấy hình ảnh nhà vua mà triều đình muốn thần dân nhìn thấy.",
+        "credit": "Hiện vật: họa sĩ không rõ tên, Thụy Điển; ảnh: Nationalmuseum (Per-Åke Persson), Wikimedia Commons, phạm vi công cộng",
+        "alt": "Nhà vua đứng toàn thân trong bộ giáp, cổ áo ren trắng, cạnh mũ giáp cắm lông đỏ",
+        "color": true,
+        "obj": {
+          "what": "Chân dung Gustav II Adolf (1594-1632), vua Thụy Điển",
+          "date": "nửa đầu thế kỷ 17",
+          "material": "sơn dầu trên vải, 195 x 119 cm",
+          "where": "Nationalmuseum, Stockholm",
+          "inv": "NMGrh 4941",
+          "url": "https://collection.nationalmuseum.se/sv/collection/item/154684/"
+        },
+        "img": "a0398b1a4958",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
       }
     ],
     "date": "08-10",
@@ -12204,11 +13044,13 @@
     "people": [
       {
         "name": "Gustav II Adolf",
-        "wiki": "en:Gustavus_Adolphus"
+        "wiki": "en:Gustavus_Adolphus",
+        "qid": "Q52938"
       },
       {
         "name": "Anders Franzén",
-        "wiki": "en:Anders_Franzén"
+        "wiki": "en:Anders_Franzén",
+        "qid": "Q1187549"
       }
     ],
     "claims": [
@@ -12250,7 +13092,12 @@
         "date": "2026-11-30",
         "text": "Hướng gió hôm tàu chìm: Bảo tàng Vasa ghi gió từ hướng nam; đoạn mở đầu bỏ chi tiết \"tây nam\"."
       }
-    ]
+    ],
+    "qid": "Q219821",
+    "life": {
+      "object": "tàu Vasa",
+      "text": "Nếu ra trận, Vasa sẽ chở 133 thủy thủ và 300 lính. Lính chỉ lên tàu khi tàu đi chiến đấu, nên hôm tàu chìm họ chưa có mặt.[7] Khoảng 450 người sẽ phải chen nhau trong chưa đầy 600 mét vuông và ngủ theo ca.[7] Họ ăn theo nhóm sáu, bảy người chung một bát: thịt muối, đậu khô, bánh mì, và uống bia nhẹ từ một cốc gỗ chung.[7] Trong khoảng 30 người chết năm 1628, sử sách chỉ ghi tên một người: Hans Jonsson, một người cũng mang hàm thuyền trưởng.[8] Các nhà khảo cổ tìm được xương của ít nhất 17 người, mỗi bộ được gắn một chữ cái rồi một cái tên, như Adam, Beata.[8] Năm 2023, phân tích ADN cho thấy bộ xương G, vốn được coi là đàn ông, thật ra là một phụ nữ.[9]"
+    }
   },
   {
     "id": "phu-thuy-salem",
@@ -12365,15 +13212,18 @@
     "people": [
       {
         "name": "Tituba",
-        "wiki": "en:Tituba"
+        "wiki": "en:Tituba",
+        "qid": "Q1986812"
       },
       {
         "name": "Giles Corey",
-        "wiki": "en:Giles_Corey"
+        "wiki": "en:Giles_Corey",
+        "qid": "Q1354988"
       },
       {
         "name": "Samuel Sewall",
-        "wiki": "en:Samuel_Sewall"
+        "wiki": "en:Samuel_Sewall",
+        "qid": "Q635786"
       }
     ],
     "claims": [
@@ -12427,7 +13277,8 @@
         "city": "Salem",
         "url": "https://salemwitchmuseum.com/"
       }
-    ]
+    ],
+    "qid": "Q219698"
   },
   {
     "id": "isandlwana",
@@ -12576,15 +13427,18 @@
     "people": [
       {
         "name": "Cetshwayo",
-        "wiki": "en:Cetshwayo"
+        "wiki": "en:Cetshwayo",
+        "qid": "Q380403"
       },
       {
         "name": "Lord Chelmsford",
-        "wiki": "en:Frederic_Thesiger,_2nd_Baron_Chelmsford"
+        "wiki": "en:Frederic_Thesiger,_2nd_Baron_Chelmsford",
+        "qid": "Q336300"
       },
       {
         "name": "Henry Bartle Frere",
-        "wiki": "en:Henry_Bartle_Frere"
+        "wiki": "en:Henry_Bartle_Frere",
+        "qid": "Q950220"
       }
     ],
     "route": [
@@ -12652,7 +13506,8 @@
         "date": "2026-11-30",
         "text": "Chuyện thùng đạn: chỉ chi tiết nắp thùng bị vít chặt là của Smith-Dorrien; vít gỉ, thiếu tuốc nơ vít và quy định mở từng thùng nay được ghi là của các bản kể khác."
       }
-    ]
+    ],
+    "qid": "Q747589"
   },
   {
     "id": "loi-nguyen-tutankhamun",
@@ -12722,6 +13577,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1385522147",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Metropolitan, Floral Collar from Tutankhamun's Embalming Cache, số hiệu 09.184.214",
+        "url": "https://www.metmuseum.org/art/collection/search/548831",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260325185022/https://www.metmuseum.org/art/collection/search/548831",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "bian",
@@ -12769,6 +13631,23 @@
         "alt": "Thung lũng đá vàng khô cằn với lối vào hầm mộ",
         "color": true,
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      {
+        "file": "File:Floral Collar from Tutankhamun's Embalming Cache MET DP274360.jpg",
+        "caption": "Vòng cổ kết bằng hoa, lá, quả mọng và hạt sứ xanh trên nền giấy cói, làm cho tang lễ Tutankhamun khoảng năm 1328 đến 1318 TCN. Nó nằm trong kho đồ ướp xác KV54, được tìm thấy năm 1907, mười lăm năm trước khi Carter mở ngôi mộ. Đáng nhìn vì cánh hoa từ một đám tang hơn ba nghìn năm trước vẫn còn giữ được hình.",
+        "credit": "Hiện vật: Ai Cập cổ đại, triều Tutankhamun; ảnh: Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Vòng cổ hình bán nguyệt kết nhiều hàng lá khô, cánh hoa và hạt xanh",
+        "color": true,
+        "obj": {
+          "what": "Vòng cổ hoa từ kho đồ ướp xác của Tutankhamun",
+          "date": "khoảng 1328 đến 1318 TCN",
+          "material": "giấy cói, lá ô liu, lá persea, hoa xa cúc lam, cánh sen xanh, hoa Picris, quả cà dại, sứ faience, vải lanh",
+          "where": "Metropolitan Museum of Art, New York",
+          "inv": "09.184.214",
+          "url": "https://www.metmuseum.org/art/collection/search/548831"
+        },
+        "img": "aca60b28a733",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "11-04",
@@ -12783,15 +13662,18 @@
     "people": [
       {
         "name": "Howard Carter",
-        "wiki": "en:Howard_Carter"
+        "wiki": "en:Howard_Carter",
+        "qid": "Q133682"
       },
       {
         "name": "Lord Carnarvon",
-        "wiki": "en:George_Herbert,_5th_Earl_of_Carnarvon"
+        "wiki": "en:George_Herbert,_5th_Earl_of_Carnarvon",
+        "qid": "Q158765"
       },
       {
         "name": "Arthur Conan Doyle",
-        "wiki": "en:Arthur_Conan_Doyle"
+        "wiki": "en:Arthur_Conan_Doyle",
+        "qid": "Q35610"
       }
     ],
     "claims": [
@@ -12826,7 +13708,12 @@
         "city": "Giza",
         "url": "https://grandegyptianmuseum.org/"
       }
-    ]
+    ],
+    "qid": "Q465768",
+    "life": {
+      "object": "vòng cổ hoa tang lễ",
+      "text": "Chiếc vòng này không làm cho xác ướp mà cho người sống. Theo Bảo tàng Metropolitan, nó có lẽ đã được đeo trong các nghi lễ ở đám tang nhà vua.[7] Người làm vòng khâu từng hàng cánh hoa, nụ hoa, lá, quả mọng và hạt sứ xanh lên một nền giấy cói, rồi buộc quanh cổ người đeo bằng dây vải lanh.[7] Trong số cây cỏ đã được nhận ra có lá ô liu, hoa xa cúc lam và hoa anh túc.[7] Tang lễ xong, người ta gom vòng hoa, bát đĩa vỡ và các thứ đã dùng trong nghi lễ, cho vào những chum gốm lớn.[7] Năm 1907, đoàn khai quật của Davis và Ayrton tìm thấy những chum ấy trong hố KV54, khoảng ba nghìn ba trăm năm sau.[7]"
+    }
   },
   {
     "id": "chien-dich-mincemeat",
@@ -12959,15 +13846,18 @@
     "people": [
       {
         "name": "Glyndwr Michael",
-        "wiki": "en:Glyndwr_Michael"
+        "wiki": "en:Glyndwr_Michael",
+        "qid": "Q3404928"
       },
       {
         "name": "Ewen Montagu",
-        "wiki": "en:Ewen_Montagu"
+        "wiki": "en:Ewen_Montagu",
+        "qid": "Q366399"
       },
       {
         "name": "Ian Fleming",
-        "wiki": "en:Ian_Fleming"
+        "wiki": "en:Ian_Fleming",
+        "qid": "Q82104"
       }
     ],
     "route": [
@@ -13045,7 +13935,8 @@
         "city": "Kew, London",
         "url": "https://www.nationalarchives.gov.uk/"
       }
-    ]
+    ],
+    "qid": "Q1130522"
   },
   {
     "id": "cuon-sach-bien-chet",
@@ -13166,15 +14057,18 @@
     "people": [
       {
         "name": "Muhammed edh-Dhib",
-        "wiki": "en:Muhammed_edh-Dhib"
+        "wiki": "en:Muhammed_edh-Dhib",
+        "qid": "Q145780"
       },
       {
         "name": "Eleazar Sukenik",
-        "wiki": "en:Eleazar_Sukenik"
+        "wiki": "en:Eleazar_Sukenik",
+        "qid": "Q940013"
       },
       {
         "name": "Roland de Vaux",
-        "wiki": "en:Roland_de_Vaux"
+        "wiki": "en:Roland_de_Vaux",
+        "qid": "Q695459"
       }
     ],
     "route": [
@@ -13257,7 +14151,8 @@
         "date": "2026-11-30",
         "text": "Sửa ví dụ Cuộn Đồng theo bản dịch: \"cách bốn mươi cubit\", không phải \"40 viên gạch\"."
       }
-    ]
+    ],
+    "qid": "Q145780"
   },
   {
     "id": "mars-climate-orbiter",
@@ -13400,7 +14295,8 @@
         "text": "Khối lượng lúc phóng: báo cáo điều tra của NASA ghi 629 kg; con số 638 kg trước đây nay được nêu là của tài liệu khác."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q574464"
   },
   {
     "id": "kho-bau-staffordshire",
@@ -13566,7 +14462,8 @@
         "src": "https://en.wikipedia.org/wiki/Staffordshire_Hoard"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q1135210"
   },
   {
     "id": "vua-duoi-bai-do-xe",
@@ -13633,6 +14530,13 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1387385493",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "ScienceDaily (theo Đại học Leicester), King Richard III found in 'untidy lozenge-shaped grave' (2013), về bài của Richard Buckley và cộng sự trên Antiquity",
+        "url": "https://www.sciencedaily.com/releases/2013/05/130523223744.htm",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260412061511/https://www.sciencedaily.com/releases/2013/05/130523223744.htm",
+        "accessed": "2026-12-01"
       }
     ],
     "kind": "khampha",
@@ -13676,6 +14580,23 @@
         "img": "bf24b688b0ae",
         "alt": "Người đàn ông tóc bạc nhìn thẳng vào ống kính",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "File:England, Richard III, 1483-1485 - Angel (obverse) - 1969.168.a - Cleveland Museum of Art.jpg",
+        "caption": "Đồng angel bằng vàng đúc dưới triều Richard III, trong khoảng năm 1483 đến 1485, nặng khoảng 5,1 gam. Mặt này khắc con thuyền mang khiên huy hiệu, chữ R của nhà vua và đóa hồng nhà York, dấu ấn của hơn hai năm ông trị vì trước trận Bosworth.",
+        "credit": "Hiện vật: tiền đúc nước Anh thời Richard III; ảnh: Cleveland Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Đồng tiền vàng khắc con thuyền, khiên huy hiệu, chữ R và bông hồng",
+        "color": true,
+        "obj": {
+          "what": "Angel: St. George Slaying the Dragon (obverse); Ship with Shield of Arms and Cross (reverse)",
+          "date": "1483-85",
+          "material": "vàng; đường kính 2,8 cm, nặng 5,126 g",
+          "where": "Cleveland Museum of Art, Cleveland",
+          "inv": "1969.168",
+          "url": "https://www.clevelandart.org/art/1969.168"
+        },
+        "img": "c90015b375bf",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "date": "08-25",
@@ -13690,15 +14611,18 @@
     "people": [
       {
         "name": "Richard III",
-        "wiki": "en:Richard_III_of_England"
+        "wiki": "en:Richard_III_of_England",
+        "qid": "Q133028"
       },
       {
         "name": "Philippa Langley",
-        "wiki": "en:Philippa_Langley"
+        "wiki": "en:Philippa_Langley",
+        "qid": "Q7184728"
       },
       {
         "name": "Shakespeare",
-        "wiki": "en:William_Shakespeare"
+        "wiki": "en:William_Shakespeare",
+        "qid": "Q692"
       }
     ],
     "route": [
@@ -13745,7 +14669,12 @@
         "text": "Nghiên cứu so ADN nhiễm sắc thể Y với năm hậu duệ dòng nam (không phải bốn); bốn người trong số đó khớp với nhau."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q4170280",
+    "life": {
+      "object": "Huyệt mộ ở Greyfriars",
+      "text": "Những người đào huyệt cho Richard III năm 1485 làm việc vội. Huyệt hình thoi méo, miệng rộng đáy hẹp, và quá ngắn so với thi thể, trong khi các ngôi mộ thời Trung cổ khác ở Leicester đều đủ dài, thành thẳng đứng.[6] Thi hài không quan tài, không vải liệm, phần thân bị ép vào, đầu tựa vào một góc huyệt, và hai tay có thể vẫn bị trói.[6] Vì hài cốt nằm lệch một bên, các nhà khảo cổ cho rằng có lẽ một người đã đứng sẵn dưới huyệt để đỡ xác xuống, rồi không ai sửa lại tư thế.[6] Dù vậy, chỗ chôn là vị trí danh dự dưới gian hợp xướng.[2] Sử gia Polydore Vergil chép rằng nhà vua được chôn \"không nghi lễ, không tang lễ long trọng\".[6]"
+    }
   },
   {
     "id": "co-loa-no-than",
@@ -13899,15 +14828,18 @@
     "people": [
       {
         "name": "An Dương Vương",
-        "wiki": "vi:An_Dương_Vương"
+        "wiki": "vi:An_Dương_Vương",
+        "qid": "Q1274690"
       },
       {
         "name": "Triệu Đà",
-        "wiki": "vi:Triệu_Đà"
+        "wiki": "vi:Triệu_Đà",
+        "qid": "Q701895"
       },
       {
         "name": "Ngô Sĩ Liên",
-        "wiki": "vi:Ngô_Sĩ_Liên"
+        "wiki": "vi:Ngô_Sĩ_Liên",
+        "qid": "Q716585"
       }
     ],
     "claims": [
@@ -13960,7 +14892,12 @@
         "date": "2026-11-30",
         "text": "Bỏ câu nói Cổ Loa cho ra hai chiếc lẫy nỏ bằng đồng nay ở Bảo tàng Lịch sử quốc gia, vì không tìm được nguồn xác nhận."
       }
-    ]
+    ],
+    "qid": "Q798059",
+    "life": {
+      "object": "mũi tên đồng Cổ Loa",
+      "text": "Không ai biết tên những người thợ đúc mũi tên ở Cổ Loa, nhưng dấu vết họ để lại ở khu Đền Thượng thì nhiều. Có những lò đúc với hố sâu và đất nung đỏ, chỗ đặt ống thổi gió vào lò, và lớp than tro dày nhất quanh miệng lò.[4] Quanh đó là mảnh nồi nấu đồng, cục xỉ đồng, đá nguyên liệu để làm khuôn, cùng những mang khuôn vỡ và phế phẩm bị bỏ lại.[4] Đồng có lẽ được gom từ nhiều nơi: ở Mả Tre, một trống đồng Đông Sơn chứa hàng trăm hiện vật và phế liệu đồng, được cho là chỗ thu gom nguyên liệu cho một mẻ đúc lớn.[4] Theo TS Lại Văn Tới, đây là một \"quan xưởng\" do nhà nước tổ chức và quản lý chặt chẽ.[4]"
+    }
   },
   {
     "id": "trong-dong-dong-son",
@@ -14052,6 +14989,20 @@
         "type": "baochi",
         "archive": "https://web.archive.org/web/20250320205655/https://tuoitre.vn/cong-nhan-30-bao-vat-quoc-gia-514357.htm",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Việt Nam News (qua VietNamNet), Bronze drum moulding methods revealed (31 tháng 12 năm 2014)",
+        "url": "https://vietnamnet.vn/en/bronze-drum-moulding-methods-revealed-E120032.html",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20230603145300/https://vietnamnet.vn/en/bronze-drum-moulding-methods-revealed-E120032.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Bảo tàng Nghệ thuật Metropolitan, Miniature Drum with Four Frogs (số hiệu 2000.284.57), trang hiện vật",
+        "url": "https://www.metmuseum.org/art/collection/search/39209",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260417091844/https://www.metmuseum.org/art/collection/search/39209",
+        "accessed": "2026-12-01"
       }
     ],
     "images": [
@@ -14114,6 +15065,39 @@
           "date": "Quang Trung năm thứ ba (1790)"
         },
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:MET 29G A30R4.jpg",
+        "caption": "Mặt một chiếc trống kiểu Pejeng tìm thấy trên đảo Sumba, Indonesia, khoảng năm 500 TCN đến năm 300, nay ở Bảo tàng Metropolitan, New York. Cũng ngôi sao ở giữa như trống Ngọc Lũ, nhưng mặt trống được đúc rời rồi hàn vào thân, đúng kiểu trống người Indonesia tự làm.",
+        "credit": "Hiện vật: Indonesia (Sumba), thời đồ đồng và sắt; ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Mặt trống đồng phủ gỉ xanh, ngôi sao ở giữa, vành hoa văn xoắn quanh",
+        "color": true,
+        "obj": {
+          "what": "Mặt trống kiểu Pejeng",
+          "date": "khoảng năm 500 TCN đến năm 300",
+          "material": "đồng",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "2000.284.51",
+          "url": "https://www.metmuseum.org/art/collection/search/37755"
+        },
+        "img": "63dd24a2c710",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "File:Short Sword MET 269676.jpg",
+        "caption": "Thanh đoản kiếm chuôi đồng, lưỡi sắt, dài 61 cm, khoảng thế kỷ 5 đến thế kỷ 2 TCN, được cho là từ Thanh Hóa, nay ở Bảo tàng Metropolitan, New York. Chuôi kiếm trang trí những đường xoắn nối nhau, cùng loại hoa văn với trống Đông Sơn.",
+        "credit": "Hiện vật: văn hóa Đông Sơn, Việt Nam; ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Ảnh đen trắng thanh kiếm ngắn hơi cong, chuôi kim loại chạm hoa văn",
+        "obj": {
+          "what": "Đoản kiếm",
+          "date": "khoảng thế kỷ 5 đến thế kỷ 2 TCN",
+          "material": "đồng, sắt",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "2000.139",
+          "url": "https://www.metmuseum.org/art/collection/search/25370"
+        },
+        "img": "2bbc02e9c8b0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "fact": "Bạn có biết: trên rìa mặt trống Ngọc Lũ có những vết lõm nhỏ, là dấu vết của các con kê còn để lại khi đúc trống.",
@@ -14122,7 +15106,8 @@
     "people": [
       {
         "name": "Mã Viện",
-        "wiki": "vi:Mã_Viện"
+        "wiki": "vi:Mã_Viện",
+        "qid": "Q953191"
       }
     ],
     "claims": [
@@ -14185,7 +15170,12 @@
         "date": "2026-11-30",
         "text": "Năm 2012 trống Ngọc Lũ được công nhận trong đợt đầu 30 bảo vật quốc gia; bỏ ý \"đứng đầu danh sách\"."
       }
-    ]
+    ],
+    "qid": "Q1078822",
+    "life": {
+      "object": "trống đồng Đông Sơn",
+      "text": "Thợ đúc trống để lại rất ít dấu vết, vì khuôn thường bị đập bỏ sau khi đúc. Cuối năm 2014, các nhà khảo cổ Việt Nam và Nhật Bản công bố những mảnh khuôn trống bằng gốm ở thành Luy Lâu, Bắc Ninh, trong lớp đất thế kỷ 4.[10] Theo cách họ dựng lại, người thợ nặn khuôn đất trên bàn xoay, phủ lớp đất thứ hai chừa khe cho đồng chảy vào, rồi khắc hoa văn lên cả hai lớp.[10] Cạnh đó còn một phễu rót đồng và một chốt trục bàn xoay.[10] Xưởng ấy muộn hơn trống Ngọc Lũ nhiều thế kỷ. Bảo tàng Metropolitan ghi rằng trống Đông Sơn thường nằm trong mộ, và có lẽ được dùng trong chiến tranh và tang lễ.[11]"
+    }
   },
   {
     "id": "oc-eo-phu-nam",
@@ -14338,11 +15328,13 @@
     "people": [
       {
         "name": "Antoninus Pius",
-        "wiki": "vi:Antoninus_Pius"
+        "wiki": "vi:Antoninus_Pius",
+        "qid": "Q1429"
       },
       {
         "name": "Hà Văn Tấn",
-        "wiki": "vi:Hà_Văn_Tấn"
+        "wiki": "vi:Hà_Văn_Tấn",
+        "qid": "Q5951408"
       }
     ],
     "claims": [
@@ -14407,7 +15399,8 @@
         "city": "Hà Nội",
         "url": "https://baotanglichsuquocgia.vn/"
       }
-    ]
+    ],
+    "qid": "Q2344822"
   },
   {
     "id": "my-son-champa",
@@ -14480,6 +15473,20 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1383111130",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Wikipedia: Champa",
+        "url": "https://en.wikipedia.org/wiki/Champa",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1388140234",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Metropolitan Museum of Art, Head of Shiva (lingakosha), số hiệu 1996.239",
+        "url": "https://www.metmuseum.org/art/collection/search/38905",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260309100432/https://www.metmuseum.org/art/collection/search/38905",
+        "accessed": "2026-12-01"
       }
     ],
     "images": [
@@ -14526,6 +15533,39 @@
         "alt": "Bệ đá vuông có linga giữa nền gạch và tường vỡ",
         "color": true,
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      {
+        "file": "File:MET DP291638.jpg",
+        "caption": "Đầu thần Shiva bằng vàng và bạc gò, cao 17 cm, có lẽ từ tỉnh Quảng Nam, cuối thế kỷ 9 đến thế kỷ 10. Nó từng gắn trên một ống bọc bạc chụp lên linga, loại lễ vật mà các vua Chăm dâng cho những ngôi đền như ở Mỹ Sơn.",
+        "credit": "Hiện vật: Chăm Pa; ảnh: Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Khuôn mặt thần bằng kim loại vàng, tóc búi cao, mắt thứ ba giữa trán",
+        "color": true,
+        "obj": {
+          "what": "Đầu Shiva (lingakosha), từ ống bọc linga",
+          "date": "cuối thế kỷ 9 đến thế kỷ 10",
+          "material": "vàng và bạc gò nổi, cao 17,1 cm",
+          "where": "Metropolitan Museum of Art, New York",
+          "inv": "1996.239",
+          "url": "https://www.metmuseum.org/art/collection/search/38905"
+        },
+        "img": "a9af53c79153",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "File:MET 1982 382.jpeg",
+        "caption": "Tấm trán cửa bằng đá của Chăm Pa, khoảng nửa đầu thế kỷ 10 hoặc sớm hơn: thần Shiva ngồi trên bò thần Nandi, hai bên là các vợ của thần. Shiva cũng là vị thần mà cả thung lũng Mỹ Sơn được dâng cho.",
+        "credit": "Hiện vật: Chăm Pa; ảnh: Metropolitan Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Phù điêu đá hình vòm: vị thần ngồi trên bò, hai bên hai nữ thần trên đài sen",
+        "obj": {
+          "what": "Shiva ngồi trên Nandi, hai bên là các vợ (trán cửa)",
+          "date": "khoảng nửa đầu thế kỷ 10 hoặc sớm hơn",
+          "material": "đá, 59,6 x 99,8 cm",
+          "where": "Metropolitan Museum of Art, New York",
+          "inv": "1982.382",
+          "url": "https://www.metmuseum.org/art/collection/search/38313"
+        },
+        "img": "9184c103ce04",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Theo bản dịch tiếng Anh của bia, cuối văn bản là lời xin các vua đời sau: \"vì thương ta, đừng phá những gì ta đã dâng\".",
@@ -14539,11 +15579,13 @@
     "people": [
       {
         "name": "Bhadravarman I",
-        "wiki": "en:Bhadravarman_I"
+        "wiki": "en:Bhadravarman_I",
+        "qid": "Q5433550"
       },
       {
         "name": "Henri Parmentier",
-        "wiki": "en:Henri_Parmentier"
+        "wiki": "en:Henri_Parmentier",
+        "qid": "Q1073926"
       }
     ],
     "claims": [
@@ -14596,7 +15638,12 @@
         "date": "2026-11-30",
         "text": "Năm phát hiện Mỹ Sơn: Parmentier (1904) ghi Camille Paris báo tin lần đầu năm 1897 hoặc 1898, nghiêng về mốc 1898."
       }
-    ]
+    ],
+    "qid": "Q391406",
+    "life": {
+      "object": "ống bọc linga (kośa)",
+      "text": "Kośa là một ống bọc bằng kim loại quý, chụp lên linga.[7] Dâng kośa để trang hoàng linga là nét riêng của đạo Shiva ở Chăm Pa, và các vua Chăm đặt tên cho những chiếc kośa đặc biệt như đặt tên cho chính linga.[7] Theo các nhà nghiên cứu, tục này bắt đầu từ vua Prakasadharma, trị vì từ năm 653 đến khoảng năm 687, người lấy hiệu Vikrantavarman khi lên ngôi.[4] Một bệ tròn ở đền E1 của Mỹ Sơn còn mang dòng chữ khắc, theo bản dịch tiếng Anh: \"Kośa này được dâng lên Vikrantavarman, vua của các vua hùng mạnh nhất\".[4] Chiếc đầu Shiva bằng vàng nay ở New York từng gắn trên một ống bọc bằng bạc như vậy.[8]"
+    }
   },
   {
     "id": "doi-hoang-sa",
@@ -14773,15 +15820,18 @@
     "people": [
       {
         "name": "Lê Quý Đôn",
-        "wiki": "vi:Lê_Quý_Đôn"
+        "wiki": "vi:Lê_Quý_Đôn",
+        "qid": "Q703747"
       },
       {
         "name": "Gia Long",
-        "wiki": "vi:Gia_Long"
+        "wiki": "vi:Gia_Long",
+        "qid": "Q210417"
       },
       {
         "name": "Minh Mạng",
-        "wiki": "vi:Minh_Mạng"
+        "wiki": "vi:Minh_Mạng",
+        "qid": "Q434419"
       }
     ],
     "route": [
@@ -14870,7 +15920,8 @@
         "date": "2026-11-30",
         "text": "Phạm Hữu Nhật: thay \"mất tích trên biển năm 1854\" bằng: một lần ra khơi không trở về, bia mộ chiêu hồn ghi năm Giáp Dần 1854."
       }
-    ]
+    ],
+    "qid": "Q10771757"
   },
   {
     "id": "ly-chieu-hoang",
@@ -14991,15 +16042,18 @@
     "people": [
       {
         "name": "Lý Chiêu Hoàng",
-        "wiki": "vi:Lý_Chiêu_Hoàng"
+        "wiki": "vi:Lý_Chiêu_Hoàng",
+        "qid": "Q713251"
       },
       {
         "name": "Trần Thủ Độ",
-        "wiki": "vi:Trần_Thủ_Độ"
+        "wiki": "vi:Trần_Thủ_Độ",
+        "qid": "Q712473"
       },
       {
         "name": "Trần Cảnh",
-        "wiki": "vi:Trần_Thái_Tông"
+        "wiki": "vi:Trần_Thái_Tông",
+        "qid": "Q713224"
       }
     ],
     "claims": [
@@ -15061,7 +16115,8 @@
         "date": "2026-11-30",
         "text": "Thời điểm truyền ngôi: ghi thêm rằng Đại Việt sử lược chép Huệ Tông nhường ngôi cho Chiêu Hoàng vào tháng 6 năm 1225, khác với tháng 10 năm 1224 của Toàn thư."
       }
-    ]
+    ],
+    "qid": "Q713251"
   },
   {
     "id": "tau-dam-belitung",
@@ -15124,6 +16179,16 @@
         "type": "bachkhoa",
         "archive": "https://web.archive.org/web/20260718085024/https://traffickingculture.org/encyclopedia/case-studies/biletung-shipwreck/",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Kan Shuyi (Bảo tàng Văn minh châu Á), Sunken Treasure: A Ninth Century Shipwreck (Roots.gov.sg, Ủy ban Di sản Quốc gia Singapore)",
+        "url": "https://www.roots.gov.sg/en/stories-landing/stories/sunken-treasure-a-ninth-century-shipwreck/story",
+        "type": "baochi"
+      },
+      {
+        "label": "Bảo tàng Văn minh châu Á, Bowl with inscription (lò Trường Sa, khoảng thập niên 830), số hiệu 2005.1-00572",
+        "url": "https://www.roots.gov.sg/Collection-Landing/listing/1310036",
+        "type": "baochi"
       }
     ],
     "images": [
@@ -15231,7 +16296,12 @@
         "date": "2026-11-30",
         "text": "Không còn ghi chiếc cốc vàng hình bát giác là cốc vàng thời Đường lớn nhất: nguồn chỉ nói lô hàng có chiếc cốc vàng thời Đường lớn nhất từng tìm thấy, không nói đó là chiếc bát giác."
       }
-    ]
+    ],
+    "qid": "Q3589078",
+    "life": {
+      "object": "bát gốm Trường Sa",
+      "text": "Theo giám tuyển Kan Shuyi của Bảo tàng Văn minh châu Á, bát Trường Sa trên tàu do rất nhiều thợ gốm khác nhau làm ra, và phần lớn không để lại tên.[5] Một gia đình thì có: trên một chiếc bát, dòng chữ cho biết bát do nhà họ Phàn ở Thạch Chử, Hồ Nam, làm.[6] Thợ Trường Sa là những người đầu tiên lấy chữ viết làm hoa văn chính, và chữ ấy cũng là cách quảng cáo hàng của họ.[6] Ở đầu kia chuyến hàng là thủy thủ đoàn, có lẽ gồm nhiều dân tộc: thương nhân Ả Rập hoặc Ba Tư thuê thuyền, thủy thủ được tuyển thêm ở Ấn Độ và Đông Nam Á.[5] Một nghiên mực trong xác tàu gợi ý rằng có cả thương nhân người Hoa đi cùng.[5]"
+    }
   },
   {
     "id": "tau-dam-cu-lao-cham",
@@ -15307,6 +16377,13 @@
         "type": "bachkhoa",
         "archive": "https://vi.wikipedia.org/w/index.php?oldid=75660487",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Nghệ thuật Metropolitan, Dish with bird in clouds (số hiệu 2023.585), trang hiện vật",
+        "url": "https://www.metmuseum.org/art/collection/search/828473",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20250423092803/https://www.metmuseum.org/art/collection/search/828473",
+        "accessed": "2026-12-01"
       }
     ],
     "images": [
@@ -15375,6 +16452,23 @@
           "where": "Bảo tàng Nghệ thuật Á châu, San Francisco"
         },
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:MET DT6122.jpg",
+        "caption": "Đĩa lớn men lam vẽ hoa mẫu đơn, gốm Việt thế kỷ 15, đường kính 44,5 cm, nay ở Bảo tàng Metropolitan, New York. Bảo tàng ghi rằng thợ gốm Việt thời ấy cạnh tranh với lò Cảnh Đức Trấn để giành thị trường Đông Nam Á, đúng thứ hàng con tàu Cù Lao Chàm chở đi.",
+        "credit": "Hiện vật: gốm Việt Nam; ảnh: Bảo tàng Nghệ thuật Metropolitan, Wikimedia Commons, CC0",
+        "alt": "Đĩa sứ trắng lớn vẽ chùm hoa mẫu đơn xanh lam, vành hoa văn quanh",
+        "color": true,
+        "obj": {
+          "what": "Đĩa vẽ hoa mẫu đơn",
+          "date": "thế kỷ 15",
+          "material": "gốm sành vẽ lam dưới men trong",
+          "where": "Bảo tàng Nghệ thuật Metropolitan, New York",
+          "inv": "1989.157",
+          "url": "https://www.metmuseum.org/art/collection/search/37451"
+        },
+        "img": "a895dd8d3e6a",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Đây là con tàu đầu tiên được biết chỉ chở toàn gốm Việt.",
@@ -15384,7 +16478,8 @@
     "people": [
       {
         "name": "Mensun Bound",
-        "wiki": "en:Mensun_Bound"
+        "wiki": "en:Mensun_Bound",
+        "qid": "Q6817368"
       }
     ],
     "claims": [
@@ -15439,7 +16534,12 @@
         "city": "Hà Nội",
         "url": "https://baotanglichsu.vn/"
       }
-    ]
+    ],
+    "qid": "Q108124283",
+    "life": {
+      "object": "bát đĩa men lam trên tàu",
+      "text": "Mỗi chiếc đĩa trong khoang tàu đã qua tay một người thợ vẽ không ai biết tên. Bảo tàng Metropolitan giữ một chiếc đĩa vẽ con chim bay giữa mây, vớt từ chính con tàu này.[7] Theo bảo tàng, nét bút trên đĩa vẽ rất phóng khoáng, mang mọi dấu hiệu của lối làm hàng loạt, nhưng là của một bàn tay thạo nghề, vẽ men lam với sự tự tin của người đã quen tay.[7] Họa sĩ Nguyễn Thượng Hỷ nhận ra ở đồ gốm trên tàu một lối vẽ thuần Việt: vẽ nét trước, tô màu sau.[2] Người thợ vẽ cho những người mua ở bên kia biển mà mình không bao giờ gặp. Bảo tàng xếp chiếc đĩa vào đầu thế kỷ 16, một dấu hiệu cho thấy niên đại của con tàu vẫn còn được bàn.[7]"
+    }
   },
   {
     "id": "trinh-hoa-ha-tay-duong",
@@ -15571,15 +16671,18 @@
     "people": [
       {
         "name": "Trịnh Hòa",
-        "wiki": "vi:Trịnh_Hòa"
+        "wiki": "vi:Trịnh_Hòa",
+        "qid": "Q7333"
       },
       {
         "name": "Vĩnh Lạc",
-        "wiki": "vi:Minh_Thành_Tổ"
+        "wiki": "vi:Minh_Thành_Tổ",
+        "qid": "Q9965"
       },
       {
         "name": "Mã Hoan",
-        "wiki": "en:Ma_Huan"
+        "wiki": "en:Ma_Huan",
+        "qid": "Q702918"
       }
     ],
     "route": [
@@ -15659,7 +16762,8 @@
         "date": "2026-11-30",
         "text": "Sửa nhận định của Sally Church: vua Vĩnh Lạc dường như làm nhẹ phần thần bí, thay cho câu \"không cho quan dâng biểu mừng\"."
       }
-    ]
+    ],
+    "qid": "Q699127"
   },
   {
     "id": "chu-dat-quan-angkor",
@@ -15742,6 +16846,13 @@
         "type": "nghiencuu",
         "archive": "https://web.archive.org/web/20240908225422/https://so06.tci-thaijo.org/index.php/pub_jss/article/view/158195",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Cleveland Museum of Art, Palanquin Hook, số hiệu 1982.12",
+        "url": "https://clevelandart.org/art/1982.12",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20251220065527/https://www.clevelandart.org/art/1982.12",
+        "accessed": "2026-12-01"
       }
     ],
     "images": [
@@ -15786,6 +16897,22 @@
         "img": "33bd2deea2d3",
         "alt": "Bìa sách tiếng Pháp in chữ đen trên giấy",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Cambodia, Bayon style, 12th-13th century - Palanquin Hook - 1982.12 - Cleveland Museum of Art.tif",
+        "caption": "Móc kiệu bằng đồng, có lẽ từ Angkor, khoảng năm 1175 đến 1230, khoảng một thế kỷ trước khi Chu Đạt Quan đến. Đầu móc là mặt chim thần garuda, giữa móc là một nhân vật cầm kiếm trong tư thế múa; những móc như thế giữ ghế treo của chiếc kiệu mà Chu tả trong sách.",
+        "credit": "Hiện vật: Khmer; ảnh: Cleveland Museum of Art, Wikimedia Commons, CC0",
+        "alt": "Móc đồng xanh cong hình chữ S, chạm chim thần, voi và hình người",
+        "obj": {
+          "what": "Móc kiệu (palanquin hook)",
+          "date": "1175 đến 1230",
+          "material": "đồng, cao 17,4 cm",
+          "where": "Cleveland Museum of Art, Cleveland",
+          "inv": "1982.12",
+          "url": "https://clevelandart.org/art/1982.12"
+        },
+        "img": "574e6ea6cf43",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Ngày nay, trước Sân thượng Voi ở Angkor Thom vẫn còn đúng một dãy mười hai tháp, tên Khmer là Prasat Suor Prat, nghĩa là \"tháp của người đi dây\".",
@@ -15795,15 +16922,18 @@
     "people": [
       {
         "name": "Chu Đạt Quan",
-        "wiki": "vi:Chu_Đạt_Quan"
+        "wiki": "vi:Chu_Đạt_Quan",
+        "qid": "Q197958"
       },
       {
         "name": "Nguyên Thành Tông",
-        "wiki": "vi:Nguyên_Thành_Tông"
+        "wiki": "vi:Nguyên_Thành_Tông",
+        "qid": "Q8468"
       },
       {
         "name": "Paul Pelliot",
-        "wiki": "en:Paul_Pelliot"
+        "wiki": "en:Paul_Pelliot",
+        "qid": "Q368821"
       }
     ],
     "route": [
@@ -15894,7 +17024,12 @@
         "city": "Siem Reap",
         "url": "https://www.autoriteapsara.org/"
       }
-    ]
+    ],
+    "qid": "Q197958",
+    "life": {
+      "object": "móc kiệu bằng đồng",
+      "text": "Chu Đạt Quan tả kỹ chiếc kiệu của người Angkor. Đòn kiệu là một thanh gỗ uốn cong ở giữa, hai đầu vểnh lên, chạm hoa văn và bọc vàng hoặc bạc.[1] Gần mỗi đầu đòn có đóng móc; một tấm vải lớn gấp dày được buộc dây treo vào hai móc, người ngồi trong tấm vải và hai người khiêng.[1] Bốn người khác vác một mái che như mui thuyền, phủ lụa năm màu, chạy theo bên kiệu.[1] Kiệu cũng là thước đo đẳng cấp: đòn kiệu vàng cùng bốn cán lọng vàng là bậc cao nhất, người thấp nhất chỉ được một cán lọng bạc.[1] Theo Bảo tàng Cleveland, chiếc móc đồng này từng giữ một vòng đồng treo ghế ngồi, còn đòn gỗ luồn qua lỗ rỗng phía trên rồi đặt lên vai người khiêng.[8]"
+    }
   },
   {
     "id": "borobudur-bi-lang-quen",
@@ -15909,7 +17044,7 @@
       "## Hai tháng, hai trăm người",
       "Cornelius cùng 200 người đốn cây, đốt cỏ, xúc đất trong hai tháng.[5] Vì sợ công trình sụp đổ, ông không đào hết được các hành lang.[5] Ông gửi báo cáo kèm bản vẽ cho Raffles. Trong cuốn The History of Java năm 1817, Raffles có một đoạn tả ngôi đền nhưng chỉ nhắc việc phát hiện trong vài câu, và ông chưa từng tới tận nơi.[1][5] Dù vậy, ông vẫn được ghi công là người \"tái phát hiện\", vì đã đưa ngôi đền ra trước mắt thế giới.[1][5]",
       "Thật ra Borobudur chưa bao giờ bị quên hoàn toàn. Người Java quanh vùng vẫn biết nó, chỉ là gắn nó với điềm xui. Sách Babad Tanah Jawi kể một kẻ nổi loạn chống vua Mataram năm 1709 gặp họa vì ngôi đền.[5] Sách Babad Mataram kể năm 1757, một thái tử Yogyakarta thương \"người hiệp sĩ bị nhốt trong lồng\", tức pho tượng Phật trong bảo tháp đục lỗ, nên lên thăm.[5] Về cung, thái tử ngã bệnh và chết một ngày sau.[5]",
-      "Năm 1835, Christiaan Lodewijk Hartmann, quan đứng đầu vùng Kedu, làm lộ ra toàn bộ quần thể.[5] Bức ảnh đầu tiên về đền do Isidore van Kinsbergen chụp năm 1872.[5] Nhưng tìm lại được ngôi đền không trả lời được câu hỏi lớn nhất: vì sao người ta bỏ nó đi?",
+      "Năm 1835, Christiaan Lodewijk Hartmann, quan đứng đầu vùng Kedu, làm lộ ra toàn bộ quần thể.[5] Năm 1873, nhiếp ảnh gia Isidore van Kinsbergen được thuê chụp lại ngôi đền một cách có hệ thống.[8] Nhưng tìm lại được ngôi đền không trả lời được câu hỏi lớn nhất: vì sao người ta bỏ nó đi?",
       "## Vì sao bị bỏ rơi",
       "Không có văn bản nào ghi lại việc xây Borobudur hay mục đích của nó. Theo cách phân kỳ của Jacques Dumarçay, việc xây bắt đầu khoảng năm 780 dưới triều Sailendra và hoàn tất khoảng năm 833.[5] Văn bia Karangtengah năm 824 và Tri Tepusan năm 842 có nhắc một công trình thiêng, có thể chính là Borobudur.[5]",
       "Thời điểm người ta thôi hành hương thì không ai biết. Giả thuyết thứ nhất là núi lửa. Trong khoảng năm 928 đến 1006, vua Mpu Sindok dời kinh đô vương quốc Mataram sang Đông Java sau một loạt vụ phun trào.[5] Có ý kiến cho rằng trận phun trào lớn của núi Merapi năm 1006 đã phủ tro khắp Trung Java, nhưng bằng chứng thời đó chưa đủ để khẳng định.[7] Đền nằm giữa hai cặp núi lửa Sindoro, Sumbing và Merbabu, Merapi, nên thuyết tro bụi nghe hợp lý, nhưng vẫn chỉ là thuyết.[5]",
@@ -15968,6 +17103,18 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1369921856",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Quốc gia Singapore (Roots.gov.sg), Statue of Buddha, Borobudur, ảnh của Isidore van Kinsbergen, số hiệu 2011-00701-004",
+        "url": "https://roots.gov.sg/Collection-Landing/listing/1250599",
+        "type": "baochi"
+      },
+      {
+        "label": "Wikipedia: Isidore van Kinsbergen",
+        "url": "https://en.wikipedia.org/wiki/Isidore_van_Kinsbergen",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1343089192",
+        "accessed": "2026-12-01"
       }
     ],
     "images": [
@@ -16011,6 +17158,38 @@
         "img": "ac74c0cf1679",
         "alt": "Các bảo tháp tầng cao bị vỡ, đá vương vãi sau vụ nổ",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "File:Zicht op de noordzijde van de Borobudur met een aantal van de reliëfs en Boeddha nissen Gezicht op den Boro-boedoer genomen vanuit de pasangrahan (titel op object), RP-F-2005-158-41.jpg",
+        "caption": "Mặt bắc và mặt tây Borobudur, Isidore van Kinsbergen chụp từ nhà nghỉ pasanggrahan trong khoảng tháng 9 đến tháng 12 năm 1873. Đây là ngôi đền chỉ vài chục năm sau khi được dọn khỏi rừng, trước mọi đợt trùng tu lớn.",
+        "credit": "Ảnh: Isidore van Kinsbergen; ảnh số hóa: Rijksmuseum, Wikimedia Commons, CC0",
+        "alt": "Ảnh đen trắng cũ chụp các tầng đá xếp bậc của Borobudur",
+        "obj": {
+          "what": "Zicht op de noordzijde van de Borobudur met een aantal van de reliëfs en Boeddha nissen, ảnh của Isidore Kinsbergen",
+          "date": "tháng 9 đến tháng 12 năm 1873",
+          "material": "ảnh in albumin trên giấy bồi bìa, 300 x 400 mm",
+          "where": "Rijksmuseum, Amsterdam",
+          "inv": "RP-F-2005-158-41",
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/Zicht-op-de-noordzijde-van-de-Borobudur-met-een-aantal-van-de-reliefs-en-Boeddha-nissen--6fd48c50516e84c7f3663f9abb9d500b"
+        },
+        "img": "7181b14221da",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "File:Beeld van Boeddha in dharmacakramudra afkomstig uit een van de stupa's van de Borobudur. Idem der coupoles (titel op object), RP-F-2005-158-15.jpg",
+        "caption": "Tượng Phật bắt ấn chuyển pháp luân, lấy từ một trong 72 bảo tháp đục lỗ ở các tầng tròn trên cùng, ảnh Van Kinsbergen năm 1873. Đây là loại tượng mà sách Babad Mataram gọi là \"người hiệp sĩ bị nhốt trong lồng\".",
+        "credit": "Ảnh: Isidore van Kinsbergen; ảnh số hóa: Rijksmuseum, Wikimedia Commons, CC0",
+        "alt": "Tượng Phật đá ngồi kiết già, hai tay đặt trước ngực, nền đen",
+        "obj": {
+          "what": "Beeld van Boeddha in dharmacakramudra afkomstig uit een van de stupa's van de Borobudur, ảnh của Isidore Kinsbergen",
+          "date": "tháng 9 đến tháng 12 năm 1873",
+          "material": "ảnh in albumin trên giấy bồi bìa, 300 x 240 mm",
+          "where": "Rijksmuseum, Amsterdam",
+          "inv": "RP-F-2005-158-15",
+          "url": "https://www.rijksmuseum.nl/en/collection/object/Beeld-van-Boeddha-in-dharmacakramudra-afkomstig-uit-een-van-de-stupas-van-de-Borobudur--b304fbf1aef6a818006bfa33f99af132"
+        },
+        "img": "1dfe23dc83d1",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Sách Babad Mataram kể năm 1757, một thái tử Yogyakarta thương \"người hiệp sĩ bị nhốt trong lồng\", tức pho tượng Phật trong bảo tháp đục lỗ, nên lên thăm.",
@@ -16045,11 +17224,13 @@
     "people": [
       {
         "name": "Thomas Stamford Raffles",
-        "wiki": "vi:Stamford_Raffles"
+        "wiki": "vi:Stamford_Raffles",
+        "qid": "Q130327"
       },
       {
         "name": "B. J. Habibie",
-        "wiki": "en:B._J._Habibie"
+        "wiki": "en:B._J._Habibie",
+        "qid": "Q76156"
       }
     ],
     "claims": [
@@ -16081,7 +17262,7 @@
       "from": "The History of Java, tập 2, chương Antiquities (London: Black, Parbury and Allen và John Murray, 1817), bản quét trên Internet Archive",
       "url": "https://archive.org/details/b22012382_0002"
     },
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "corrections": [
       {
         "date": "2026-11-30",
@@ -16090,8 +17271,17 @@
       {
         "date": "2026-11-30",
         "text": "Sửa câu Raffles \"chỉ nhắc chuyện này vài câu\": sách năm 1817 có một đoạn tả ngôi đền, nhưng chỉ nhắc việc phát hiện trong vài câu."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Sửa năm Kinsbergen chụp Borobudur: các bảo tàng giữ ảnh ghi năm 1873 đến 1874, không phải 1872, và đó không phải những bức ảnh đầu tiên về đền."
       }
-    ]
+    ],
+    "qid": "Q42798",
+    "life": {
+      "object": "Bộ ảnh Borobudur năm 1873",
+      "text": "Người cầm máy là Isidore van Kinsbergen, sinh ở Bruges, đến Batavia năm 1851 làm diễn viên và vẽ phông sân khấu.[8] Ông chuyển sang nghề chụp ảnh từ năm 1855.[8] Hội Batavia thuê ông chụp Borobudur, và công việc kéo dài từ tháng 4 năm 1873 đến tháng 6 năm 1874.[8] Việc dọn dẹp, đào bới và trục trặc kỹ thuật khiến đến tháng 8 ông mới bắt đầu bấm máy, rồi mùa mưa lại làm chậm thêm.[9] Ông chọn những tấm phù điêu và pho tượng còn nguyên vẹn nhất, chụp xiên để thấy độ sâu của nét đục mà người thợ xưa để lại.[9] Thay vì treo màn đen sau tượng, ông che phông nền gốc ngay khi làm ảnh.[8][9] Hội Batavia chê ông chụp quá ít, nhưng hài lòng với chất lượng bản in.[9]"
+    }
   },
   {
     "id": "rach-gam-xoai-mut",
@@ -16196,15 +17386,18 @@
     "people": [
       {
         "name": "Nguyễn Huệ",
-        "wiki": "vi:Quang_Trung"
+        "wiki": "vi:Quang_Trung",
+        "qid": "Q379775"
       },
       {
         "name": "Nguyễn Ánh",
-        "wiki": "vi:Gia_Long"
+        "wiki": "vi:Gia_Long",
+        "qid": "Q210417"
       },
       {
         "name": "Châu Văn Tiếp",
-        "wiki": "vi:Châu_Văn_Tiếp"
+        "wiki": "vi:Châu_Văn_Tiếp",
+        "qid": "Q5088029"
       }
     ],
     "route": [
@@ -16287,7 +17480,8 @@
         "text": "Bỏ chi tiết chưa kiểm chứng về nhà trưng bày ở khu di tích; nay chỉ ghi tượng đài kỷ niệm ở xã Kim Sơn."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q1047091"
   },
   {
     "id": "ham-nghi-hoa-si",
@@ -16402,6 +17596,22 @@
         "img": "5e399e64c116",
         "alt": "Người đàn ông lớn tuổi mặc âu phục, ngồi nhìn thẳng",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Femme à la rose, M.C. 2020-28 (1 of 8).jpg",
+        "caption": "Tượng thạch cao \"Femme à la rose\" (Người phụ nữ với bông hồng) của Hàm Nghi, ký tên 春子 và đề năm 1926, nay ở Bảo tàng Cernuschi, Paris. Đáng nhìn vì nó cho thấy mảng điêu khắc của ông, mảng nghề ông học từ xưởng Rodin, làm đúng năm có cuộc triển lãm tổng kết ở Paris.",
+        "credit": "Hiện vật: Hàm Nghi (Tử Xuân); ảnh: Musée Cernuschi (Paris Musées), Wikimedia Commons, CC0",
+        "alt": "Tượng thạch cao nhỏ tạc một người phụ nữ với bông hồng",
+        "obj": {
+          "what": "Femme à la rose, tượng nhỏ",
+          "date": "1926",
+          "material": "thạch cao",
+          "where": "Musée Cernuschi, musée des Arts de l'Asie de la Ville de Paris, Paris",
+          "inv": "M.C. 2020-28",
+          "url": "https://www.parismuseescollections.paris.fr/fr/musee-cernuschi/oeuvres/femme-a-la-rose"
+        },
+        "img": "8fc4cd84e1d1",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     ],
     "pull": "Ông không ký tên vua. Ông ký Tử Xuân, nghĩa là \"con của mùa xuân\", vốn là tên gọi thời nhỏ.",
@@ -16411,15 +17621,18 @@
     "people": [
       {
         "name": "Hàm Nghi",
-        "wiki": "vi:Hàm_Nghi"
+        "wiki": "vi:Hàm_Nghi",
+        "qid": "Q447616"
       },
       {
         "name": "Auguste Rodin",
-        "wiki": "vi:Auguste_Rodin"
+        "wiki": "vi:Auguste_Rodin",
+        "qid": "Q30755"
       },
       {
         "name": "Paul Gauguin",
-        "wiki": "vi:Paul_Gauguin"
+        "wiki": "vi:Paul_Gauguin",
+        "qid": "Q37693"
       }
     ],
     "route": [
@@ -16480,7 +17693,8 @@
         "date": "2026-11-30",
         "text": "Câu về trợ cấp 25.000 franc nay ghi rõ hai nguồn khác nhau về nơi chi trả: Bộ Thuộc địa, hoặc ngân sách chung của Đông Dương."
       }
-    ]
+    ],
+    "qid": "Q447616"
   },
   {
     "id": "thanh-nha-ho",
@@ -16565,6 +17779,20 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1370628273",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia, Stone bullet (Đạn đá), trang hiện vật (2018)",
+        "url": "https://baotanglichsu.vn/en/Articles/1005/28193/stone-bullet.html",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260517032849/https://baotanglichsu.vn/en/Articles/1005/28193/stone-bullet.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "VietnamPlus (TTXVN), Large cluster of ancient stone shot discovered in Thanh Hoa (31 tháng 12 năm 2014)",
+        "url": "https://en.vietnamplus.vn/large-cluster-of-ancient-stone-shot-discovered-in-thanh-hoa-post70192.vnp",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260713152926/https://en.vietnamplus.vn/large-cluster-of-ancient-stone-shot-discovered-in-thanh-hoa-post70192.vnp",
+        "accessed": "2026-12-01"
       }
     ],
     "images": [
@@ -16625,15 +17853,18 @@
     "people": [
       {
         "name": "Hồ Quý Ly",
-        "wiki": "vi:Hồ_Quý_Ly"
+        "wiki": "vi:Hồ_Quý_Ly",
+        "qid": "Q1319152"
       },
       {
         "name": "Hồ Nguyên Trừng",
-        "wiki": "vi:Hồ_Nguyên_Trừng"
+        "wiki": "vi:Hồ_Nguyên_Trừng",
+        "qid": "Q5965427"
       },
       {
         "name": "Trần Thuận Tông",
-        "wiki": "vi:Trần_Thuận_Tông"
+        "wiki": "vi:Trần_Thuận_Tông",
+        "qid": "Q716761"
       }
     ],
     "route": [
@@ -16696,7 +17927,12 @@
         "date": "2026-11-30",
         "text": "Bỏ khẩu hiệu \"phù Trần diệt Hồ\" vì chưa có nguồn; nay chỉ ghi quân Minh lấy cớ khôi phục nhà Trần."
       }
-    ]
+    ],
+    "qid": "Q190060",
+    "life": {
+      "object": "đạn đá thành Tây Đô",
+      "text": "Những viên đạn đá tìm thấy ở thành nhà Hồ tròn và nhẵn, đường kính từ 5 đến 8 cm, phần lớn bằng đá vôi, số ít bằng cuội và sa thạch.[9] Theo Bảo tàng Lịch sử Quốc gia, chúng được bắn bằng một loại máy gọi là sao phào, chạy nhờ đòn bẩy và độ đàn hồi của cánh tay máy.[9] Cuối năm 2014, người dân tình cờ đào được gần 100 viên như thế ở một nơi cách thành khoảng 3 km, nằm sâu 50 đến 70 cm dưới đất.[10] Từng viên đều được mài kỹ.[10] Có giả thuyết cho rằng chúng dành cho loại súng do Hồ Nguyên Trừng, con trưởng của Hồ Quý Ly, chế tạo.[10] Tên những người thợ mài đá và những người lính kéo máy bắn thì không nguồn nào chép lại."
+    }
   },
   {
     "id": "cong-nu-ngoc-hoa",
@@ -16829,7 +18065,8 @@
     "people": [
       {
         "name": "Nguyễn Phúc Nguyên",
-        "wiki": "vi:Nguyễn_Phúc_Nguyên"
+        "wiki": "vi:Nguyễn_Phúc_Nguyên",
+        "qid": "Q3087382"
       }
     ],
     "route": [
@@ -16886,7 +18123,8 @@
         "date": "2026-11-30",
         "text": "Bỏ câu \"Năm 1999, hai vai này do trẻ em đóng\" vì không tìm được nguồn."
       }
-    ]
+    ],
+    "qid": "Q3087382"
   },
   {
     "id": "nui-lua-tambora",
@@ -17002,15 +18240,18 @@
     "people": [
       {
         "name": "Stamford Raffles",
-        "wiki": "en:Stamford_Raffles"
+        "wiki": "en:Stamford_Raffles",
+        "qid": "Q130327"
       },
       {
         "name": "Mary Shelley",
-        "wiki": "vi:Mary_Shelley"
+        "wiki": "vi:Mary_Shelley",
+        "qid": "Q47152"
       },
       {
         "name": "Lord Byron",
-        "wiki": "vi:George_Gordon_Byron"
+        "wiki": "vi:George_Gordon_Byron",
+        "qid": "Q5679"
       }
     ],
     "claims": [
@@ -17064,7 +18305,8 @@
         "text": "Thêm con số 117.000 người chết do Đại học Rhode Island nêu năm 2006, ngoài khoảng 71.000 đến 100.000 đã ghi."
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q168714"
   },
   {
     "id": "san-chuot-ha-noi",
@@ -17185,15 +18427,18 @@
     "people": [
       {
         "name": "Paul Doumer",
-        "wiki": "vi:Paul_Doumer"
+        "wiki": "vi:Paul_Doumer",
+        "qid": "Q12680"
       },
       {
         "name": "Alexandre Yersin",
-        "wiki": "vi:Alexandre_Yersin"
+        "wiki": "vi:Alexandre_Yersin",
+        "qid": "Q123920"
       },
       {
         "name": "Paul-Louis Simond",
-        "wiki": "en:Paul-Louis_Simond"
+        "wiki": "en:Paul-Louis_Simond",
+        "qid": "Q3370337"
       }
     ],
     "claims": [
@@ -17218,7 +18463,8 @@
         "status": "truyenthuyet"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "qid": "Q29004736"
   },
   {
     "id": "vua-duy-tan",
@@ -17320,15 +18566,18 @@
     "people": [
       {
         "name": "Duy Tân",
-        "wiki": "vi:Duy_Tân"
+        "wiki": "vi:Duy_Tân",
+        "qid": "Q465277"
       },
       {
         "name": "Thành Thái",
-        "wiki": "vi:Thành_Thái"
+        "wiki": "vi:Thành_Thái",
+        "qid": "Q465059"
       },
       {
         "name": "Phan Bội Châu",
-        "wiki": "vi:Phan_Bội_Châu"
+        "wiki": "vi:Phan_Bội_Châu",
+        "qid": "Q714924"
       }
     ],
     "route": [
@@ -17389,7 +18638,8 @@
         "date": "2026-11-30",
         "text": "Thêm hai chi tiết các nguồn ghi khác: Vĩnh San là con thứ năm theo Hoàng Trọng Thược, và việc đòi xét lại Hòa ước Patenôtre xảy ra năm 16 tuổi theo Báo Pháp Luật Việt Nam."
       }
-    ]
+    ],
+    "qid": "Q465277"
   },
   {
     "id": "yamada-nagamasa",
@@ -17517,6 +18767,23 @@
         "color": true,
         "auth": "doisau",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Gezicht op Iudea (Ayutthaya), de hoofdstad van Siam Rijksmuseum SK-A-4477.jpg",
+        "caption": "Ayutthaya, kinh đô Xiêm, vẽ khoảng năm 1662 đến 1663 trong xưởng của Johannes Vingboons, thuộc loạt tranh về các thương điếm của Công ty Đông Ấn Hà Lan. Tranh ra đời hơn ba mươi năm sau khi làng Nhật bị đốt. Đáng nhìn vì đây là kinh đô Xiêm qua mắt người Hà Lan, những đối thủ buôn bán của làng Nhật.",
+        "credit": "Tranh: xưởng của Johannes Vingboons; ảnh: Rijksmuseum, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Toàn cảnh thành phố có tường bao, nhiều đền tháp, nhìn từ trên cao",
+        "color": true,
+        "obj": {
+          "what": "Tranh trong loạt VOC-vestigingen (các thương điếm VOC), cảnh Ayutthaya",
+          "date": "khoảng 1662 đến 1663",
+          "material": "sơn dầu trên vải",
+          "where": "Rijksmuseum, Amsterdam",
+          "inv": "SK-A-4477",
+          "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4477"
+        },
+        "img": "1d175ed4bdfb",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
       }
     ],
     "fact": "Bạn có biết: ở Ayutthaya ngày nay, du khách vẫn thấy dấu tích khu phố Nhật và một bức tượng Yamada mặc quân phục Xiêm.",
@@ -17525,15 +18792,18 @@
     "people": [
       {
         "name": "Yamada Nagamasa",
-        "wiki": "en:Yamada_Nagamasa"
+        "wiki": "en:Yamada_Nagamasa",
+        "qid": "Q1188845"
       },
       {
         "name": "Prasat Thong",
-        "wiki": "en:Prasat_Thong"
+        "wiki": "en:Prasat_Thong",
+        "qid": "Q882997"
       },
       {
         "name": "Songtham",
-        "wiki": "en:Songtham"
+        "wiki": "en:Songtham",
+        "qid": "Q561528"
       }
     ],
     "route": [
@@ -17595,7 +18865,8 @@
         "date": "2026-11-30",
         "text": "Thêm con số của Ernest Satow (có lúc 700 người, có nguồn ghi 7.000) bên cạnh ước tính khoảng 1.000 người Nhật ở Ayutthaya."
       }
-    ]
+    ],
+    "qid": "Q1188845"
   },
   {
     "id": "hoang-thanh-18-hoang-dieu",
@@ -17657,6 +18928,11 @@
         "type": "bachkhoa",
         "archive": "https://vi.wikipedia.org/w/index.php?oldid=75713068",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Phạm Thị Oanh, Bao nung gốm thời Lý (thế kỷ XI đến XIII) phát hiện tại khu di tích Hoàng thành Thăng Long (Tạp chí Khảo cổ học, 2025)",
+        "url": "https://vjol.info.vn/khaoco/vi/article/view/139678",
+        "type": "nghiencuu"
       }
     ],
     "images": [
@@ -17694,15 +18970,18 @@
     "people": [
       {
         "name": "Lý Thái Tổ",
-        "wiki": "vi:Lý_Thái_Tổ"
+        "wiki": "vi:Lý_Thái_Tổ",
+        "qid": "Q716945"
       },
       {
         "name": "Cao Biền",
-        "wiki": "vi:Cao_Biền"
+        "wiki": "vi:Cao_Biền",
+        "qid": "Q5521624"
       },
       {
         "name": "Gia Long",
-        "wiki": "vi:Gia_Long"
+        "wiki": "vi:Gia_Long",
+        "qid": "Q210417"
       }
     ],
     "claims": [
@@ -17744,6 +19023,11 @@
         "date": "2026-11-30",
         "text": "Bỏ ý tòa nhà thời Lý rộng hơn các kiến trúc gỗ cổ còn đứng đến nay, vì nguồn chỉ xác nhận chín gian rộng khoảng 6 m."
       }
-    ]
+    ],
+    "qid": "Q206219",
+    "life": {
+      "object": "đồ gốm và đồ nghề lò gốm ở Hoàng thành",
+      "text": "Các hố đào ở Hoàng thành còn trả lại đồ nghề của người thợ gốm: phế phẩm lò, con kê, và nhiều nhất là bao nung, thứ hộp đựng đồ gốm khi đưa vào lò.[6] Bao nung có từ thời Lý, Trần đến đầu thời Lê. Từ đó, nhà nghiên cứu Phạm Thị Oanh cho rằng đã có một lò \"Quan\" ở Thăng Long, chuyên làm gốm cho giới quý tộc và hoạt động liên tục qua nhiều triều.[6] Theo bà, bao nung thời Lý, từ thế kỷ 11 đến thế kỷ 13, đánh dấu lúc gốm men bắt đầu, với nhiều sản phẩm sánh được với gốm nhà Tống.[6] Người thợ không để lại tên, nhưng đồ nghề họ bỏ lại gợi ý rằng bát đĩa trong cung có thể đã được nung ngay tại Thăng Long.[6]"
+    }
   }
 ]

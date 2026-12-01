@@ -636,3 +636,10 @@ label.chip { display: inline-block; cursor: pointer; }
 .lightbox img { cursor: zoom-in; }
 .lightbox.deep { overflow: auto; }
 .lightbox.deep img { max-width: none; max-height: none; cursor: zoom-out; }
+/* v23: search the journal, the people behind an object */
+.search input { width: 100%; box-sizing: border-box; margin: 0 0 22px; padding: 10px 14px; font: 1.1rem var(--serif); color: var(--ink);
+  background: var(--paper-2); border: 1px solid var(--edge); border-radius: 4px; }
+.search input:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+.search-none { font: 1.15rem var(--hand); color: var(--ink-soft); }
+.life { margin: 26px 0; padding: 4px 20px 10px; background: var(--paper-2); border-left: 3px solid var(--kind, var(--rust)); }
+.life p { font: 1.08rem/1.65 var(--serif); margin: 6px 0; }
