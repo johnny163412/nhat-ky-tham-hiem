@@ -500,13 +500,24 @@ function renderStory(c) {
 // Wide screens put glossary notes in the margin beside their word (style.css); push a note down when it would overlap the one above.
 function stackNotes() {
   if (!matchMedia("(min-width: 1180px)").matches) return;
+  // page offsets, not getBoundingClientRect: the page-turn animation rotates the page in 3D and distorts the box
+  const off = (e, k) => { let v = 0; for (; e; e = e.offsetParent) v += e[k]; return v; };
+  const notes = [...app.querySelectorAll(".story .body > p .gloss-note")];
+  if (!notes.length) return;
+  notes.forEach(n => n.style.marginTop = "");
+  const edge = off(notes[0], "offsetLeft") - 10;
+  // the fact box, life aside and wide figures reach into the margin; headings are short, so notes may sit beside them
+  const walls = [...app.querySelectorAll(".story .body > :not(p, h2), .story > .body ~ :not(h2)")]
+    .filter(e => off(e, "offsetLeft") + e.offsetWidth > edge)
+    .map(e => [off(e, "offsetTop"), off(e, "offsetTop") + e.offsetHeight]).sort((a, b) => a[0] - b[0]);
   let bottom = -Infinity;
-  app.querySelectorAll(".story .body > p .gloss-note").forEach(n => {
-    n.style.marginTop = "";
-    // offsetTop, not getBoundingClientRect: the page-turn animation rotates the page in 3D and distorts the box
-    const top = n.offsetTop + n.parentElement.offsetTop, shift = Math.max(0, bottom + 10 - top);
-    if (shift) n.style.marginTop = `${shift}px`;
-    bottom = top + shift + n.offsetHeight;
+  notes.forEach(n => {
+    const top0 = off(n, "offsetTop"), h = n.offsetHeight, wallAt = t => walls.find(([a, b]) => t < b + 10 && t + h > a - 10);
+    let top = Math.max(top0, bottom + 10), w;
+    // lift the note above a wide box when there is room, so it stays beside its paragraph; else drop it below
+    while ((w = wallAt(top))) { const up = w[0] - 10 - h; top = up >= bottom + 10 && !wallAt(up) ? up : w[1] + 10; }
+    if (top !== top0) n.style.marginTop = `${top - top0}px`;
+    bottom = top + n.offsetHeight;
   });
 }
 window.addEventListener("resize", stackNotes);
