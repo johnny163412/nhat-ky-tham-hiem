@@ -17,6 +17,7 @@ Rồi mở http://localhost:8765.
 - Sau khi sửa thẻ, chạy `python3 check_cards.py --links` để kiểm tra dữ liệu và link.
 - Thêm nguồn mới thì chạy `python3 pin_sources.py`: ghim mỗi bài Wikipedia vào đúng phiên bản đã đọc và gắn bản lưu Internet Archive cho trang khác, để người đọc vẫn kiểm chứng được khi trang gốc đổi hay mất.
 - Thêm bài hoặc nhân vật mới thì chạy `python3 wikidata_ids.py`: ghi mã Wikidata (`qid`) lấy từ trang Wikipedia đã gắn, để nối bài với danh mục của bảo tàng và thư viện.
+- Sửa chữ trong một bài thì chạy `python3 make_audio.py` trên máy Mac: thu lại bài đó bằng giọng Linh vào `audio/` (bài không đổi được bỏ qua). Nếu quên, app tự đọc bằng giọng của máy cho bài đó.
 - Thêm ảnh mới thì chạy `python3 fetch_images.py` (cũng ghi `licenseUrl` cho mỗi ảnh) (cần `cwebp`: `brew install webp`): tải bản sao WebP về `img/` và ghi trường `img` vào `cards.json`, để trang không phụ thuộc vào tốc độ của Commons. Ảnh nào chưa tải được vẫn lấy thẳng từ Commons; chạy lại lệnh để tải bù.
 - Rồi chạy `python3 build_pages.py https://<địa-chỉ-trang>/` để tạo lại trang tĩnh `c/<id>.html` (xem trước khi chia sẻ Zalo/Facebook, cho Google tìm thấy), `sitemap.xml` và `robots.txt`. Không truyền địa chỉ thì chỉ tạo trang, bỏ qua sitemap.
 - `glossary.json`: từ khó và lời chú. Lần đầu một từ xuất hiện trong chuyện (trừ đoạn mở đầu) sẽ thành chữ gạch chấm, chạm vào hiện chú thích. Tránh từ nằm lọt trong cụm dài hơn (như "Tây Dương" trong "Đại Tây Dương").

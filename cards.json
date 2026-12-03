@@ -92,6 +92,16 @@
         "label": "Cassius Dio, Roman History, quyển LI (bản dịch Earnest Cary, Loeb Classical Library), trên LacusCurtius",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/51*.html",
         "type": "goc"
+      },
+      {
+        "label": "Wikipedia: Diary of Merer",
+        "url": "https://en.wikipedia.org/wiki/Diary_of_Merer",
+        "type": "bachkhoa"
+      },
+      {
+        "label": "Pyramid Builders Were Well Fed (Archaeology, 2013), về nghiên cứu của Richard Redding (Ancient Egypt Research Associates)",
+        "url": "https://archaeology.org/news/2013/04/25/130425-egypt-pyramids-food/",
+        "type": "baochi"
       }
     ],
     "kind": "vua",
@@ -234,7 +244,11 @@
         "url": "https://www.museoarcheologiconapoli.it/en/"
       }
     ],
-    "qid": "Q635"
+    "qid": "Q635",
+    "life": {
+      "object": "Đại Kim tự tháp",
+      "text": "Trong các buồng giảm tải phía trên phòng mộ, thợ dùng sơn đỏ viết tên đội mình lên đá, như đội \"Vương miện trắng của Khnum-Khufu thật hùng mạnh\".[8] Các dòng chữ ấy cho thấy người kéo đá được chia thành những nhóm 40 người, mỗi nhóm gồm bốn tổ, mỗi tổ do một người \"cai quản mười người\" trông coi.[8] Năm 2013, người ta tìm được nhật ký của Merer, một viên đốc công dưới quyền có khoảng 40 người chèo thuyền.[11] Cứ chừng mười ngày, đội của ông chở hai, ba chuyến đá vôi từ mỏ Tura theo sông tới Giza.[11] Ở làng thợ xây kim tự tháp Menkaure, muộn hơn vài thập kỷ, các nhà khảo cổ ước tính mỗi ngày thợ ăn hơn 1.800 kg thịt bò, dê và cừu.[12]"
+    }
   },
   {
     "id": "napoleon-thap-be",
@@ -406,7 +420,8 @@
           "url": "https://www.nga.gov/artworks/46114-emperor-napoleon-his-study-tuileries"
         },
         "img": "80ef26347fef",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "at": 5
       }
     ],
     "date": "05-05",
@@ -1016,7 +1031,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q3295141"
+    "qid": "Q3295141",
+    "life": {
+      "object": "mùa hè nhảy múa ở Strasbourg",
+      "text": "Theo cách kể của Pennant-Rea, quanh Frau Troffea là cả một thành phố lao động: người bán rong, phu khuân vác, người ăn xin, khách hành hương, linh mục, nữ tu.[1] Khi hội đồng quyết định cho nhảy, thợ mộc và thợ thuộc da phải biến hội quán của phường mình thành sàn nhảy, còn bục được dựng ở chợ ngựa và chợ lúa.[1] Hàng chục nhạc công được trả tiền để đánh trống, kéo đàn, thổi sáo và thổi tù và.[1] Rồi đến lệnh cấm gần như mọi điệu nhảy và tiếng nhạc cho tới tháng 9. Các gia đình nề nếp chỉ được nhảy trong nhà khi có đám cưới hay lễ mở tay của tân linh mục, và chỉ với đàn dây, không trống.[1] Người bệnh được chở xe tới đền thánh Vitus ở Saverne.[1]"
+    }
   },
   {
     "id": "oxford-aztec",
@@ -1832,7 +1851,8 @@
           "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-38.439"
         },
         "img": "4271539ececa",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 5
       }
     ],
     "date": "10-15",
@@ -1890,7 +1910,11 @@
         "url": "https://www.vaticanlibrary.va/"
       }
     ],
-    "qid": "Q12138"
+    "qid": "Q12138",
+    "life": {
+      "object": "cuộc đổi lịch năm 1752",
+      "text": "Với người Anh bình thường, đạo luật đổi lịch cố giữ cho đời sống chạy theo ngày thật, không theo con số trên tờ lịch. Các phiên chợ và hội chợ vẫn họp đúng vào những ngày tự nhiên như trước, nghĩa là trên lịch mới chúng lùi về sau 11 ngày.[1] Đồng cỏ chung của làng cũng mở ra và rào lại theo ngày thật.[1] Một người học việc hay người làm thuê theo hợp đồng chỉ mãn hạn khi đã làm đủ số năm và số ngày thật, và một thanh niên chỉ được tính đủ 21 tuổi khi đã sống đủ ngần ấy ngày.[1] Tiền lãi của một món nợ cũng chỉ được tính cho đúng số ngày đã trôi qua.[1]"
+    }
   },
   {
     "id": "voi-ma-mut",
@@ -2119,6 +2143,16 @@
         "type": "bachkhoa",
         "archive": "https://vi.wikipedia.org/w/index.php?oldid=75792856",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Thẩm Quát, Mộng Khê bút đàm, quyển 11 (nguyên văn chữ Hán, Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E6%BA%AA%E7%AD%86%E8%AB%87/%E5%8D%B711",
+        "type": "goc"
+      },
+      {
+        "label": "Tống sử, quyển 290, truyện Quách Quỳ (nguyên văn chữ Hán, Wikisource)",
+        "url": "https://zh.wikisource.org/zh-hant/%E5%AE%8B%E5%8F%B2/%E5%8D%B7290",
+        "type": "goc"
       }
     ],
     "kind": "tran",
@@ -2244,7 +2278,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q3503425"
+    "qid": "Q3503425",
+    "life": {
+      "object": "trận Như Nguyệt",
+      "text": "Đi theo 10 vạn quân Tống có khoảng 20 vạn dân phu.[6] Thẩm Quát, một viên quan nhà Tống cùng thời, tính rằng mỗi dân phu gánh 6 đấu gạo, người lính tự mang lương khô cho năm ngày, và mỗi người ăn hai thăng gạo một ngày.[8] Theo ông, một đạo quân 10 vạn cần tới 30 vạn người chở lương, và dọc đường dân phu chết vì bệnh nên số người cứ hao dần.[8] Các nhà sử học Việt Nam ước tính quân Quách Quỳ cần ít nhất 40 vạn phu, gấp đôi số người thực có.[6] Tống sử chép rằng trong chiến dịch ấy, 30 vạn binh và phu đi qua vùng nắng nóng, lam chướng, và hơn một nửa đã chết.[9]"
+    }
   },
   {
     "id": "thiet-xu-nu",
@@ -2673,6 +2711,16 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1388595952",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Suetonius, The Life of Augustus, chương 44 (bản dịch J. C. Rolfe, Loeb, 1914), LacusCurtius",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus*.html",
+        "type": "goc"
+      },
+      {
+        "label": "Martial, Liber Spectaculorum, bài 3 (bản dịch khuyết danh 1897, R. Pearse chỉnh lại), Pomona College",
+        "url": "https://pages.pomona.edu/~cmc24747/sources/martial/mart_lib_spect.htm",
+        "type": "goc"
       }
     ],
     "kind": "doi",
@@ -2798,7 +2846,11 @@
         "url": "https://pompeiisites.org/en/"
       }
     ],
-    "qid": "Q23127"
+    "qid": "Q23127",
+    "life": {
+      "object": "khán đài Colosseum",
+      "text": "Những người tuôn qua vomitoria không ngồi lẫn lộn. Từ thời Augustus, luật chỗ ngồi đã tách lính khỏi dân thường, dành hàng riêng cho đàn ông bình dân đã có vợ, cho các cậu bé chưa đến tuổi, và dãy bên cạnh cho thầy giáo của chúng.[7] Ai mặc áo choàng sẫm màu thì không được ngồi ở giữa khán đài.[7] Ở các trận giác đấu, phụ nữ chỉ được xem từ những hàng ghế trên cao.[7] Nhà thơ Martial kể rằng khán giả đến từ khắp nơi: người Sarmatia, người Ả Rập, người Cilicia, người Sygambri búi tóc thành nút, người Ethiopia.[8] Mùa khánh thành, Titus còn ném xuống những quả cầu gỗ nhỏ khắc tên một món quà: thức ăn, quần áo, bình bạc, ngựa, cả nô lệ. Ai chộp được thì mang đi đổi.[1]"
+    }
   },
   {
     "id": "quoc-tu-giam",
@@ -2892,6 +2944,11 @@
         "type": "goc",
         "archive": "https://web.archive.org/web/20251114051311/https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%B8%83",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Trịnh Thị Hà, Remuneration of Vietnam Feudal State to Students of Quoc Tu Giam from the 11th to the First Half of 19th Centuries (Vietnam Social Sciences, số 2(160), 2014)",
+        "url": "https://vjol.info.vn/VSS/article/view/23669",
+        "type": "nghiencuu"
       }
     ],
     "kind": "doi",
@@ -3002,7 +3059,11 @@
         "url": "https://vanmieu.gov.vn/"
       }
     ],
-    "qid": "Q1202019"
+    "qid": "Q1202019",
+    "life": {
+      "object": "lớp học Quốc Tử Giám",
+      "text": "Học trò Quốc Tử Giám gọi là giám sinh. Từ năm 1483, họ ở trong nhà ba xá, mỗi bên ba dãy, mỗi dãy 25 gian.[4] Theo Lê Quý Đôn, mỗi gian có hai người ở.[4] Thời Lê, giám sinh chia làm thượng xá, trung xá và hạ xá theo trình độ thi cử, mỗi xá 100 người.[10] Năm 1484, vua Lê Thánh Tông định lại tiền cấp hằng tháng: thượng xá 1 quan, trung xá 9 tiền, hạ xá 8 tiền.[10] Giám sinh được miễn lao dịch và binh dịch.[10] Đổi lại, luật năm 1511 phạt nặng người bỏ học: vắng lần đầu nộp 140 tờ giấy, lần thứ hai 200 tờ, lần thứ ba bị đánh 40 roi; vắng nhiều lần trong năm có thể bị đuổi học và sung vào quân ngũ.[10]"
+    }
   },
   {
     "id": "tien-giay-ho-quy-ly",
@@ -3166,7 +3227,11 @@
         "text": "Sửa \"Cuối năm 1406, quân Minh tràn sang\" thành: tháng 9 năm 1406, nhà Minh sai Trương Phụ và Mộc Thạnh đem quân sang đánh."
       }
     ],
-    "qid": "Q1319152"
+    "qid": "Q1319152",
+    "life": {
+      "object": "tờ Thông bảo hội sao",
+      "text": "Với người làm ruộng, tiền giấy đi thẳng vào sổ thuế. Năm 1402, thuế đinh của đàn ông trước kia là 3 quan tiền đồng mỗi năm, nay tính theo ruộng và nộp bằng tiền giấy: ai có dưới 5 sào nộp 5 tiền, ai có từ 2 mẫu 6 sào trở lên nộp 3 quan.[1] Đàn ông không có ruộng, trẻ mồ côi và góa phụ có ruộng thì được miễn.[1] Người trồng dâu trên bãi sông trước nộp 7 hoặc 9 quan tiền đồng mỗi mẫu, nay nộp từ 3 đến 5 quan tiền giấy tùy hạng đất.[1] Thuế ruộng thì vẫn thu bằng thóc, tăng từ 3 lên 5 thăng mỗi mẫu.[1] Ở chợ, năm 1403 triều đình đặt thêm luật trị tội ai từ chối tiền giấy, nâng giá hay đóng cửa hàng.[1]"
+    }
   },
   {
     "id": "chien-tranh-zanzibar",
@@ -3441,6 +3506,21 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1384524170",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Cassius Dio, Roman History, quyển 55, chương 26 (bản dịch Earnest Cary, Loeb Classical Library), LacusCurtius",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/55*.html",
+        "type": "goc"
+      },
+      {
+        "label": "Wikipedia: Vigiles",
+        "url": "https://en.wikipedia.org/wiki/Vigiles",
+        "type": "bachkhoa"
+      },
+      {
+        "label": "Digesta của Justinian, quyển 1, mục 15, Về chức trách của Tổng chỉ huy đội tuần đêm (bản dịch S. P. Scott, 1932), Đại học Grenoble Alpes",
+        "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/D1_Scott.htm",
+        "type": "goc"
       }
     ],
     "kind": "vua",
@@ -3584,7 +3664,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q215231"
+    "qid": "Q215231",
+    "life": {
+      "object": "đám cháy thành Rome",
+      "text": "Augustus lập đội tuần đêm Vigiles từ những nô lệ đã được giải phóng, chia làm bảy đơn vị, ban đầu định dùng ít lâu rồi giải tán.[9] Mỗi đơn vị khoảng 1.000 người, chia thành các nhóm 70 đến 80 người dưới quyền một đội trưởng.[10] Phần thưởng lớn nhất là quyền công dân: từ năm 24, ai làm lính tuần đủ sáu năm được nhận quyền công dân La Mã đầy đủ.[10] Luật La Mã về sau dặn viên chỉ huy phải thức suốt đêm, đi tuần mang móc và rìu, nhắc mỗi nhà để sẵn nước trên tầng trên, và được cho đánh roi những ai bất cẩn với lửa.[11] Năm 64, theo Tacitus, có người mất cả miếng ăn hằng ngày, và giá lúa mì phải hạ xuống ba sestertius một modius.[1]"
+    }
   },
   {
     "id": "trinh-nhat-tau",
@@ -3784,7 +3868,11 @@
         "url": "https://www.hkmaritimemuseum.org/"
       }
     ],
-    "qid": "Q266715"
+    "qid": "Q266715",
+    "life": {
+      "object": "liên minh sáu lá cờ",
+      "text": "Richard Glasspoole, người tàu Marquis of Ely của Công ty Đông Ấn Anh, bị cướp biển bắt giữ từ tháng 9 năm 1809 và về sau kể lại điều ông thấy.[1] Theo ông, hàng trăm ngư dân đã tìm đến dưới cờ của liên minh.[1] Họ không có nhà trên bờ mà sống hẳn trên thuyền.[1] Thuyền trưởng ở phần đuôi cùng các bà vợ, thường năm hay sáu người; mỗi người khác chỉ có một chỗ nằm chừng bốn feet vuông, chung với vợ con.[1] Không ai được đưa phụ nữ lên thuyền nếu chưa cưới theo luật của họ.[1] Thuyền chật và đầy sâu bọ. Họ để chuột sinh sôi rồi ăn như món ngon; chính Glasspoole từng sống ba tuần bằng sâu nấu với cơm.[1] Lúc rảnh, họ đánh bài và hút thuốc phiện.[1]"
+    }
   },
   {
     "id": "trang-quynh",
@@ -4214,6 +4302,16 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1386051877",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Oliver Dietrich và cộng sự, The role of cult and feasting in the emergence of Neolithic communities. New evidence from Göbekli Tepe, south-eastern Turkey (Antiquity 86, 2012)",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/role-of-cult-and-feasting-in-theemergence-of-neolithic-communities-new-evidence-from-gobekli-tepe-southeasternturkey/A1AA4FB20657599F859860D94CCD090E",
+        "type": "nghiencuu"
+      },
+      {
+        "label": "Đại học LMU München, Hunting anything that flies (thông cáo về nghiên cứu của Nadja Pöllath và Joris Peters, 2023)",
+        "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/hunting-anything-that-flies-b92e9796.html",
+        "type": "baochi"
       }
     ],
     "kind": "khampha",
@@ -4320,7 +4418,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q214944"
+    "qid": "Q214944",
+    "life": {
+      "object": "những vòng cột đá",
+      "text": "Những người tụ về Göbekli Tepe sống bằng săn bắt. Đất ở đây chứa rất nhiều xương thú bị đập vỡ để lấy tủy, nhiều hơn mọi khu định cư cùng thời từng biết; nhiều nhất là linh dương gazelle, bò rừng aurochs và lừa hoang châu Á.[7] Họ còn săn ít nhất 84 loài chim, phần lớn là sáo đá và sẻ đồng, chủ yếu vào mùa thu và mùa đông.[8] Trong một ngôi nhà có đá nghiền và hai chiếc bánh hạt cháy, làm chủ yếu từ hạt họ cải.[7] Sáu chiếc chậu đá vôi chứa được tới 160 lít còn bám cặn xám đen, vài mẫu có dấu hiệu oxalate, chất sinh ra khi ủ ngũ cốc. Các nhà khảo cổ cho rằng có lẽ người ta nấu bia ở đây, nhưng xét nghiệm chưa chắc chắn.[7]"
+    }
   },
   {
     "id": "otzi-nguoi-bang",
@@ -4744,7 +4846,11 @@
         "url": "https://pushkinmuseum.art/"
       }
     ],
-    "qid": "Q22647"
+    "qid": "Q22647",
+    "life": {
+      "object": "cuộc đào đồi Hisarlik",
+      "text": "Người thật sự đào đồi Hisarlik là nông dân các làng quanh đồng bằng Troy. Tháng 10 năm 1871, Schliemann thuê thợ Hy Lạp ở làng Renkoi, mỗi người 9 piastre một ngày; Chủ nhật, ngày người Hy Lạp nghỉ, ông thuê người Thổ.[1] Ông chỉ có 8 chiếc xe cút kít, nên đất đá phải chuyển bằng 52 cái thúng.[1] Mùa gặt năm 1872, ông phải tăng công lên 12 piastre mới gom đủ khoảng 120 người.[1] Ông thưởng 10 para cho mỗi món đồ có giá trị; vài người bèn tự khắc hình mặt trời lên hiện vật trơn để lĩnh thưởng, và bị trừ 2 piastre nếu bị phát hiện.[1] Không nhớ nổi tên ai, ông đặt biệt danh theo dáng vẻ: thầy tu, hạ sĩ, bác sĩ. Theo ông, chẳng \"bác sĩ\" nào biết chữ.[1]"
+    }
   },
   {
     "id": "dan-bien",
@@ -4823,6 +4929,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1386633086",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Roger Atwood, The Ugarit Archives (Archaeology, số tháng 7 và 8 năm 2021)",
+        "url": "https://archaeology.org/issues/july-august-2021/features/ugarit-bronze-age-archive/",
+        "type": "baochi"
       }
     ],
     "kind": "tran",
@@ -4964,7 +5075,11 @@
         "text": "Bỏ câu nói sách đời sau chép lặp \"mong ngài biết cho\" trong lá thư RS 19.011, vì chưa tìm được nguồn."
       }
     ],
-    "qid": "Q193850"
+    "qid": "Q193850",
+    "life": {
+      "object": "những ngày cuối của Ugarit",
+      "text": "Lúc đông nhất, Ugarit có khoảng 10.000 dân.[8] Họ sống trong những dãy nhà nhiều tầng, dùng chung máy ép dầu ô liu và khung dệt; có con hẻm rộng chưa tới một mét.[8] Chỉ ít người đọc viết được văn bản, nhưng có người khắc chữ cái lên rìu, quai vò, quả cân và con suốt.[8] Sổ kiểm kê dân số có ghi phụ nữ làm chủ hộ, và phụ nữ có thể sở hữu tài sản.[8] Thương nhân Urtenu làm ăn cho triều đình từ một ngôi nhà bình thường, nơi đã tìm được khoảng 650 tấm đất sét.[8] Những năm cuối, thư từ nhắc đến biru, nghĩa là cái đói; hạn hán dồn dân vào những khu ở chật hơn.[8] Không ai tìm thấy mộ tập thể, nên số phận của họ vẫn chưa rõ.[8]"
+    }
   },
   {
     "id": "hannibal-voi-alps",
@@ -5214,7 +5329,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q1337302"
+    "qid": "Q1337302",
+    "life": {
+      "object": "cuộc vượt dãy Alps",
+      "text": "Phần lớn những người lính vượt dãy Alps không phải người Carthage. Theo bảng đồng Hannibal để lại ở mũi Lacinium, bộ binh đến được nước Ý gồm 12.000 người châu Phi và 8.000 người Iberia.[1] Trước khi lên núi, họ được phát vũ khí mới, quần áo ấm và giày dép.[1] Lương thực rất khó mang qua núi; có lần chiếm được một thị trấn, họ chỉ lấy được lúa và gia súc đủ ăn hai, ba ngày.[1] Lên tới đỉnh đèo, họ được nghỉ hai ngày để chờ người tụt lại phía sau.[1] Ngựa và la thồ chết nhiều hơn người, kéo theo phần lớn hành lý.[1] Sau năm tháng đi bộ từ Tân Carthage, Polybius viết, những người sống sót trông giống thú hơn là người, nhiều người tuyệt vọng vì đói và kiệt sức.[1]"
+    }
   },
   {
     "id": "lang-tan-thuy-hoang",
@@ -5598,7 +5717,8 @@
           "url": "https://www.metmuseum.org/art/collection/search/253046"
         },
         "img": "3e69fa5315fe",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 15
       }
     ],
     "pull": "Những tư thế co quắp của nạn nhân không phải dấu hiệu của cơn hấp hối kéo dài, mà là hiện tượng co cứng tử thi do sốc nhiệt.",
@@ -5958,6 +6078,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1388567815",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bảo tàng London, Inescapable death: the Great Pestilence in London",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-pestilence-london/",
+        "type": "baochi"
       }
     ],
     "kind": "doi",
@@ -6126,7 +6251,11 @@
         "text": "Tên gọi thời hạn cách ly 30 ngày ở Ragusa được sửa từ \"trentino\" thành \"trentine\"."
       }
     ],
-    "qid": "Q42005"
+    "qid": "Q42005",
+    "life": {
+      "object": "những hố chôn tập thể",
+      "text": "Ở Florence, việc khiêng người chết rơi vào tay những người nghèo nhất. Boccaccio tả họ là những kẻ từ đáy xã hội, tự xưng là phu đào huyệt và làm việc ấy để lấy tiền công.[1] Họ khiêng quan tài đến nhà thờ gần nhất, chứ không phải nơi người chết đã chọn, rồi chôn qua loa.[1] Hàng xóm, vì sợ lây hơn là vì thương, khiêng xác ra đặt trước cửa chờ người đến chở đi.[1] Ở London, chính quyền phải mở hai nghĩa trang khẩn cấp; riêng West Smithfield có thể đã nhận khoảng 20.000 người.[8] Xác ở đây được đặt cẩn thận thành hàng, có chỗ chồng năm lớp.[8] Một phụ nữ chôn ở East Smithfield, gần Tháp London, vẫn mang theo 181 đồng xu, có lẽ vì không ai dám cởi đồ cho bà.[8]"
+    }
   },
   {
     "id": "ho-guom-tra-guom",
@@ -6349,7 +6478,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q1151254"
+    "qid": "Q1151254",
+    "life": {
+      "object": "mười năm Lam Sơn",
+      "text": "Người lính Lam Sơn ít khi được no. Theo Đại Việt sử ký toàn thư, khoảng cuối năm 1422, quân sĩ hết lương hơn hai tháng, chỉ ăn rễ rau và măng; Lê Lợi phải giết bốn con voi và con ngựa mình cưỡi để chia cho quân.[1] Vẫn có người bỏ trốn, và kẻ bị bắt lại thì bị chém để răn.[1] Năm 1427, lệnh truyền cho quân Thiết đột hứa lo áo, lương và thưởng: thấy vợ con ta nghèo thì vợ con các ngươi cũng nghèo.[1] Cùng năm, mỗi lộ ở Bắc Giang phải chở 3.000 gánh lương về thành Xương Giang.[1] Toán quân nào bỏ chạy, bỏ đồng đội lại, thì cả toán bị chém.[1] Tháng 2 năm 1429, quân chia làm năm phiên: một phiên ở lại, bốn phiên về làm ruộng.[1]"
+    }
   },
   {
     "id": "hoang-tu-trong-thap",
@@ -6801,7 +6934,11 @@
         "text": "Số người trong đoàn năm 1587: Cục Công viên Quốc gia Hoa Kỳ ghi 118, một số tài liệu ghi khoảng 115."
       }
     ],
-    "qid": "Q59222"
+    "qid": "Q59222",
+    "life": {
+      "object": "đoàn người năm 1587",
+      "text": "Danh sách những người ở lại Roanoke năm 1587 được Hakluyt in lại: phần lớn là đàn ông, cùng 17 phụ nữ và 9 cậu bé.[7] Vài họ xuất hiện ở cả ba nhóm, như nhà Archard và nhà Viccars, nên có lẽ có những gia đình đi cùng nhau.[7] Một phụ nữ chỉ được ghi là \"Colman\", không có tên riêng.[7] Đến nơi, họ thấy nhà do người của Lane dựng vẫn còn, nhưng tầng dưới mọc đầy dưa, hươu vào tận trong ăn.[7] Mọi người được giao sửa nhà và dựng thêm lều.[7] Ngày 28 tháng 7, George Howe, một trong mười hai phụ tá, lội nước một mình, gần như không mặc gì, cầm cây que chạc bắt cua, cách đồng đội hai dặm. Người bản địa nấp trong lau sậy bắn ông 16 mũi tên.[7]"
+    }
   },
   {
     "id": "47-ronin",
@@ -6895,6 +7032,16 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1346147140",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Yamamoto Hirofumi, 「忠臣蔵」の決算書 (Shinchō Shinsho, 2012), trang giới thiệu của nhà xuất bản Shinchōsha",
+        "url": "https://www.shinchosha.co.jp/book/610495/",
+        "type": "nghiencuu"
+      },
+      {
+        "label": "Wikipedia tiếng Nhật: 前原宗房 (Maehara Isuke)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%8E%9F%E5%AE%97%E6%88%BF",
+        "type": "bachkhoa"
       }
     ],
     "kind": "tran",
@@ -7026,7 +7173,11 @@
         "url": "https://www.tnm.jp/?lang=en"
       }
     ],
-    "qid": "Q822472"
+    "qid": "Q822472",
+    "life": {
+      "object": "cuộc báo thù Akō",
+      "text": "Cuộc báo thù được nuôi bằng một quỹ nhỏ. Toàn bộ chi phí chỉ khoảng 700 lạng vàng, và Ōishi để lại một cuốn sổ ghi từng khoản tiền ra vào.[10] Sổ ghi tiền đi đường giữa vùng Kyoto, Osaka và Edo là 3 lạng, một cây giáo 2 bu, một cây trường đao naginata 1 lạng.[10] Quỹ còn trợ cấp tiền thuê nhà và tiền cơm cho những người trọ ở Edo, vì có người đã rơi vào cảnh đói khát.[10] Để dò la, Maehara Isuke, người giữ kho tiền ở Edo với lương 10 koku, dọn đến gần cổng sau dinh Kira và mở một tiệm gạo dưới tên giả Yoneya Gohei.[11] Năm 1702, Kanzaki Yogorō, khi ấy mang tên giả của một người hàng đậu đỏ, đến ở cùng ông.[11]"
+    }
   },
   {
     "id": "dong-da-1789",
@@ -7046,15 +7197,15 @@
       "Theo sách Lê triều dã sử, quân đi nhanh được là nhờ cứ ba người một tốp, hai người cáng một người, thay nhau đi suốt ngày đêm.[2] Ngày 30 tháng Chạp, Quang Trung cho quân ăn Tết trước, hẹn mùng 7 vào Thăng Long ăn Tết lại.[2] Đêm trừ tịch, đạo quân chính vượt sông Giao Thủy, đánh tan đồn Gián Khẩu.[2] Ngày mùng 3, quân Tây Sơn vây đồn Hà Hồi, cách Thăng Long khoảng 20 km, bắc loa gọi hàng, và quân Thanh trong đồn ra hàng.[2]",
       "## Đêm mùng 4 và sáng mùng 5",
       "Trong khi quân Thanh dồn sức giữ Ngọc Hồi, một cánh quân do đô đốc Long chỉ huy bất ngờ rẽ sang làng Nhân Mục, nửa đêm mùng 4 tập kích đồn Khương Thượng của Sầm Nghi Đống.[2] Theo Thánh vũ ký của Ngụy Nguyên đời Thanh, voi Tây Sơn mang đại bác trên lưng bắn vào đồn.[2][1] Sầm Nghi Đống thắt cổ ở Loa Sơn, gần chùa Bộc ngày nay.[2][4] Đô đốc Long thực ra là ai thì còn tranh luận; có ý kiến cho là Đặng Tiến Đông.[2]",
-      "Mờ sáng mùng 5, Quang Trung đánh Ngọc Hồi. Theo Hoàng Lê nhất thống chí, đi đầu là 600 quân cảm tử chia làm 20 tốp, mỗi tốp khiêng một tấm mộc gỗ lớn quấn rơm ướt để đỡ đạn.[2] Lê quý kỷ sự và Khâm định Việt sử thông giám cương mục chép có 100 voi chiến xông lên.[2] Theo Thánh vũ ký, các tướng Thanh Hứa Thế Hanh, Trương Triều Long và Thượng Duy Thăng đều tử trận.[2][1]",
-      "Tôn Sĩ Nghị bỏ chạy qua sông Hồng. Đại Nam chính biên liệt truyện chép cầu phao đứt vì quân tranh nhau chạy, chết đến vài vạn người, nước sông không chảy được.[2] Thánh vũ ký thì chép chính Nghị cho cắt cầu sau khi qua sông, bỏ lại quân ở bờ nam, và hơn một vạn người chết đuối.[2][1] Chiều mùng 5, Quang Trung vào Thăng Long, áo bào sạm khói súng, sớm hơn hai ngày so với lời hẹn.[2]",
+      "Mờ sáng mùng 5, Quang Trung đánh Ngọc Hồi. Theo Hoàng Lê nhất thống chí, đi đầu là 600 quân cảm tử chia làm 20 tốp, mỗi tốp khiêng một tấm mộc gỗ lớn quấn rơm ướt để đỡ đạn.[2] Lê quý kỷ sự và Khâm định Việt sử thông giám cương mục chép có 100 voi chiến xông lên.[2] Theo Thánh vũ ký, các tướng Thanh Hứa Thế Hanh, Trương Triều Long và Thượng Duy Thăng đều tử trận.[7][2][1]",
+      "Tôn Sĩ Nghị bỏ chạy qua sông Hồng. Đại Nam chính biên liệt truyện chép cầu phao đứt vì quân tranh nhau chạy, chết đến vài vạn người,[7] nước sông không chảy được.[2] Thánh vũ ký thì chép chính Nghị cho cắt cầu sau khi qua sông, bỏ lại quân ở bờ nam, và hơn một vạn người chết đuối.[2][1] Chiều mùng 5, Quang Trung vào Thăng Long, áo bào sạm khói súng,[7] sớm hơn hai ngày so với lời hẹn.[2]",
       "## Sử sách chép gì",
-      "Trong bài hịch được Hoàng Lê nhất thống chí chép lại, Tôn Sĩ Nghị tự xưng có 50 vạn quân, mà hầu hết sử gia cho là khoa trương.[2] Đại Nam chính biên liệt truyện chép 20 vạn.[2] Thanh sử cảo thì chỉ chép một vạn quân Lưỡng Quảng, trong đó 8.000 người tiến thẳng vào kinh thành.[1] Về thương vong, giáo sĩ La Bissachère viết khoảng 20.000 quân Thanh chết, giáo sĩ La Mothe viết 50.000, còn thống kê của nhà Thanh ghi 11.780 người tử trận, trong đó có 186 võ quan.[2]",
+      "Trong bài hịch được Hoàng Lê nhất thống chí chép lại, Tôn Sĩ Nghị tự xưng có 50 vạn quân, mà hầu hết sử gia cho là khoa trương.[2] Đại Nam chính biên liệt truyện chép 20 vạn.[2] Thanh sử cảo thì chỉ chép một vạn quân Lưỡng Quảng, trong đó 8.000 người tiến thẳng vào kinh thành.[1] Về thương vong, giáo sĩ La Bissachère viết khoảng 20.000 quân Thanh chết, giáo sĩ La Mothe viết 50.000, còn thống kê của nhà Thanh ghi 11.780 người tử trận, trong đó có 186 võ quan.[7][2]",
       "Hoàng Lê nhất thống chí là tiểu thuyết chương hồi của dòng họ Ngô Thì ở Tả Thanh Oai, có tình tiết hư cấu, nên không được coi là chính sử.[5] Nhưng tác giả là người đương thời, lại vốn thân nhà Lê, nên những đoạn tả chiến thắng của Tây Sơn càng đáng chú ý.[5]",
       "Một chi tiết bên lề: Tôn Sĩ Nghị được phong Nhất đẳng Mưu Dũng công khi vừa chiếm Thăng Long, rồi bị cách chức sau trận thua.[1] Chiến dịch này vẫn được kể vào \"Thập toàn võ công\", mười chiến công lớn của đời Càn Long.[6]",
       "## Gò Đống Đa ngày nay",
-      "Tương truyền sau trận, xác quân Thanh được chôn thành 12 gò, gọi là Kình nghê quán.[3] Năm 1851, người ta đào được nhiều hài cốt và gom về một gò thứ 13, chính là gò còn lại hôm nay; 12 gò kia bị san đi vào những năm 1890.[3] Dù vậy, có những chứng cứ cho thấy bản thân Gò Đống Đa là một gò đất tự nhiên đã có từ khoảng 4.000 năm trước.[3] Quang Trung còn cho trả xác Sầm Nghi Đống về Trung Quốc và cho người Hoa lập đền thờ ông ở Thăng Long; Hồ Xuân Hương về sau đề một bài thơ Nôm mỉa mai ngôi đền ấy.[4]",
-      "Năm 1989, dịp 200 năm chiến thắng, Công viên Văn hóa Đống Đa được xây cạnh gò.[3] Mỗi năm vào mùng 5 Tết, người Hà Nội mở hội Gò Đống Đa, có tục rước rồng lửa.[3] Chiến thắng ấy có thật và được cả sử Việt lẫn sử Thanh ghi nhận; chỉ những con số và vài chi tiết được kể nhiều nhất là còn phải đọc với dấu hỏi."
+      "Tương truyền sau trận, xác quân Thanh được chôn thành 12 gò, gọi là Kình nghê quán.[3] Năm 1851, người ta đào được nhiều hài cốt và gom về một gò thứ 13,[8] chính là gò còn lại hôm nay; 12 gò kia bị san đi vào những năm 1890.[3] Dù vậy, có những chứng cứ cho thấy bản thân Gò Đống Đa là một gò đất tự nhiên đã có từ khoảng 4.000 năm trước.[3] Quang Trung còn cho trả xác Sầm Nghi Đống về Trung Quốc và cho người Hoa lập đền thờ ông ở Thăng Long; Hồ Xuân Hương về sau đề một bài thơ Nôm mỉa mai ngôi đền ấy.[4]",
+      "Năm 1989, dịp 200 năm chiến thắng, Công viên Văn hóa Đống Đa được xây cạnh gò.[3] Mỗi năm vào mùng 5 Tết, người Hà Nội mở hội Gò Đống Đa,[9] có tục rước rồng lửa.[3] Chiến thắng ấy có thật và được cả sử Việt lẫn sử Thanh ghi nhận; chỉ những con số và vài chi tiết được kể nhiều nhất là còn phải đọc với dấu hỏi."
     ],
     "verdict": "that",
     "verdictNote": "Cuộc tiến quân và chiến thắng đầu xuân Kỷ Dậu được cả sử Việt lẫn sử Thanh xác nhận; số quân, số người chết và chuyện cáng nhau thay phiên là những chi tiết các nguồn chép khác nhau.",
@@ -7101,6 +7252,21 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1375549198",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Lê Tiên Long, Trận Ngọc Hồi - Đống Đa 230 năm trước trong sử sách Việt - Trung (Znews, ngày 9 tháng 2 năm 2019)",
+        "url": "https://znews.vn/tran-ngoc-hoi-dong-da-230-nam-truoc-trong-su-sach-viet-trung-post914995.html",
+        "type": "baochi"
+      },
+      {
+        "label": "Xuân Ba, Hà Nội: Hoang phế Trung Liệt miếu (Tiền Phong, ngày 25 tháng 11 năm 2007)",
+        "url": "https://tienphong.vn/xa-hoi/phong-su/102893/Ha-Noi--Hoang-phe-Trung-Liet-mieu.html",
+        "type": "baochi"
+      },
+      {
+        "label": "Giang Huy, Khai hội Gò Đống Đa 2026 (VnExpress, ngày 21 tháng 2 năm 2026)",
+        "url": "https://vnexpress.net/khai-hoi-go-dong-da-2026-5042632.html",
+        "type": "baochi"
       }
     ],
     "kind": "tran",
@@ -7443,7 +7609,11 @@
         "text": "Ngày bốc thăm trên xuồng của Pollard không còn ghi chắc là ngày 6 tháng 2: Owen Chase ghi ngày 1 tháng 2, các bản tổng hợp hiện đại ghi khoảng ngày 6 tháng 2."
       }
     ],
-    "qid": "Q1368833"
+    "qid": "Q1368833",
+    "life": {
+      "object": "con tàu Essex",
+      "text": "Theo Chase, hai mươi người xuống xuồng có sáu người da đen.[1] Từ xác tàu, họ vớt được khoảng 270 kg bánh mì khô, và mỗi xuồng mang chừng 65 galông nước, tức khoảng 250 lít.[1] Khẩu phần một ngày của mỗi người là một chiếc bánh quy nặng hơn nửa ký và nửa panh nước, chừng một phần tư lít.[1] Sóng tràn vào xuồng làm ướt bánh, và ăn thứ bánh thấm nước biển phơi khô khiến họ càng khát.[1] Giữa tháng 12, khẩu phần bị cắt một nửa.[1] Trong danh sách thủy thủ in cuối sách của Chase, cả sáu người da đen đều được ghi là đã chết hoặc mất tích.[1] Bốn người đầu tiên chết rồi bị đồng đội ăn thịt là Lawson Thomas, Charles Shorter, Isaiah Sheppard và Samuel Reed, đều là người da đen.[1][4]"
+    }
   },
   {
     "id": "mary-celeste",
@@ -7642,7 +7812,11 @@
         "url": "https://www.pem.org/"
       }
     ],
-    "qid": "Q33209"
+    "qid": "Q33209",
+    "life": {
+      "object": "con tàu Mary Celeste",
+      "text": "Những người làm công trên Mary Celeste hiếm khi được nhắc tên.[3] Phó nhất Albert Richardson từng đi biển dưới quyền Briggs và lấy cháu gái của James Winchester, chủ chính của con tàu.[4] Phó hai Andrew Gilling khoảng 25 tuổi, sinh ở New York, gốc Đan Mạch.[4] Người phục vụ Edward Head vừa mới cưới vợ.[4] Bốn thủy thủ là hai anh em Volkert và Boz Lorenzen, Arian Martens và Gottlieb Goudschaal.[3][4] Một lời chứng về sau gọi họ là những thủy thủ hiền lành, hạng nhất.[4] Khi người của Dei Gratia lên tàu, rương đi biển trong chỗ ngủ của thủy thủ vẫn còn đầy quần áo.[2] Trên tàu còn lương thực đủ cho sáu tháng và nước uống dồi dào.[2] Không ai trong số họ để lại lời kể nào."
+    }
   },
   {
     "id": "tunguska",
@@ -7825,7 +7999,11 @@
         "text": "Sửa: bài viết năm 1982 về con số 80 triệu cây đăng trên tạp chí Origins."
       }
     ],
-    "qid": "Q125953"
+    "qid": "Q125953",
+    "life": {
+      "object": "vụ nổ Tunguska",
+      "text": "Vùng rừng ấy không vắng người. Ít nhất ba mươi người Evenk ở trong vùng cây đổ khi vụ nổ xảy ra, và vài người bất tỉnh.[4] Phần lớn họ đang ở trong chum, loại lều hình nón của người chăn tuần lộc, nên ít ai bị bỏng.[4] Chuchan, người thị tộc Shanyagyr, dựng lều cùng Chekaren bên sông Avarkitta. Năm 1926, ông kể một luồng gió mạnh quật đổ lều, cây ngã, lá kim bốc cháy và cả lớp rêu tuần lộc dưới đất cũng cháy.[4] Nhiều người Evenk tin rằng Ogdy, thần lửa và sấm sét, đã đến trừng phạt họ.[4] Theo tục lệ thời ấy, họ chôn người chết ngay nơi người đó mất rồi tránh xa chỗ ấy, và nhiều người không muốn nhắc lại chuyện cũ, nên mất mát của họ ít được ghi lại.[4]"
+    }
   },
   {
     "id": "trom-mona-lisa",
@@ -8093,6 +8271,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1387222263",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Đài tưởng niệm Chiến tranh Úc, A gift from Her Royal Highness (bài về hộp quà Giáng sinh của công chúa Mary)",
+        "url": "https://www.awm.gov.au/articles/princess-mary-gift-tin",
+        "type": "baochi"
       }
     ],
     "kind": "tran",
@@ -8197,7 +8380,11 @@
         "url": "https://www.inflandersfields.be/en"
       }
     ],
-    "qid": "Q163730"
+    "qid": "Q163730",
+    "life": {
+      "object": "cuộc hưu chiến Giáng sinh",
+      "text": "Giáng sinh năm ấy, nhiều lính Anh nhận cùng một món quà: chiếc hộp nhỏ bằng đồng thau, nắp dập nổi hình nghiêng công chúa Mary.[5] Quỹ quà tặng mang tên bà được kêu gọi từ ngày 15 tháng 10 năm 1914, và đến ngày Giáng sinh đã có hơn 426.000 hộp đến tay những người đang phục vụ.[5] Bên trong có thuốc lá, kẹo, bút chì, bưu thiếp và ảnh công chúa, tùy theo người nhận: y tá được sô cô la thay thuốc lá, lính Sikh được kẹo đường và gia vị.[5] Đồng thau phải đặt mua từ Mỹ, nên có hộp mãi đến sau ngày đình chiến năm 1918 mới phát xong.[5] Nhiều người giữ hộp suốt chiến tranh để đựng tiền, thuốc lá, giấy tờ và ảnh. Có người gói quà gửi về cho vợ con.[5]"
+    }
   },
   {
     "id": "apollo-13",
@@ -8728,6 +8915,11 @@
         "type": "baochi",
         "archive": "https://web.archive.org/web/20260611164502/https://sheffield.ac.uk/news/ancient-scottish-tsunami-could-destroy-entire-towns-if-it-happened-today-new-study-finds",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Astrid J. Nyland, James Walker và Graeme Warren, Evidence of the Storegga Tsunami 8200 BP? An Archaeological Review of Impact After a Large-Scale Marine Event in Mesolithic Northern Europe (Frontiers in Earth Science, 2021)",
+        "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.767460/full",
+        "type": "nghiencuu"
       }
     ],
     "kind": "bien",
@@ -8844,7 +9036,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q1288535"
+    "qid": "Q1288535",
+    "life": {
+      "object": "con sóng Storegga",
+      "text": "Không ai biết tên người nào sống bên bờ Biển Bắc khi sóng ập đến. Họ là những người săn bắt hái lượm sống nhờ bờ biển, bãi triều và sông ngòi.[10] Sóng đến đúng vào lúc lạnh nhất của một đợt khí hậu xấu kéo dài khoảng 200 năm.[10] Ở Lesmurdie Road, Scotland, hai vòng lỗ cột có thể là nền nhà lớn; vòng muộn hơn có niên đại khoảng năm 6200 TCN.[10] Ở Castle Street, Inverness, một lớp đất cư trú có đồ đá và than củi bị trầm tích sóng thần cắt ngang, dù không rõ hai lớp cách nhau bao lâu.[10] Các nhà nghiên cứu cho rằng người thời ấy có thể đã biết tránh vùng nguy hiểm, và tai họa của nhóm này có khi chỉ là lần thoát nạn của nhóm khác.[2]"
+    }
   },
   {
     "id": "vang-varna",
@@ -8915,6 +9111,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1379067323",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Bisserka Gaydarska, Joe Roe và Vladimir Slavchev, Dietary Variability in the Varna Chalcolithic Cemeteries (European Journal of Archaeology, tập 28, số 1, 2025)",
+        "url": "https://www.cambridge.org/core/product/76DC5851A46D236C088F5BD795EB5B86/core-reader",
+        "type": "nghiencuu"
       }
     ],
     "kind": "khampha",
@@ -9009,7 +9210,11 @@
         "text": "Bỏ câu \"Phân tích ADN cho thấy ông sống khoảng năm 4495 TCN\" vì không tìm được nguồn nào ghi niên đại ấy cho mộ 43."
       }
     ],
-    "qid": "Q946052"
+    "qid": "Q946052",
+    "life": {
+      "object": "kho vàng Varna",
+      "text": "Không phải ai nằm ở Varna cũng được chôn cùng vàng. Có ít nhất mười ngôi mộ không có đồ tùy táng nào hoặc chỉ có một món.[7] Năm 2024, các nhà nghiên cứu phân tích đồng vị trong xương sáu mươi người chôn ở đây.[7] Gần một nửa có chung một kiểu ăn mà các tác giả gọi là \"bữa ăn cốt lõi của Varna\": trung bình khoảng 70% là ngũ cốc và đậu, chừng 23% là thịt thú trên cạn, và chỉ khoảng 6% là cá Biển Đen.[7] Ba đứa trẻ có kiểu ăn không giống bất kỳ người lớn nào trong mẫu.[7] ADN cổ cho thấy họ cùng chung nguồn gốc với những cư dân nông nghiệp từ Anatolia, còn những người ăn khác thường có phải dân nơi khác đến hay không thì chưa rõ.[7]"
+    }
   },
   {
     "id": "nhat-ky-merer",
@@ -9357,6 +9562,11 @@
         "type": "nghiencuu",
         "archive": "https://web.archive.org/web/20260808200736/https://bibleinterp.arizona.edu/articles/sennacheribs-invasion-hezekiahs-judah-disputed-victory-light-military-history",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Đại học Hebrew Jerusalem, Siege Ramps and Breached Walls: Ancient Warfare and the Assyrian Conquest of Lachish (2021), về nghiên cứu của Yosef Garfinkel và cộng sự",
+        "url": "https://en.huji.ac.il/news/siege-ramps-and-breached-walls-ancient-warfare-and-assyrian-conquest-lachish",
+        "type": "baochi"
       }
     ],
     "kind": "tran",
@@ -9525,7 +9735,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q15089393"
+    "qid": "Q15089393",
+    "life": {
+      "object": "con dốc vây thành Lachish",
+      "text": "Dốc ở Lachish đắp bằng tay người. Theo tính toán năm 2021 của nhóm Yosef Garfinkel, cần khoảng ba triệu hòn đá, mỗi hòn nặng chừng 6,5 kg.[13] Đá được khai ở vách đá cuối dốc, và việc đắp bắt đầu từ chỗ cách tường thành khoảng 80 m.[13] Có lẽ bốn dây người đứng song song chuyền đá bằng tay suốt ngày đêm, mỗi ngày chuyển khoảng 160.000 hòn.[13] Hàng trăm người làm, có thể chia hai ca, mỗi ca 12 tiếng.[13] Các nhà nghiên cứu cho rằng họ phần lớn là tù binh và dân địa phương bị bắt làm phu.[13] Ở chặng cuối, họ nấp sau những tấm khiên đan hình chữ L, trong khi người trên tường bắn tên và ném đá xuống.[13] Với nhịp ấy, dốc có thể chạm tường thành sau khoảng 25 ngày.[13]"
+    }
   },
   {
     "id": "dao-quan-cambyses",
@@ -9614,6 +9828,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1387483067",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Cơ sở dữ liệu DEAPS, Đại học Bang Ohio, Syene Ration List (TAD C3.14), bản kê phát lúa mạch cho đơn vị đồn trú ở Syene thời Ba Tư",
+        "url": "https://deaps.osu.edu/text_objects/11888",
+        "type": "goc"
       }
     ],
     "kind": "bian",
@@ -9737,7 +9956,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q3623040"
+    "qid": "Q3623040",
+    "life": {
+      "object": "đạo quân mất tích của Cambyses",
+      "text": "Herodotus không ghi tên người lính nào. Theo ông, đạo quân rời Thebes cùng những người dẫn đường, và chỉ biết chắc họ đã tới thành Oasis, cách Thebes bảy ngày đường qua cát, nơi người Samos sống.[1] Sau đó chỉ còn lời kể của người Ammon: giữa đường, khi lính đang ăn bữa sáng, gió nam dữ dội đổ cát chôn vùi họ.[1] Cùng lúc, đạo quân đánh xứ Kush cạn lương, ăn hết thú thồ rồi ăn cỏ, và giữa vùng cát họ bốc thăm, cứ mười người chọn một người để ăn thịt.[1] Khoảng một thế kỷ sau, một bản kê tiếng Aram ở Syene cho thấy khẩu phần của lính dưới quyền Ba Tư: 54 người được phát tổng cộng 100 ardab lúa mạch, người ít nhất một ardab, người nhiều nhất hai ardab rưỡi.[9]"
+    }
   },
   {
     "id": "thermopylae",
@@ -9806,6 +10029,16 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1381984535",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Herodotus, Sử ký, quyển VIII, chương 24 và 25, bản dịch tiếng Anh của G. C. Macaulay (1890), Wikisource",
+        "url": "https://en.wikisource.org/wiki/The_History_of_Herodotus_(Macaulay)/Book_VIII",
+        "type": "goc"
+      },
+      {
+        "label": "Herodotus, Sử ký, quyển VII, chương 229, bản dịch tiếng Anh của G. C. Macaulay (1890), Wikisource",
+        "url": "https://en.wikisource.org/wiki/The_History_of_Herodotus_(Macaulay)/Book_VII",
+        "type": "goc"
       }
     ],
     "kind": "tran",
@@ -9924,7 +10157,11 @@
         "text": "Thời điểm trận Salamis được ghi rõ là cuối tháng 9 năm 480 TCN, thay cho \"cuối năm 480 TCN\"."
       }
     ],
-    "qid": "Q131969"
+    "qid": "Q131969",
+    "life": {
+      "object": "trận Thermopylae",
+      "text": "Lính thường chỉ hiện ra trong vài dòng của Herodotus. Theo ông, người Thespiae ở lại rất tự nguyện, còn người Thebes ở lại trái với ý muốn.[1] Trên ngọn đồi cuối cùng, ai còn dao găm thì đánh bằng dao, rồi bằng tay và bằng răng.[1] Một người Sparta tên Eurytus đang đau mắt nặng vẫn mặc giáp, sai người nông nô helot của mình dắt ra chỗ giao chiến; dắt xong, người helot bỏ chạy.[7] Sau trận, Xerxes cho đào hào, phủ lá và đất lên để giấu phần lớn trong khoảng 20.000 xác lính của mình, chỉ để lộ chừng một nghìn xác.[6] Lính thủy được mời sang xem chiến trường. Họ tưởng những người nằm đó toàn là người Sparta và Thespiae, nhưng trong số ấy còn có cả những người helot.[6]"
+    }
   },
   {
     "id": "vay-tyre",
@@ -10065,7 +10302,8 @@
           "url": "https://www.metmuseum.org/art/collection/search/401385"
         },
         "img": "36be4550bc82",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 8
       }
     ],
     "pull": "Lần thương lượng thứ hai kết thúc tồi tệ hơn: sứ giả của Alexander bị giết và ném từ trên tường xuống biển.",
@@ -10125,7 +10363,11 @@
         "text": "Diodorus không chỉ ghi 13.000 người bị bắt mà còn ghi hơn 7.000 người bị giết và 2.000 thanh niên bị đóng đinh, tức chi tiết đóng đinh không riêng của Curtius."
       }
     ],
-    "qid": "Q815233"
+    "qid": "Q815233",
+    "life": {
+      "object": "cuộc vây thành Tyre",
+      "text": "Con đường ra đảo đắp bằng sức người. Theo Diodorus, Alexander cho phá thành Tyre cũ trên đất liền, rồi để hàng vạn người khuân đá ra biển.[2] Gần bờ nước nông, nhiều bùn; người ta đóng cọc xuống bùn, và chính lớp bùn giữ đá chặt như vữa.[1] Người Tyre chèo thuyền tới sát con đường, chế giễu hỏi Alexander có nghĩ mình thắng nổi thần biển Poseidon không.[2] Trong thành có đủ loại kỹ sư và thợ thủ công. Họ làm những bánh xe nhiều nan quay để gạt đạn của máy bắn đá, rèn đinh ba có ngạnh để kéo người trên tháp xuống, và tung lưới đánh cá chụp lên lính Macedonia.[2] Họ còn nung cát trong khiên đồng, khiên sắt rồi hắt xuống; cát nóng lọt qua giáp ngực và áo, gây bỏng nặng.[2]"
+    }
   },
   {
     "id": "mo-alexander",
@@ -10277,7 +10519,8 @@
           "url": "https://www.clevelandart.org/art/1916.994"
         },
         "img": "33a78c3e750c",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 5
       }
     ],
     "date": "06-11",
@@ -10355,7 +10598,11 @@
         "text": "Sửa thời gian chuẩn bị cỗ xe tang thành \"gần hai năm\" và số quân Perdiccas mất ở sông Nile thành \"hơn 2.000 người\", theo Diodorus."
       }
     ],
-    "qid": "Q3531150"
+    "qid": "Q3531150",
+    "life": {
+      "object": "cỗ xe tang của Alexander",
+      "text": "Cỗ xe tang cần rất nhiều người và vật để lăn bánh. Theo Diodorus, nó được kéo bởi 64 con la chọn vì to khỏe, chia đều cho bốn đòn xe.[9] Mỗi con đội một vương miện mạ vàng, hai bên má treo hai quả chuông vàng, cổ đeo vòng nạm đá quý.[9] Theo sau xe là một đám đông thợ sửa đường và thợ máy, cùng binh lính được cử đi hộ tống.[9] Đến thành nào, dân cả thành ấy cũng kéo ra đón.[9] Những người lính thường cũng là người trả giá cho cuộc tranh giành thi hài. Trong hơn 2.000 người chết khi quân Perdiccas vượt sông Nile, Diodorus ghi không dưới một nghìn người đã thành mồi cho thú dữ dưới sông, mà người chú giải bản dịch cho là cá sấu.[9]"
+    }
   },
   {
     "id": "phien-da-rosetta",
@@ -11173,7 +11420,11 @@
         "text": "Hòa ước năm 382 được mô tả là khác lệ thường, thay vì \"lần đầu tiên\" người Goth được cấp đất trong đế quốc."
       }
     ],
-    "qid": "Q192473"
+    "qid": "Q192473",
+    "life": {
+      "object": "trận Adrianople",
+      "text": "Hai năm trước trận đánh, các gia đình người Goth sang sông Danube trong nhiều ngày đêm, từng tốp, trên thuyền, trên bè và trong những thân cây khoét rỗng.[1] Nhiều người thử bơi qua dòng nước lũ và chết đuối.[1] Các viên chức La Mã chở họ qua sông đã cố đếm, rồi bỏ cuộc.[1] Ngày 9 tháng 8 năm 378, những gia đình ấy ngồi trong vòng xe. Bên ngoài, lính La Mã đứng chờ dưới nắng, cả người lẫn súc vật đều đói và khát.[1] Bụi dày đến mức không còn thấy trời, và áo giáp nặng đè trên vai họ.[1] Sau trận, nhiều lính và những người hầu giữ súc vật, hành lý bị kẹt lại ngoài tường thành Adrianople, không được vào.[1]"
+    }
   },
   {
     "id": "alaric-cuop-rome",
@@ -11242,6 +11493,26 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1374497320",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Zosimus, Lịch sử mới, quyển 5, chương 39 (bản dịch tiếng Anh năm 1814, Livius.org)",
+        "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.39",
+        "type": "goc"
+      },
+      {
+        "label": "Zosimus, Lịch sử mới, quyển 5, chương 40 (bản dịch tiếng Anh năm 1814, Livius.org)",
+        "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.40/",
+        "type": "goc"
+      },
+      {
+        "label": "Zosimus, Lịch sử mới, quyển 5, chương 41 (bản dịch tiếng Anh năm 1814, Livius.org)",
+        "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.41/",
+        "type": "goc"
+      },
+      {
+        "label": "Zosimus, Lịch sử mới, quyển 5, chương 42 (bản dịch tiếng Anh năm 1814, Livius.org)",
+        "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.42/",
+        "type": "goc"
       }
     ],
     "kind": "tran",
@@ -11394,7 +11665,11 @@
         "text": "Tuổi 85 của bà Marcella không có trong thư của Jerome; nay ghi là theo Sam Moorhead và David Stuttard."
       }
     ],
-    "qid": "Q102371"
+    "qid": "Q102371",
+    "life": {
+      "object": "những lần vây thành Rome",
+      "text": "Trước ngày cổng Salaria mở, người dân Rome đã sống qua hai năm bị vây. Trong lần vây đầu, cuối năm 408, khẩu phần lúa mì bị cắt còn một nửa, rồi một phần ba.[7] Đói kéo theo dịch bệnh. Quân Goth giữ mọi ngả đường nên không ai đem được xác ra ngoài chôn, và theo Zosimus, chính thành phố trở thành nấm mồ.[7] Ông còn viết rằng người ta phải tìm đến những cách sống sót mà ai nghe cũng ghê tởm.[8] Tiền chuộc gồm 5.000 pound vàng, 30.000 pound bạc, 4.000 áo lụa, 3.000 tấm da nhuộm đỏ và 3.000 pound hạt tiêu.[9] Gần như mọi nô lệ trong thành, khoảng 40.000 người, bỏ trốn theo Alaric.[10] Khi vòng vây được nới, dân thành có ba ngày chợ để ra cảng Ostia mang lúa về.[10]"
+    }
   },
   {
     "id": "buon-lau-tam-to",
@@ -11682,6 +11957,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1358677031",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Wikipedia: Byzantine navy",
+        "url": "https://en.wikipedia.org/wiki/Byzantine_navy",
+        "type": "bachkhoa"
       }
     ],
     "kind": "tran",
@@ -11846,7 +12126,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q179537"
+    "qid": "Q179537",
+    "life": {
+      "object": "lửa Hy Lạp",
+      "text": "Người đứng sau ống phun có tên riêng: siphōnatōr, người lo vận hành ống phun lửa.[6] Các tay chèo không phải nô lệ như người ta thường hình dung, mà phần lớn là người tự do thuộc tầng lớp thấp, phải phục vụ theo luật để đổi lấy lương hoặc ruộng đất.[6] Giá trị phần đãi ngộ ấy cho mỗi thủy thủ hay lính thủy ở đầu thế kỷ 10 được ước tính khoảng 2 đến 3 pound vàng.[6] Một chiếc dromon hai tầng chèo có thể cần khoảng 120 tay chèo, và khi đánh giáp lá cà, họ phải cầm vũ khí xông lên.[5] Mỗi tay chèo cần chừng 8 lít nước một ngày.[6] Nhiều người là người Mardaite, hơn 18.500 người được đưa về định cư ven biển phía nam để chèo thuyền và đánh trận.[6]"
+    }
   },
   {
     "id": "tran-talas",
@@ -12038,7 +12322,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q492415"
+    "qid": "Q492415",
+    "life": {
+      "object": "cuốn Kinh hành ký",
+      "text": "Đỗ Hoàn ghi cả quê quán của những người cùng cảnh: hai thợ vẽ là người Kinh Triệu, vùng quanh Trường An, còn hai thợ dệt là người Hà Đông.[1] Ở đất Đại Thực, ông kể có người Hán làm thợ dệt lụa trên khung cửi, thợ vàng bạc và thợ vẽ.[1] Ông cũng nhìn kỹ những người dân quanh mình. Đàn ông, đàn bà đều cao lớn, quần áo sạch sẽ, dáng điệu nhã nhặn; phụ nữ ra đường thì che mặt.[1] Mỗi ngày họ cầu nguyện năm lần, kiêng rượu và không chơi nhạc.[1] Chợ đầy gấm thêu, ngọc trai và vỏ ốc quý.[1] Có đồ thủy tinh, đồ thiếc, gạo ngon, bột mì trắng và những chùm nho to.[1] Lạc đà, ngựa và lừa chen nhau trên đường phố.[1]"
+    }
   },
   {
     "id": "viking-vay-paris",
@@ -12323,6 +12611,21 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1380470124",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Đại học Copenhagen, Greenland's viking settlers gorged on seals (EurekAlert, ngày 19 tháng 11 năm 2012)",
+        "url": "https://www.eurekalert.org/news-releases/847648",
+        "type": "baochi"
+      },
+      {
+        "label": "D. Erle Nelson, Jeppe Møhl, Jan Heinemeier, Jette Arneborg, Stable Carbon and Nitrogen Isotopic Measurements of the Wild Animals Hunted by the Norse and the Neo-Eskimo People of Greenland (Journal of the North Atlantic, số đặc biệt 3, 2012)",
+        "url": "https://eaglehill.us/JONAonline/articles/JONA-Sp-3/11-Nelson.shtml",
+        "type": "nghiencuu"
+      },
+      {
+        "label": "D. Erle Nelson và cộng sự, An Isotopic Analysis of the Diet of the Greenland Norse (Journal of the North Atlantic, số đặc biệt 3, 2012)",
+        "url": "https://eaglehill.us/JONAonline/articles/JONA-Sp-3/15-Arneborg.shtml",
+        "type": "nghiencuu"
       }
     ],
     "kind": "bien",
@@ -12481,7 +12784,11 @@
         "text": "Đôi cột gỗ chạm khắc được mô tả là của thừa kế, bỏ chi tiết cha Erik mang chúng từ Na Uy sang."
       }
     ],
-    "qid": "Q172345"
+    "qid": "Q172345",
+    "life": {
+      "object": "các khu định cư Greenland",
+      "text": "Những người đầu tiên sang Greenland mang theo bò, cừu, dê và lợn từ Iceland.[8] Họ muốn sống như nông dân, nhưng xương của họ kể một chuyện khác. Phân tích 80 bộ xương cho thấy đến thế kỷ 14, hải cẩu chiếm từ 50 đến 80 phần trăm bữa ăn.[8] Ở Khu phía Đông, con mồi chính là hải cẩu Greenland và hải cẩu mũ trùm.[9] Tính chung hai khu định cư, họ sống nhờ săn bắt nhiều ngang với nhờ vật nuôi.[10] Bữa ăn của từng người chênh nhau khá xa, có lẽ do địa vị hay hoàn cảnh chứ không do giới tính hay tuổi tác.[10] Họ còn bán ngà hải mã sang châu Âu.[8] Trong các ngôi mộ thời kỳ cuối, phụ nữ trẻ ít hẳn đi, dấu hiệu người ta đã dần rời đảo.[8]"
+    }
   },
   {
     "id": "sat-thu-alamut",
@@ -13033,7 +13340,8 @@
           "url": "https://collection.nationalmuseum.se/sv/collection/item/154684/"
         },
         "img": "a0398b1a4958",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "at": 2
       }
     ],
     "date": "08-10",
@@ -13169,6 +13477,16 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1385605871",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "SWP số 171: Sổ chi tiêu của các viên chức năm 1692, gồm tài khoản của cai ngục John Arnold (Salem Witch Trials Documentary Archive, Đại học Virginia)",
+        "url": "https://salem.lib.virginia.edu/n171.html",
+        "type": "goc"
+      },
+      {
+        "label": "Wikipedia: Dorothy Good",
+        "url": "https://en.wikipedia.org/wiki/Dorothy_Good",
+        "type": "bachkhoa"
       }
     ],
     "kind": "doi",
@@ -13278,7 +13596,11 @@
         "url": "https://salemwitchmuseum.com/"
       }
     ],
-    "qid": "Q219698"
+    "qid": "Q219698",
+    "life": {
+      "object": "nhà ngục Salem",
+      "text": "Cai ngục John Arnold ghi lại từng khoản chi cho tù nhân. Sổ của ông có tiền xích cho Sarah Good và Sarah Osborne, và một đôi cùm sắt cho Mary Cox.[7] Một người đàn ông và một con ngựa được trưng dụng để chở Sarah Good từ nhà tù Ipswich về Salem.[7] Con gái bà, Dorothy, mới bốn hay năm tuổi, bị bắt ngày 24 tháng 3 năm 1692.[8] Trong tù, Sarah sinh thêm một bé gái tên Mercy. Đứa bé chết ít lâu sau, có lẽ vì thiếu ăn và điều kiện giam giữ khắc nghiệt.[8] Sổ của Arnold còn ghi hai tấm chăn cho \"con của Sarah Good\".[7] Dorothy chỉ được thả ngày 10 tháng 12 năm 1692, khi có người nộp khoản bảo lãnh 50 bảng.[8]"
+    }
   },
   {
     "id": "isandlwana",
@@ -13370,6 +13692,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1384438360",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Zulu warriors 1879 (Military History Matters, ngày 5 tháng 2 năm 2011)",
+        "url": "https://military-history.org/soldier-profiles/the-zulu-warriors.htm",
+        "type": "baochi"
       }
     ],
     "kind": "tran",
@@ -13507,7 +13834,11 @@
         "text": "Chuyện thùng đạn: chỉ chi tiết nắp thùng bị vít chặt là của Smith-Dorrien; vít gỉ, thiếu tuốc nơ vít và quy định mở từng thùng nay được ghi là của các bản kể khác."
       }
     ],
-    "qid": "Q747589"
+    "qid": "Q747589",
+    "life": {
+      "object": "trận Isandlwana",
+      "text": "Chiến binh Zulu được gọi nhập ngũ theo lứa tuổi, từ cuối tuổi thiếu niên, và thường phải đến khoảng ba mươi lăm tuổi mới được phép cưới vợ.[10] Không có hệ thống tiếp tế, đạo quân sống nhờ đất đai dọc đường, nên hiếm khi được huy động quá hai, ba tuần.[10] Lần này họ đi hơn 80 km trong năm ngày, theo sau là những cậu bé udibi làm phu khuân vác.[5] Phần lớn chỉ có khiên và giáo; súng hỏa mai cũ nhà vua mua về thì ít người được tập bắn.[3] Bên kia, trong đội lính bản xứ Natal, cứ mười người mới có một người cầm súng.[5] Lính Anh mang khoảng 70 viên đạn ra tuyến bắn.[5] Sau lưng họ là 130 cỗ xe và khoảng 2.000 con vật kéo.[5]"
+    }
   },
   {
     "id": "loi-nguyen-tutankhamun",
@@ -13729,15 +14060,15 @@
       "Đầu năm 1943, quân Đồng minh vừa thắng ở Bắc Phi và chuẩn bị đánh vào châu Âu. Mục tiêu là Sicilia. Rắc rối là ai nhìn bản đồ cũng đoán ra. Theo một câu được cho là của Churchill, \"chỉ có kẻ ngốc mới không biết đó là Sicilia\".[2]",
       "Tình báo Anh cần làm cho Đức tin vào điều ngược lại. Ý tưởng đã có sẵn: năm 1939, một bản ghi nhớ của Cục Tình báo Hải quân, nay gọi là \"bản ghi nhớ Cá hồi\", liệt kê các mưu kế lừa địch.[3] Mục số 28 đề xuất thả xuống biển một thi thể mang tài liệu giả.[3][2] Người được cho là soạn bản ghi nhớ là trợ lý của đô đốc, Ian Fleming, sau này là tác giả truyện James Bond.[3] Còn thiếu một thi thể, và một con người để nó đóng vai.",
       "## Dựng nên một con người",
-      "Hai sĩ quan Ewen Montagu và Charles Cholmondeley được giao thực hiện.[2] Với sự giúp đỡ của nhân viên điều tra pháp y Bentley Purchase, họ có được thi thể của Glyndwr Michael.[2][6] Phốt pho để lại ít dấu vết, nên một người chết đuối ngoài biển là lời giải thích hợp lý.[2][6]",
+      "Hai sĩ quan Ewen Montagu và Charles Cholmondeley được giao thực hiện.[7][2] Với sự giúp đỡ của nhân viên điều tra pháp y Bentley Purchase, họ có được thi thể của Glyndwr Michael.[2][6] Phốt pho để lại ít dấu vết, nên một người chết đuối ngoài biển là lời giải thích hợp lý.[2][6]",
       "Họ tạo ra Thiếu tá William Martin, Thủy quân lục chiến Hoàng gia, đến từng chi tiết nhỏ. Trong túi ông có ảnh vị hôn thê \"Pam\" (thật ra là ảnh của Jean Leslie, một nhân viên MI5), hai lá thư tình, hóa đơn mua nhẫn đính hôn, cuống vé xem kịch ở London, và một lá thư của ngân hàng Lloyds nhắc ông đang nợ thấu chi 79 bảng.[2] Montagu còn chà các tấm thẻ của Martin lên quần mình suốt mấy tuần cho chúng trông cũ đi.[2]",
-      "Thứ quan trọng nằm trong cặp: một lá thư riêng của trung tướng Archibald Nye gửi tướng Harold Alexander, bàn chuyện đổ bộ Hy Lạp, và nhắc Sicilia chỉ như mục tiêu nghi binh.[2] Giờ chỉ còn việc đưa ông đến đúng chỗ, trước mắt đúng người.",
+      "Thứ quan trọng nằm trong cặp: một lá thư riêng của trung tướng Archibald Nye gửi tướng Harold Alexander, bàn chuyện đổ bộ Hy Lạp, và nhắc Sicilia chỉ như mục tiêu nghi binh.[7][2] Giờ chỉ còn việc đưa ông đến đúng chỗ, trước mắt đúng người.",
       "## Bãi biển Huelva",
-      "Thi thể được đặt trong một hộp kín chứa đá khô, đưa lên tàu ngầm HMS Seraph.[2][4] Rạng sáng 30 tháng 4 năm 1943, ngoài khơi Huelva, Tây Ban Nha, trung úy Bill Jewell và vài sĩ quan đọc Thánh vịnh 39, rồi thả thi thể trôi vào bờ.[2] Họ chọn Huelva vì biết ở đó có Adolf Clauss, một điệp viên Đức làm việc rất hăng hái.[2]",
-      "Một ngư dân Tây Ban Nha vớt được xác.[2] Tây Ban Nha trung lập nhưng thân Đức. Thư từ được mở ra, chụp lại, rồi gấp vào như cũ trước khi trả lại cho Anh.[2] Khi kiểm tra, người Anh thấy dấu hiệu thư đã bị mở.[2] Chuẩn tướng Leslie Hollis gửi điện cho Churchill: \"Mincemeat đã nuốt trọn cả cần, dây và chì.\"[2] Câu hỏi còn lại là Hitler có tin hay không.",
+      "Thi thể được đặt trong một hộp kín chứa đá khô, đưa lên tàu ngầm HMS Seraph.[8][2][4] Rạng sáng 30 tháng 4 năm 1943, ngoài khơi Huelva, Tây Ban Nha, trung úy Bill Jewell và vài sĩ quan đọc Thánh vịnh 39, rồi thả thi thể trôi vào bờ.[8][2] Họ chọn Huelva vì biết ở đó có Adolf Clauss, một điệp viên Đức làm việc rất hăng hái.[2]",
+      "Một ngư dân Tây Ban Nha vớt được xác.[7][2] Tây Ban Nha trung lập nhưng thân Đức. Thư từ được mở ra, chụp lại, rồi gấp vào như cũ trước khi trả lại cho Anh.[2] Khi kiểm tra, người Anh thấy dấu hiệu thư đã bị mở.[2] Chuẩn tướng Leslie Hollis gửi điện cho Churchill: \"Mincemeat đã nuốt trọn cả cần, dây và chì.\"[2] Câu hỏi còn lại là Hitler có tin hay không.",
       "## Kết quả, và người được nhớ tên",
-      "Hitler tin. Đức tăng cường phòng thủ Hy Lạp và Sardinia; một sư đoàn thiết giáp được điều từ Pháp sang Hy Lạp.[2] Ngày 10 tháng 7 năm 1943, quân Đồng minh đổ bộ Sicilia, và phòng tuyến yếu hơn dự kiến.[5] Mức độ chính xác của tác động vẫn được các sử gia bàn cãi, nhưng hầu hết đồng ý rằng mưu kế đã làm Đức phân tán lực lượng.[2][1]",
-      "Thiếu tá Martin được chôn với đầy đủ nghi lễ quân đội ở nghĩa trang Nuestra Señora de la Soledad, Huelva.[6][2] Suốt hơn nửa thế kỷ, bia mộ mang tên một người không có thật. Về sau, bia được khắc thêm một dòng: Glyndwr Michael đã phục vụ với tư cách Thiếu tá William Martin. Có nguồn ghi Ủy ban Mộ chiến tranh Khối Thịnh vượng chung khắc dòng này năm 1997.[2] Nguồn khác ghi năm 1998, sau khi chính phủ Anh công bố danh tính thật của thi thể.[6] Người đàn ông không ai đến nhận xác, cuối cùng có tên trên bia của mình."
+      "Hitler tin.[7] Đức tăng cường phòng thủ Hy Lạp và Sardinia; một sư đoàn thiết giáp được điều từ Pháp sang Hy Lạp.[2] Ngày 10 tháng 7 năm 1943, quân Đồng minh đổ bộ Sicilia,[9] và phòng tuyến yếu hơn dự kiến.[5] Mức độ chính xác của tác động vẫn được các sử gia bàn cãi, nhưng hầu hết đồng ý rằng mưu kế đã làm Đức phân tán lực lượng.[2][1]",
+      "Thiếu tá Martin được chôn với đầy đủ nghi lễ quân đội ở nghĩa trang Nuestra Señora de la Soledad, Huelva.[8][6][2] Suốt hơn nửa thế kỷ, bia mộ mang tên một người không có thật. Về sau, bia được khắc thêm một dòng: Glyndwr Michael đã phục vụ với tư cách Thiếu tá William Martin. Có nguồn ghi Ủy ban Mộ chiến tranh Khối Thịnh vượng chung khắc dòng này năm 1997.[2] Nguồn khác ghi năm 1998, sau khi chính phủ Anh công bố danh tính thật của thi thể.[6] Người đàn ông không ai đến nhận xác, cuối cùng có tên trên bia của mình."
     ],
     "verdict": "that",
     "verdictNote": "Có thật, hồ sơ đã giải mật; mức độ ảnh hưởng thực tế lên trận Sicilia vẫn còn bàn cãi.",
@@ -13784,6 +14115,21 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1385812308",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Denis Smyth, Deathly Deception: The Real Story of Operation Mincemeat (Oxford University Press, 2011; tóm tắt các chương trên Oxford Academic)",
+        "url": "https://academic.oup.com/book/34799",
+        "type": "nghiencuu"
+      },
+      {
+        "label": "Alan Bellows, Mincemeat and the Imaginary Man (Damn Interesting)",
+        "url": "https://www.damninteresting.com/mincemeat-and-the-imaginary-man/",
+        "type": "baochi"
+      },
+      {
+        "label": "Evan Andrews, What Was Operation Mincemeat? (History.com, 2013)",
+        "url": "https://www.history.com/news/what-was-operation-mincemeat",
+        "type": "baochi"
       }
     ],
     "kind": "tran",
@@ -13936,7 +14282,11 @@
         "url": "https://www.nationalarchives.gov.uk/"
       }
     ],
-    "qid": "Q1130522"
+    "qid": "Q1130522",
+    "life": {
+      "object": "thi thể Thiếu tá Martin",
+      "text": "Người đàn ông trong chiếc hộp kín sinh ngày 29 tháng 3 năm 1907 ở Aberbargoed, xứ Wales.[6] Cha ông, Thomas, là thợ mỏ than, tự tử khi ông 15 tuổi.[6] Ông làm thuê từng buổi, khi làm vườn, khi làm phu, rồi trôi dạt lên London và sống ngoài đường.[6] Thủy thủ tàu Seraph chỉ được bảo chiếc hộp chứa một thiết bị khí tượng tối mật.[2] Khoảng 9 giờ 30 sáng ngày 30 tháng 4 năm 1943, một ngư dân Tây Ban Nha vớt được xác. Tên người ấy ghi khác nhau tùy sách: José Antonio Rey María hoặc José Buceta Flores.[2] Hai bác sĩ địa phương khám nghiệm giữa trưa nóng, rồi ký giấy chứng tử: chết ngạt dưới nước biển.[2] Nay tên Glyndwr Michael có trên đài tưởng niệm chiến tranh ở quê ông.[6]"
+    }
   },
   {
     "id": "cuon-sach-bien-chet",
@@ -14009,6 +14359,21 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1383107238",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Cell Press, Piecing together the Dead Sea Scrolls with DNA evidence (EurekAlert, ngày 2 tháng 6 năm 2020), về bài của Sarit Anava và cộng sự trên Cell",
+        "url": "https://www.eurekalert.org/news-releases/630847",
+        "type": "baochi"
+      },
+      {
+        "label": "MIT News, How to make a book last for millennia (ngày 6 tháng 9 năm 2019), về bài The Temple Scroll: Reconstructing an ancient manufacturing practice (Science Advances)",
+        "url": "https://news.mit.edu/2019/temple-scroll-ancient-preservation-0906",
+        "type": "baochi"
+      },
+      {
+        "label": "Mladen Popović, Maruf A. Dhali, Lambert Schomaker, Artificial intelligence based writer identification generates new evidence for the unknown scribes of the Dead Sea Scrolls exemplified by the Great Isaiah Scroll (1QIsaa) (PLOS ONE, 2021)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0249769",
+        "type": "nghiencuu"
       }
     ],
     "kind": "khampha",
@@ -14152,7 +14517,11 @@
         "text": "Sửa ví dụ Cuộn Đồng theo bản dịch: \"cách bốn mươi cubit\", không phải \"40 viên gạch\"."
       }
     ],
-    "qid": "Q145780"
+    "qid": "Q145780",
+    "life": {
+      "object": "các cuộn sách Biển Chết",
+      "text": "Mỗi cuộn sách bắt đầu từ một con vật. ADN cho thấy phần lớn da thuộc làm từ da cừu.[7] Hai mảnh sách Jeremiah lại làm từ da bò, loài không nuôi được ở sa mạc Judea, nên các nhà nghiên cứu cho rằng chúng có lẽ được viết ở nơi khác rồi mang tới.[7] Tấm da của Cuộn Đền thờ chỉ dày khoảng một phần mười milimét, và được xử lý bằng một hỗn hợp muối khoáng không giống nước Biển Chết.[8] Rồi đến người chép. Năm 2021, phân tích nét chữ bằng trí tuệ nhân tạo cho thấy Cuộn Isaiah lớn do hai người chép chính, đổi tay ở khoảng cột 27 đến 29.[9] Họ cố ý viết theo lối của nhau, như những người cùng làm chung một bản thảo.[9]"
+    }
   },
   {
     "id": "mars-climate-orbiter",
@@ -14219,6 +14588,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1386177801",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "James Oberg, Why the Mars probe went off course (IEEE Spectrum, ngày 1 tháng 12 năm 1999)",
+        "url": "https://spectrum.ieee.org/why-the-mars-probe-went-off-course",
+        "type": "baochi"
       }
     ],
     "kind": "khampha",
@@ -14296,7 +14670,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q574464"
+    "qid": "Q574464",
+    "life": {
+      "object": "tàu Mars Climate Orbiter",
+      "text": "Con tàu có hai nhóm người chăm sóc. Các kỹ sư của Lockheed Martin Astronautics ở Denver, bang Colorado, cung cấp số liệu về con tàu, còn đội dẫn đường ngồi ở JPL, California.[6] Theo Arthur Stephenson, trưởng ban điều tra, đội dẫn đường khi ấy phụ trách cùng lúc ba sứ mệnh.[6] Ông gọi đó là thời chuyển tiếp từ những đội rất đông sang những đội rất nhỏ.[6] Chuyên gia dẫn đường chỉ được đưa vào nhóm làm tàu hai tháng trước ngày phóng.[6] Vì tấm pin mặt trời lệch về một bên, tàu có thể phải xả động lượng một, hai lần mỗi ngày.[6] Một lỗi trong phần mềm tính các lực nhỏ ấy đến tháng 4 mới được sửa, và việc thử nghiệm bị rút ngắn vì vội.[6]"
+    }
   },
   {
     "id": "kho-bau-staffordshire",
@@ -14359,6 +14737,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1384302986",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Pieta Greaves (quản lý dự án bảo tồn kho báu Staffordshire, Bảo tàng Birmingham), Conserving the Staffordshire Hoard (Popular Archaeology)",
+        "url": "https://popular-archaeology.com/article/conserving-the-staffordshire-hoard/",
+        "type": "baochi"
       }
     ],
     "kind": "khampha",
@@ -14463,7 +14846,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q1135210"
+    "qid": "Q1135210",
+    "life": {
+      "object": "kho báu Staffordshire",
+      "text": "Thợ kim hoàn Anglo-Saxon hàn từng đoạn dây vàng ngắn, có đoạn chỉ rộng 0,3 mm, xếp sao cho trông như một sợi dây liền đan vào nhau.[6] Mỗi viên garnet được cắt vừa khít một ô riêng, lót lá vàng phía sau cho thêm lấp lánh, kê bằng một thứ bột có lẽ là sáp ong.[6] Garnet không tự tách theo thớ, nên đến nay chưa ai biết họ cắt nhỏ đá bằng cách nào.[6] Có 17 món gắn thủy tinh đỏ, có lẽ để thay những viên garnet bị rơi hay vỡ.[6] Ngày nay, các nhà bảo tồn ở Bảo tàng Birmingham làm việc thay bay xẻng bằng tăm bông và gai cây vườn, vì gai không nứt, không xước vàng như que gỗ hay dụng cụ kim loại.[6]"
+    }
   },
   {
     "id": "vua-duoi-bai-do-xe",
@@ -15081,7 +15468,8 @@
           "url": "https://www.metmuseum.org/art/collection/search/37755"
         },
         "img": "63dd24a2c710",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 10
       },
       {
         "file": "File:Short Sword MET 269676.jpg",
@@ -15097,7 +15485,8 @@
           "url": "https://www.metmuseum.org/art/collection/search/25370"
         },
         "img": "2bbc02e9c8b0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 3
       }
     ],
     "fact": "Bạn có biết: trên rìa mặt trống Ngọc Lũ có những vết lõm nhỏ, là dấu vết của các con kê còn để lại khi đúc trống.",
@@ -15267,6 +15656,16 @@
         "type": "goc",
         "archive": "https://web.archive.org/web/20260121070021/https://angkordatabase.asia/publications/excavations-in-cochinchina-the-site-of-go-oc-eo-former-port-of-the-funan-kingdom",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Weiwei Wang và Hsiao-chun Hung, Researchers find evidence of a 2,000-year-old curry, the oldest ever found in Southeast Asia (The Conversation, ngày 21 tháng 7 năm 2023)",
+        "url": "https://theconversation.com/researchers-find-evidence-of-a-2-000-year-old-curry-the-oldest-ever-found-in-southeast-asia-210192",
+        "type": "baochi"
+      },
+      {
+        "label": "O. Rose Broderick, 1,800-Year-Old Spices Are Earliest Evidence of Curry Making in Southeast Asia (Scientific American, ngày 21 tháng 7 năm 2023)",
+        "url": "https://www.scientificamerican.com/article/curry-has-been-a-global-phenomenon-for-millenia/",
+        "type": "baochi"
       }
     ],
     "images": [
@@ -15400,7 +15799,11 @@
         "url": "https://baotanglichsuquocgia.vn/"
       }
     ],
-    "qid": "Q2344822"
+    "qid": "Q2344822",
+    "life": {
+      "object": "những bàn nghiền đá Óc Eo",
+      "text": "Người Óc Eo nghiền gia vị trên những dụng cụ đá gọi là pesani.[10] Chiếc lớn nhất bằng sa thạch, có chân, dài 76 cm, rộng 31 cm. Mẫu than lấy dưới nó cho niên đại khoảng năm 207 đến 326.[10] Trong 40 dụng cụ được phân tích, 12 chiếc còn hạt tinh bột của tám thứ gia vị: nghệ, gừng, ngải bún, địa liền, riềng, đinh hương, nhục đậu khấu và quế.[10] Một số thứ không có sẵn ở đây, phải chở hàng nghìn cây số bằng đường biển.[10] Nhóm tác giả cho rằng lối nấu cà ri này có lẽ theo người Nam Á sang, vì quanh đó còn có đồ trang sức, đồ gốm và đền thờ kiểu Nam Á.[11] Tom Hoogervorst thì xem đó là trao đổi hai chiều hơn là dòng chảy một chiều.[11]"
+    }
   },
   {
     "id": "my-son-champa",
@@ -15549,7 +15952,8 @@
           "url": "https://www.metmuseum.org/art/collection/search/38905"
         },
         "img": "a9af53c79153",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 2
       },
       {
         "file": "File:MET 1982 382.jpeg",
@@ -15565,7 +15969,8 @@
           "url": "https://www.metmuseum.org/art/collection/search/38313"
         },
         "img": "9184c103ce04",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 3
       }
     ],
     "pull": "Theo bản dịch tiếng Anh của bia, cuối văn bản là lời xin các vua đời sau: \"vì thương ta, đừng phá những gì ta đã dâng\".",
@@ -16468,7 +16873,8 @@
           "url": "https://www.metmuseum.org/art/collection/search/37451"
         },
         "img": "a895dd8d3e6a",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 11
       }
     ],
     "pull": "Đây là con tàu đầu tiên được biết chỉ chở toàn gốm Việt.",
@@ -16616,6 +17022,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1369228870",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Wikipedia: Fei Xin (Phí Tín)",
+        "url": "https://en.wikipedia.org/wiki/Fei_Xin",
+        "type": "bachkhoa"
       }
     ],
     "images": [
@@ -16763,7 +17174,11 @@
         "text": "Sửa nhận định của Sally Church: vua Vĩnh Lạc dường như làm nhẹ phần thần bí, thay cho câu \"không cho quan dâng biểu mừng\"."
       }
     ],
-    "qid": "Q699127"
+    "qid": "Q699127",
+    "life": {
+      "object": "hạm đội Trịnh Hòa",
+      "text": "Phần lớn người trên hạm đội là lính nhà Minh, đa số tuyển từ Phúc Kiến.[4] Ngoài lính còn có 180 người làm nghề thuốc, bốn thầy thiên văn, người cầm lái, người lo neo, người may buồm, thợ trét thuyền và người coi bếp ăn.[4] Một người lính trong số ấy là Phí Tín, quê Côn Sơn, nhà nghèo.[7] Anh trai ông bị gọi vào vệ Thái Thương, căn cứ của hạm đội ở hạ lưu Dương Tử, rồi sớm qua đời, nên ông vào thay, năm 1398 hoặc muộn hơn.[7] Ông vừa làm lính vừa tự học, và đi theo hạm đội nhiều lần.[7] Trước chuyến đầu, vua Vĩnh Lạc mở tiệc cho cả đoàn và ban quà theo thứ bậc, từ quan đến lính.[4] Sau chuyến cuối, vua Tuyên Đức ban áo lễ và tiền giấy.[4]"
+    }
   },
   {
     "id": "chu-dat-quan-angkor",
@@ -17173,7 +17588,8 @@
           "url": "https://www.rijksmuseum.nl/nl/collectie/object/Zicht-op-de-noordzijde-van-de-Borobudur-met-een-aantal-van-de-reliefs-en-Boeddha-nissen--6fd48c50516e84c7f3663f9abb9d500b"
         },
         "img": "7181b14221da",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 4
       },
       {
         "file": "File:Beeld van Boeddha in dharmacakramudra afkomstig uit een van de stupa's van de Borobudur. Idem der coupoles (titel op object), RP-F-2005-158-15.jpg",
@@ -17189,7 +17605,8 @@
           "url": "https://www.rijksmuseum.nl/en/collection/object/Beeld-van-Boeddha-in-dharmacakramudra-afkomstig-uit-een-van-de-stupas-van-de-Borobudur--b304fbf1aef6a818006bfa33f99af132"
         },
         "img": "1dfe23dc83d1",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 10
       }
     ],
     "pull": "Sách Babad Mataram kể năm 1757, một thái tử Yogyakarta thương \"người hiệp sĩ bị nhốt trong lồng\", tức pho tượng Phật trong bảo tháp đục lỗ, nên lên thăm.",
@@ -17295,14 +17712,14 @@
       "Rạng sáng một ngày tháng Chạp năm Giáp Thìn, tức khoảng ngày 20 tháng 1 năm 1785 (có tài liệu ghi ngày 19), đoàn chiến thuyền Xiêm xuôi theo con nước trên sông Tiền về phía Mỹ Tho, nơi Nguyễn Huệ đóng đại bản doanh. Phía trước là thủy quân của chúa Nguyễn do Lê Văn Quân dẫn đường. Khi đầu đoàn tới cửa Rạch Gầm và đuôi đoàn còn ở cửa Xoài Mút, thuyền Tây Sơn từ hai con rạch lao ra. Đến khi trời sáng hẳn, trận đánh đã xong. Điều trớ trêu là người mời đạo quân thua trận ấy sang lại chính là một người Việt.",
       "## Lời cầu viện gửi sang Bangkok",
       "Năm 1783, quân Tây Sơn chiếm lại Gia Định, Nguyễn Ánh chạy xuống Ba Giồng ở Định Tường.[2] Tướng Châu Văn Tiếp được cử sang Xiêm xin cứu viện.[2] Đầu năm 1784, Nguyễn Ánh tới Bangkok vào chầu vua Rama I và được hứa giúp.[2][1] Theo nghi lễ của Xiêm, món \"cây vàng cây bạc\" mà sứ Nguyễn đem sang mang nghĩa thần phục của một nước chư hầu, dù sử nhà Nguyễn chỉ gọi là \"thông hiếu\".[2]",
-      "Giữa năm 1784, quân Xiêm vào miền Tây, lấy Rạch Giá, Trấn Giang (Cần Thơ), Ba Thắc, Trà Ôn, Sa Đéc, Mân Thít.[2] Ngày 30 tháng 11, Châu Văn Tiếp tử trận ở sông Mân Thít.[2] Không còn người giữ được kỷ luật đồng minh, quân Xiêm cướp bóc khắp nơi.[2][1] Trong thư gửi giáo sĩ J. Liot, chính Nguyễn Ánh than rằng quân Xiêm cướp của, hiếp phụ nữ, giết người bừa bãi, khiến dân quay sang ủng hộ Tây Sơn.[2] Quân Tây Sơn vẫn giữ Mỹ Tho và Gia Định. Trương Văn Đa sai Đặng Văn Trấn về Quy Nhơn xin quân.[2] Khoảng tháng 1 năm 1785, Nguyễn Huệ đem binh thuyền vào tới Mỹ Tho.[2] Ông không đánh thẳng vào đại bản doanh của đối phương.",
+      "Giữa năm 1784, quân Xiêm vào miền Tây, lấy Rạch Giá, Trấn Giang (Cần Thơ), Ba Thắc, Trà Ôn, Sa Đéc, Mân Thít.[2] Ngày 30 tháng 11, Châu Văn Tiếp tử trận ở sông Mân Thít.[2] Không còn người giữ được kỷ luật đồng minh, quân Xiêm cướp bóc khắp nơi.[4][2][1] Trong thư gửi giáo sĩ J. Liot, chính Nguyễn Ánh than rằng quân Xiêm cướp của, hiếp phụ nữ, giết người bừa bãi, khiến dân quay sang ủng hộ Tây Sơn.[2] Quân Tây Sơn vẫn giữ Mỹ Tho và Gia Định. Trương Văn Đa sai Đặng Văn Trấn về Quy Nhơn xin quân.[2] Khoảng tháng 1 năm 1785, Nguyễn Huệ đem binh thuyền vào tới Mỹ Tho.[5][2] Ông không đánh thẳng vào đại bản doanh của đối phương.",
       "## Bảy cây số sông Tiền",
-      "Không đánh thẳng vào đồn lũy Trà Tân được, Nguyễn Huệ chọn khúc sông từ Rạch Gầm đến Xoài Mút, cách Mỹ Tho khoảng 12 km, dài chừng 7 km, lòng sông rộng.[2] Thủy quân giấu trong hai con rạch và sau cù lao Thới Sơn.[2] Đại bác và bộ binh nấp hai bên bờ và trên cù lao.[2] Các sách sử kể ông còn sai người mang lễ vật sang giảng hòa với tướng Xiêm Chiêu Tăng, mời lính Xiêm lên thăm chiến thuyền, khiến Nguyễn Ánh sinh nghi chính đồng minh của mình.[2]",
-      "Khi đoàn thuyền lọt vào, thủy quân Tây Sơn chặn hai đầu, một cánh từ sau cù lao đánh vào sườn. Pháo trên bờ bắn vào khúc giữa, nơi hàng trăm thuyền bị dồn lại không xoay trở được. Thuyền nhẹ chở chất cháy được thả vào đội hình đang rối.[2] Chiêu Tăng và Chiêu Sương bỏ thuyền lên bờ, chạy đường bộ qua Chân Lạp về Xiêm.[2] Nguyễn Ánh cùng chừng mười người chạy về Trấn Giang, rồi ra Hà Tiên, ra đảo, và cuối cùng lại sang Bangkok sống lưu vong tới năm 1787.[2] Ai thắng thì rõ, còn thua bao nhiêu thì sử sách không khớp nhau.",
+      "Không đánh thẳng vào đồn lũy Trà Tân được, Nguyễn Huệ chọn khúc sông từ Rạch Gầm đến Xoài Mút, cách Mỹ Tho khoảng 12 km, dài chừng 7 km, lòng sông rộng.[2] Thủy quân giấu trong hai con rạch và sau cù lao Thới Sơn.[2] Đại bác và bộ binh nấp hai bên bờ và trên cù lao.[6][2] Các sách sử kể ông còn sai người mang lễ vật sang giảng hòa với tướng Xiêm Chiêu Tăng,[5] mời lính Xiêm lên thăm chiến thuyền, khiến Nguyễn Ánh sinh nghi chính đồng minh của mình.[2]",
+      "Khi đoàn thuyền lọt vào, thủy quân Tây Sơn chặn hai đầu, một cánh từ sau cù lao đánh vào sườn. Pháo trên bờ bắn vào khúc giữa, nơi hàng trăm thuyền bị dồn lại không xoay trở được.[6] Thuyền nhẹ chở chất cháy được thả vào đội hình đang rối.[2] Chiêu Tăng và Chiêu Sương bỏ thuyền lên bờ, chạy đường bộ qua Chân Lạp về Xiêm.[5][4][2] Nguyễn Ánh cùng chừng mười người chạy về Trấn Giang,[4] rồi ra Hà Tiên, ra đảo, và cuối cùng lại sang Bangkok sống lưu vong tới năm 1787.[2] Ai thắng thì rõ, còn thua bao nhiêu thì sử sách không khớp nhau.",
       "## Những con số không khớp nhau",
       "Ai cũng đồng ý quân Xiêm thua nặng. Thua bao nhiêu thì không. Sử Việt, gồm cả sử nhà Nguyễn, chép vua Xiêm sai Chiêu Tăng đem 2 vạn quân thủy và 300 chiến thuyền, kèm một đạo bộ binh khoảng 3 vạn qua Cao Miên.[1][2] Biên niên sử hoàng gia Thái Lan lại chỉ ghi đạo thủy quân có 5.000 người, cộng thêm 5.000 quân Cao Miên.[2] Nhiều tác giả Việt Nam ước toàn bộ liên quân khoảng 2 đến 3 vạn, có tài liệu lại viết tới 5 vạn quân Xiêm.[2]",
-      "Phía Tây Sơn cũng vậy. Sách Mạc thị gia phả của Vũ Thế Dinh, người bên chúa Nguyễn, chép riêng thủy quân của Nguyễn Huệ đã là 5 vạn.[2] Nhóm tác giả sách Một số trận quyết chiến chiến lược cho rằng đó là con số thổi phồng để giảm nhục cho bên thua, và ước quân Tây Sơn nhiều nhất khoảng 2 vạn.[2] Về số sống sót, các bản tổng hợp hiện đại đưa ra những con số khác nhau, từ 2.000 đến 3.000 người cho tới khoảng một vạn.[2] Sử nhà Nguyễn chỉ chép gọn: Chiêu Tăng, Chiêu Sương còn vài nghìn lính chạy về.[2]",
-      "Chi tiết bên lề thú vị nhất nằm trong Đại Nam thực lục. Sử nhà Nguyễn không ghi công Nguyễn Huệ, mà chép rằng một hàng tướng tên Lê Xuân Giác đã bày kế phục binh ở Rạch Gầm và Xoài Mút.[2] Sử Thái thì không nhắc đến hai tướng Lục Côn và Sa Uyển mà sử Việt nêu tên; có người cho rằng đó thật ra là một người, Phraya Nakhon Sawan, bị vua Xiêm xử tử.[2]",
+      "Phía Tây Sơn cũng vậy. Sách Mạc thị gia phả của Vũ Thế Dinh, người bên chúa Nguyễn, chép riêng thủy quân của Nguyễn Huệ đã là 5 vạn.[2] Nhóm tác giả sách Một số trận quyết chiến chiến lược cho rằng đó là con số thổi phồng để giảm nhục cho bên thua, và ước quân Tây Sơn nhiều nhất khoảng 2 vạn.[2] Về số sống sót, các bản tổng hợp hiện đại đưa ra những con số khác nhau, từ 2.000 đến 3.000 người cho tới khoảng một vạn.[2] Sử nhà Nguyễn chỉ chép gọn: Chiêu Tăng, Chiêu Sương còn vài nghìn lính chạy về.[4][2]",
+      "Chi tiết bên lề thú vị nhất nằm trong Đại Nam thực lục. Sử nhà Nguyễn không ghi công Nguyễn Huệ, mà chép rằng một hàng tướng tên Lê Xuân Giác đã bày kế phục binh ở Rạch Gầm và Xoài Mút.[4][2] Sử Thái thì không nhắc đến hai tướng Lục Côn và Sa Uyển mà sử Việt nêu tên; có người cho rằng đó thật ra là một người, Phraya Nakhon Sawan, bị vua Xiêm xử tử.[2]",
       "## Con rạch mang tên tiếng cọp",
       "Theo lời kể dân gian do Tiến sĩ Nguyễn Phúc Nghiệp ghi lại, ngày xưa vùng này rừng rậm, cọp nhiều, tiếng gầm vang cả một vùng, nên người khai hoang gọi là rạch Cọp Gầm, lâu dần còn lại Rạch Gầm.[3] Nay đây là xã Kim Sơn, trước thuộc tỉnh Tiền Giang, nay thuộc Đồng Tháp.[3] Ở xã Kim Sơn nay có tượng đài kỷ niệm chiến thắng, và tháng 12 năm 1984 một hội nghị khoa học đã được tổ chức tại Tiền Giang nhân 200 năm trận đánh.[2]",
       "Trận Rạch Gầm, Xoài Mút chấm dứt lần can thiệp lớn của Xiêm vào Gia Định. Nhưng nó không chấm dứt mối quan hệ giữa Nguyễn Ánh và Bangkok: ông còn nhận vũ khí của Xiêm nhiều năm sau đó, và chính ông cuối cùng lên ngôi vua năm 1802.[2]"
@@ -17332,6 +17749,21 @@
         "type": "bachkhoa",
         "archive": "https://vi.wikipedia.org/w/index.php?oldid=74929206",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Quốc sử quán triều Nguyễn, Đại Nam thực lục chính biên, đệ nhất kỷ, quyển 2 (nguyên văn chữ Hán, Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84/%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84%E6%AD%A3%E7%B7%A8%E7%AC%AC%E4%B8%80%E7%B4%80/%E5%8D%B702",
+        "type": "goc"
+      },
+      {
+        "label": "Đặng Việt Thủy, Nhìn lại trận Rạch Gầm - Xoài Mút năm 1785 (Giáo dục Việt Nam, ngày 29 tháng 1 năm 2020)",
+        "url": "https://giaoduc.net.vn/tieu-diem/nhin-lai-tran-rach-gam-xoai-mut-nam-1785-post205619.gd",
+        "type": "baochi"
+      },
+      {
+        "label": "Báo Nhân Dân, Tiền Giang tổ chức Kỷ niệm 240 năm Chiến thắng Rạch Gầm - Xoài Mút (2025)",
+        "url": "https://nhandan.vn/tien-giang-to-chuc-ky-niem-240-nam-chien-thang-rach-gam-xoai-mut-post854836.html",
+        "type": "baochi"
       }
     ],
     "images": [
@@ -17554,6 +17986,11 @@
         "type": "bachkhoa",
         "archive": "https://en.wikipedia.org/w/index.php?oldid=1386015875",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Historic Vietnam: Emperor Ham Nghi in Exile (tuyển dịch các bài báo Pháp đương thời, 1889 đến 1926)",
+        "url": "https://www.historicvietnam.com/emperor-ham-nghi-in-exile/",
+        "type": "baochi"
       }
     ],
     "images": [
@@ -17595,7 +18032,8 @@
         "h": 614,
         "img": "5e399e64c116",
         "alt": "Người đàn ông lớn tuổi mặc âu phục, ngồi nhìn thẳng",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "at": 8
       },
       {
         "file": "File:Femme à la rose, M.C. 2020-28 (1 of 8).jpg",
@@ -17611,7 +18049,8 @@
           "url": "https://www.parismuseescollections.paris.fr/fr/musee-cernuschi/oeuvres/femme-a-la-rose"
         },
         "img": "8fc4cd84e1d1",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "at": 5
       }
     ],
     "pull": "Ông không ký tên vua. Ông ký Tử Xuân, nghĩa là \"con của mùa xuân\", vốn là tên gọi thời nhỏ.",
@@ -17694,7 +18133,11 @@
         "text": "Câu về trợ cấp 25.000 franc nay ghi rõ hai nguồn khác nhau về nơi chi trả: Bộ Thuộc địa, hoặc ngân sách chung của Đông Dương."
       }
     ],
-    "qid": "Q447616"
+    "qid": "Q447616",
+    "life": {
+      "object": "cuộc lưu đày ở Alger",
+      "text": "Hàm Nghi không sang Alger một mình. Theo tờ Le Monde illustré ngày 23 tháng 2 năm 1889, ông xin mang theo người hầu, và đi cùng ông có một thông ngôn, một quản gia và một đầu bếp.[7] Ông không tiếp khách, nên những gì báo Pháp biết về ông đều nhờ người thông ngôn và người quản gia kể lại.[7] Hai năm sau, tờ L'Avenir de Bel-Abbès ghi người trong nhà chỉ còn một phụ nữ lo việc nhà, một đầu bếp người An Nam và một thư ký người Bắc Kỳ.[7] Người thư ký ấy còn có nhiệm vụ theo dõi chính ông vua bị giam, và theo tờ báo, ông thường không cần đến anh ta.[7] Các bài báo ấy không ghi tên những người đã sống cùng ông trong những năm đầu lưu đày.[7]"
+    }
   },
   {
     "id": "thanh-nha-ho",
@@ -18020,6 +18463,16 @@
         "type": "bachkhoa",
         "archive": "https://vi.wikipedia.org/w/index.php?oldid=75708230",
         "accessed": "2026-11-30"
+      },
+      {
+        "label": "Kotobank: 朱印船 (Tàu châu ấn; Nipponica, Sekai Daihyakka, Yamakawa Nihonshi Shōjiten)",
+        "url": "https://kotobank.jp/word/%E6%9C%B1%E5%8D%B0%E8%88%B9-78034",
+        "type": "bachkhoa"
+      },
+      {
+        "label": "Lưu trữ Quốc gia Nhật Bản, triển lãm 45 năm quan hệ ngoại giao Nhật Bản Việt Nam: II. Exchange in the Early Modern Era",
+        "url": "https://www.archives.go.jp/event/jp_vn45/english/ch02.html",
+        "type": "baochi"
       }
     ],
     "images": [
@@ -18124,7 +18577,11 @@
         "text": "Bỏ câu \"Năm 1999, hai vai này do trẻ em đóng\" vì không tìm được nguồn."
       }
     ],
-    "qid": "Q3087382"
+    "qid": "Q3087382",
+    "life": {
+      "object": "con tàu châu ấn",
+      "text": "Chủ một con tàu châu ấn thường thuê thuyền trưởng và thủy thủ, rồi nhận thêm những thương nhân muốn đi buôn làm khách thương đi cùng.[10] Có chuyến chở gần 400 người cả khách lẫn hàng.[10] Thân tàu theo kiểu thuyền mành Trung Hoa, bánh lái kiểu phương Tây, phần mũi kiểu Nhật.[11] Từ năm 1604 đến 1639, khoảng 350 chuyến tàu vượt biển, 130 chuyến trong số đó buôn với Việt Nam.[11] Họ chở bạc, đồng, lưu huỳnh và kiếm sang, đổi lấy tơ sống, lụa và vải bông.[11] Sau lệnh cấm ra nước ngoài năm 1635, những người Nhật ở Hội An còn sống ở đó vài chục năm.[11] Tiền đồng và gốm Nhật đào được ở Hội An được cho là dấu vết của những thương nhân ấy.[11]"
+    }
   },
   {
     "id": "nui-lua-tambora",
@@ -18306,7 +18763,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q168714"
+    "qid": "Q168714",
+    "life": {
+      "object": "vụ phun trào Tambora",
+      "text": "Trung úy Owen Phillips sang Sumbawa còn để phát gạo cứu đói do chính quyền Anh gửi.[1] Ở Dompu, ông ghi, từ lâu dân chỉ sống bằng ngọn cọ, thân đu đủ và thân chuối.[1] Một chứng tiêu chảy dữ dội lan khắp Bima, Dompu và Sanggar; dân cho rằng vì uống nước lẫn tro.[1] Ở Sumbawa, người ta đem ngựa và trâu đổi lấy lượng gạo hay ngô chỉ đáng nửa hoặc một phần tư đồng rupee.[1] Cả xứ Tambora chỉ còn làng Jempo với khoảng 40 người.[1] Ở Pekat không còn dấu vết một ngôi nhà nào; 26 người tình cờ đang ở Sumbawa lúc ấy là tất cả những ai thoát được.[1] Phillips nghe nói đêm ấy hai người đàn ông và hai người phụ nữ chạy lên một mỏm đất cao mà sống sót.[1]"
+    }
   },
   {
     "id": "san-chuot-ha-noi",
@@ -18464,7 +18925,11 @@
       }
     ],
     "updated": "2026-11-30",
-    "qid": "Q29004736"
+    "qid": "Q29004736",
+    "life": {
+      "object": "cuộc săn chuột Hà Nội",
+      "text": "Ở khu phố cổ, cống ngầm không tới. Ở đó chỉ có rãnh nước bên đường.[2] Phân người do những người đi đổ thùng mang đi trong thùng trước lúc trời sáng.[2] Khi dịch hạch tới, gánh nặng rơi vào chính những cư dân này. Người ốm bị đưa đi cách ly trong các trại riêng, đồ đạc của họ bị đốt, nhiều khi cả ngôi nhà cũng bị đốt, và thi thể người chết bị nhà chức trách mang đi.[2] Theo Vann, người Hà Nội căm ghét cảnh nhà cửa bị phá và người thân, dù còn ốm hay đã mất, bị người Pháp đưa đi.[2]"
+    }
   },
   {
     "id": "vua-duy-tan",
@@ -18866,7 +19331,11 @@
         "text": "Thêm con số của Ernest Satow (có lúc 700 người, có nguồn ghi 7.000) bên cạnh ước tính khoảng 1.000 người Nhật ở Ayutthaya."
       }
     ],
-    "qid": "Q1188845"
+    "qid": "Q1188845",
+    "life": {
+      "object": "làng Nhật ở Ayutthaya",
+      "text": "Theo người Hà Lan Van Vliet, thương nhân Nhật tìm đến Xiêm vì lời lãi từ da hươu và da cá đuối.[1] Satow đoán da cá đuối dùng để bọc chuôi kiếm.[1] Hơn nửa thế kỷ sau Yamada, khách phương Tây còn gặp ở đây con lai của người Bồ Đào Nha với vợ Nhật theo đạo Kitô, vài thanh niên Nhật học làm linh mục, và lính Nhật trong đội cận vệ của vua.[1] Một họa sĩ Nhật vẽ các cảnh Kinh Thánh trong một nhà nguyện.[1] Năm 1690, Kaempfer gặp Hauyemon, người Hirado định cư ở Xiêm. Năm 1682 ông đắm tàu gần Luzon, rồi qua Hải Nam, Macao, Batavia mới về lại quê thứ hai.[1] Năm 1885, Satow không tìm thấy hậu duệ người Nhật nào ở Xiêm.[1]"
+    }
   },
   {
     "id": "hoang-thanh-18-hoang-dieu",

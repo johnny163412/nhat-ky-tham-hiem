@@ -14,8 +14,12 @@ for c in cards:
     assert not c["story"][0].startswith("## "), f"{c['id']}: story must open with prose, not a heading"
     for src in c.get("sources", []):
         assert src.get("label") and src.get("url", "").startswith("https://"), f"{c['id']}: bad source {src}"
-    for im in c.get("images", []):
+    heads = sum(p.startswith("## ") for p in c["story"])
+    for k, im in enumerate(c.get("images", [])):
         assert im.get("file", "").startswith("File:") and im.get("caption") and im.get("credit"), f"{c['id']}: bad image {im}"
+        # only pictures past the ones each heading takes can be placed, and only after a prose paragraph (not the drop cap)
+        assert "at" not in im or (k >= max(heads, 1) and isinstance(im["at"], int) and 0 < im["at"] < len(c["story"])
+                                  and not c["story"][im["at"]].startswith("## ")), f"{c['id']}: bad image at {im.get('at')}"
     assert "pull" not in c or any(c["pull"] in p for p in c["story"] if not p.startswith("## ")), f"{c['id']}: pull quote must be copied from the story"
     assert all(isinstance(im.get("w", 1), int) and isinstance(im.get("h", 1), int) for im in c.get("images", [])), f"{c['id']}: image w/h must be int"
     assert "date" not in c or __import__("re").fullmatch(r"(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])", c["date"]), f"{c['id']}: date must be MM-DD"
@@ -39,6 +43,7 @@ for c in cards:
     for src in srcs:
         assert src.get("type", "bachkhoa") in ("goc", "nghiencuu", "baochi", "bachkhoa"), f"{c['id']}: bad source type {src}"
         assert "archive" not in src or (src["archive"].startswith("https://") and isodate(src.get("accessed"))), f"{c['id']}: archive needs accessed date {src}"
+    assert sum(s.get("type", "bachkhoa") != "bachkhoa" for s in srcs) >= 2, f"{c['id']}: needs at least 2 sources that are not encyclopedias"
     marks = [int(n) for p in c["story"] + ([c["life"]["text"]] if c.get("life") else []) for n in re_.findall(r"\[(\d+)\]", p)]
     assert "life" not in c or (c["life"].get("object") and 40 <= len(unmk(c["life"]["text"]).split()) <= 160 and not any(ch in c["life"]["text"] for ch in "—–“”")), f"{c['id']}: life needs object and 40 to 160 words, straight quotes, no dashes"
     assert all(1 <= n <= len(srcs) for n in marks), f"{c['id']}: footnote points past the source list"

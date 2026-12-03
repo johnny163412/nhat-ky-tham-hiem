@@ -178,12 +178,13 @@ function storyBody(c) {
   let h = 0;
   const html = c.story.map((p, i) => {
     const quote = i === at ? `<blockquote class="pull">${esc(c.pull)}</blockquote>` : "";
-    if (!p.startsWith("## ")) return quote + `<p>${i ? inkNumbers(people(gloss(footnotes(esc(p)), terms, used), c.people, met), inked) : esc(unmark(p))}</p>`; // keep the drop cap paragraph plain
+    if (!p.startsWith("## ")) return quote + `<p>${i ? inkNumbers(people(gloss(footnotes(esc(p)), terms, used), c.people, met), inked) : esc(unmark(p))}</p>` // keep the drop cap paragraph plain
+      + imgs.filter(im => im.at === i).map(figure).join(""); // extra pictures sit after the paragraph they illustrate
     const im = h ? imgs[h] : null; h++;
     const aside = h === 2 && c.fact ? factBox(c) : "";
     return aside + quote + `<div class="divider" aria-hidden="true"><i></i>${glyph(c.kind)}<i></i></div><h2>${esc(p.slice(3))}</h2>${im ? figure(im) : ""}`;
   }).join("");
-  return html + (h < 2 && c.fact ? factBox(c) : "") + imgs.slice(Math.max(h, 1)).map(figure).join("");
+  return html + (h < 2 && c.fact ? factBox(c) : "") + imgs.slice(Math.max(h, 1)).filter(im => im.at == null).map(figure).join("");
 }
 const factBox = c => `<aside class="fact"><strong>Bạn có biết?</strong> ${esc(c.fact.replace(/^Bạn có biết[,:]?\s*/i, ""))}${c.fact_src ? ` <a href="${esc(c.fact_src)}" target="_blank" rel="noopener">Nguồn</a>` : ""}</aside>`;
 // Apply f to the text between tags, skipping text inside glossary buttons and notes.
@@ -248,13 +249,30 @@ function textRange(el, start, end) {
 const RATE_KEY = "nhatky-toc-do", RATES = [.8, .95, 1.2];
 let rateIx = (() => { try { const i = RATES.indexOf(Number(localStorage.getItem(RATE_KEY))); return i < 0 ? 1 : i; } catch { return 1; } })();
 const hiLite = r => { if (!window.Highlight || !CSS.highlights) return; if (r) CSS.highlights.set("doc", new Highlight(r)); else CSS.highlights.delete("doc"); };
-function setupListen(btn, speedBtn, parts) {
-  if (!("speechSynthesis" in window)) return;
-  const show = () => { btn.hidden = speedBtn.hidden = !viVoice(); }; // no Vietnamese voice on this device: reading Vietnamese with another voice is unlistenable
-  show(); speechSynthesis.onvoiceschanged = show;
+let narration = null; // the recorded reading now playing, paused when the page changes
+function setupListen(btn, speedBtn, parts, id) {
+  const speech = "speechSynthesis" in window, deviceVoice = () => speech && viVoice();
   // one utterance per sentence: long ones get cut off in some browsers, and the sentence being read can be highlighted
   const queue = parts.flatMap(el => { const t = plainText(el); return sentences(t).map(([a, b]) => ({ el, a, b, text: t.slice(a, b) })); });
-  let i = 0, state = "idle";
+  let i = 0, state = "idle", rec = null; // rec: the story recorded with Linh by make_audio.py
+  const show = () => { btn.hidden = speedBtn.hidden = !rec && !deviceVoice(); }; // no Vietnamese voice at all: reading Vietnamese with another voice is unlistenable
+  show(); if (speech) speechSynthesis.onvoiceschanged = show;
+  fetch(`audio/${encodeURIComponent(id)}.json`).then(r => (r.ok ? r.json() : null)).then(d => {
+    // use it only if it reads exactly the sentences on the page, and the device has no better (neural or premium) voice
+    if (!d || d.s.length !== queue.length || d.s.some(([t], k) => t !== queue[k].text) || voiceRank(deviceVoice() || { name: "" }) > 1) return;
+    rec = new Audio(); rec.preload = "none"; rec.src = `audio/${encodeURIComponent(id)}.m4a`; show();
+    rec.ontimeupdate = () => {
+      let k = 0; while (k + 1 < d.s.length && d.s[k + 1][1] <= rec.currentTime) k++;
+      if (k === i && parts.some(p => p.classList.contains("speaking"))) return;
+      if (queue[k].el !== queue[i]?.el || !i) queue[k].el.scrollIntoView({ behavior: "smooth", block: "center" });
+      i = k; mark(queue[k]);
+    };
+    rec.onended = () => { state = "idle"; i = 0; mark(null); label(); };
+    rec.onerror = () => { // offline or blocked: fall back to the device voice from the same sentence
+      rec = null; show();
+      if (state === "play" && deviceVoice()) speak(); else { state = "idle"; label(); }
+    };
+  }).catch(() => {});
   const label = () => { btn.textContent = state === "play" ? "❚❚ Tạm dừng" : state === "pause" ? "▶ Nghe tiếp" : "▶ Nghe kể"; };
   const speedLabel = () => { speedBtn.textContent = `Tốc độ ${String(RATES[rateIx] / .95).slice(0, 4).replace(".", ",")}×`; };
   const mark = q => { parts.forEach(p => p.classList.toggle("speaking", p === q?.el)); hiLite(q && textRange(q.el, q.a, q.b)); };
@@ -268,13 +286,19 @@ function setupListen(btn, speedBtn, parts) {
     mark(q); speechSynthesis.speak(u);
   };
   btn.onclick = () => {
+    if (rec) {
+      if (state === "play") { state = "pause"; rec.pause(); }
+      else { state = "play"; narration = rec; rec.playbackRate = RATES[rateIx] / .95; rec.play().catch(e => e.name !== "AbortError" && rec?.onerror()); }
+      return label();
+    }
     if (state === "play") { state = "pause"; speechSynthesis.cancel(); } else { state = "play"; speechSynthesis.cancel(); speak(); }
     label();
   };
   speedBtn.onclick = () => {
     rateIx = (rateIx + 1) % RATES.length; speedLabel();
     try { localStorage.setItem(RATE_KEY, RATES[rateIx]); } catch {}
-    if (state === "play") { speechSynthesis.cancel(); speak(); } // restart the current sentence at the new speed
+    if (rec) rec.playbackRate = RATES[rateIx] / .95; // the device voice's middle speed is the recording's normal speed
+    else if (state === "play") { speechSynthesis.cancel(); speak(); } // restart the current sentence at the new speed
   };
   speedLabel();
 }
@@ -479,7 +503,7 @@ function renderStory(c) {
   setupAmbient(app.querySelector("[data-ambient]"), c.kind);
   app.querySelectorAll(".ink-num").forEach(n => inkObs.observe(n));
   setupCompare();
-  setupListen(app.querySelector("[data-listen]"), app.querySelector("[data-speed]"), [app.querySelector(".story .lead"), ...marks()]);
+  setupListen(app.querySelector("[data-listen]"), app.querySelector("[data-speed]"), [app.querySelector(".story .lead"), ...marks()], c.id);
   // the passport stamp comes when the reader reaches the end, not when the page opens
   if (fresh) {
     const slot = app.querySelector(".end-stamp");
@@ -1298,6 +1322,7 @@ function route() {
   stopAmbient();
   reading = null; progress.hidden = true; progress.style.transform = "scaleX(0)";
   if ("speechSynthesis" in window) speechSynthesis.cancel();
+  narration?.pause(); narration = null;
   endObs?.disconnect(); hiLite(null); document.body.classList.remove("focus");
   const id = decodeURIComponent(location.hash.split("/c/")[1] || "");
   const card = cards.find(c => c.id === id);
