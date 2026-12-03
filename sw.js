@@ -1,5 +1,5 @@
 // Network first, cache as fallback: new content shows at once online, the last copy works offline.
-const CACHE = "nhatky-v27";
+const CACHE = "nhatky-v28";
 const OFFLINE = "nhatky-offline"; // images the reader chose to download (Giới thiệu page); kept across versions
 const LIBS = ["https://unpkg.com/leaflet@1.9.4/dist/leaflet.js", "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
   "https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js", "https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"];
