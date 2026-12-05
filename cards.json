@@ -96,12 +96,16 @@
       {
         "label": "Wikipedia: Diary of Merer",
         "url": "https://en.wikipedia.org/wiki/Diary_of_Merer",
-        "type": "bachkhoa"
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1387995306",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Pyramid Builders Were Well Fed (Archaeology, 2013), về nghiên cứu của Richard Redding (Ancient Egypt Research Associates)",
         "url": "https://archaeology.org/news/2013/04/25/130425-egypt-pyramids-food/",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260814070409/https://archaeology.org/news/2013/04/25/130425-egypt-pyramids-food/",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "vua",
@@ -2147,12 +2151,16 @@
       {
         "label": "Thẩm Quát, Mộng Khê bút đàm, quyển 11 (nguyên văn chữ Hán, Wikisource)",
         "url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E6%BA%AA%E7%AD%86%E8%AB%87/%E5%8D%B711",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260421040311/https://zh.wikisource.org/wiki/%E5%A4%A2%E6%BA%AA%E7%AD%86%E8%AB%87/%E5%8D%B711",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Tống sử, quyển 290, truyện Quách Quỳ (nguyên văn chữ Hán, Wikisource)",
         "url": "https://zh.wikisource.org/zh-hant/%E5%AE%8B%E5%8F%B2/%E5%8D%B7290",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20240925162101/https://zh.wikisource.org/zh-hant/%E5%AE%8B%E5%8F%B2/%E5%8D%B7290",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -2720,7 +2728,9 @@
       {
         "label": "Martial, Liber Spectaculorum, bài 3 (bản dịch khuyết danh 1897, R. Pearse chỉnh lại), Pomona College",
         "url": "https://pages.pomona.edu/~cmc24747/sources/martial/mart_lib_spect.htm",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260321005555/https://pages.pomona.edu/~cmc24747/sources/martial/mart_lib_spect.htm",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "doi",
@@ -3515,12 +3525,16 @@
       {
         "label": "Wikipedia: Vigiles",
         "url": "https://en.wikipedia.org/wiki/Vigiles",
-        "type": "bachkhoa"
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1375464206",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Digesta của Justinian, quyển 1, mục 15, Về chức trách của Tổng chỉ huy đội tuần đêm (bản dịch S. P. Scott, 1932), Đại học Grenoble Alpes",
         "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/D1_Scott.htm",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260606101531/https://droitromain.univ-grenoble-alpes.fr/Anglica/D1_Scott.htm",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "vua",
@@ -4306,12 +4320,16 @@
       {
         "label": "Oliver Dietrich và cộng sự, The role of cult and feasting in the emergence of Neolithic communities. New evidence from Göbekli Tepe, south-eastern Turkey (Antiquity 86, 2012)",
         "url": "https://www.cambridge.org/core/journals/antiquity/article/role-of-cult-and-feasting-in-theemergence-of-neolithic-communities-new-evidence-from-gobekli-tepe-southeasternturkey/A1AA4FB20657599F859860D94CCD090E",
-        "type": "nghiencuu"
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20251013110102/https://www.cambridge.org/core/journals/antiquity/article/role-of-cult-and-feasting-in-theemergence-of-neolithic-communities-new-evidence-from-gobekli-tepe-southeasternturkey/A1AA4FB20657599F859860D94CCD090E",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Đại học LMU München, Hunting anything that flies (thông cáo về nghiên cứu của Nadja Pöllath và Joris Peters, 2023)",
         "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/hunting-anything-that-flies-b92e9796.html",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260217060723/https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/hunting-anything-that-flies-b92e9796.html",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "khampha",
@@ -4933,7 +4951,9 @@
       {
         "label": "Roger Atwood, The Ugarit Archives (Archaeology, số tháng 7 và 8 năm 2021)",
         "url": "https://archaeology.org/issues/july-august-2021/features/ugarit-bronze-age-archive/",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260925192701/https://archaeology.org/issues/july-august-2021/features/ugarit-bronze-age-archive/",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -6082,7 +6102,9 @@
       {
         "label": "Bảo tàng London, Inescapable death: the Great Pestilence in London",
         "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-pestilence-london/",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261014190327/https://www.londonmuseum.org.uk/collections/london-stories/great-pestilence-london/",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "doi",
@@ -7036,12 +7058,16 @@
       {
         "label": "Yamamoto Hirofumi, 「忠臣蔵」の決算書 (Shinchō Shinsho, 2012), trang giới thiệu của nhà xuất bản Shinchōsha",
         "url": "https://www.shinchosha.co.jp/book/610495/",
-        "type": "nghiencuu"
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261125020804/https://www.shinchosha.co.jp/book/610495/",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Wikipedia tiếng Nhật: 前原宗房 (Maehara Isuke)",
         "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%8E%9F%E5%AE%97%E6%88%BF",
-        "type": "bachkhoa"
+        "type": "bachkhoa",
+        "archive": "https://ja.wikipedia.org/w/index.php?oldid=92876878",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -7261,12 +7287,16 @@
       {
         "label": "Xuân Ba, Hà Nội: Hoang phế Trung Liệt miếu (Tiền Phong, ngày 25 tháng 11 năm 2007)",
         "url": "https://tienphong.vn/xa-hoi/phong-su/102893/Ha-Noi--Hoang-phe-Trung-Liet-mieu.html",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20130517081418/https://www.tienphong.vn:80/xa-hoi/phong-su/102893/Ha-Noi--Hoang-phe-Trung-Liet-mieu.html",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Giang Huy, Khai hội Gò Đống Đa 2026 (VnExpress, ngày 21 tháng 2 năm 2026)",
         "url": "https://vnexpress.net/khai-hoi-go-dong-da-2026-5042632.html",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260223232119/https://vnexpress.net/khai-hoi-go-dong-da-2026-5042632.html",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -8279,7 +8309,9 @@
       {
         "label": "Đài tưởng niệm Chiến tranh Úc, A gift from Her Royal Highness (bài về hộp quà Giáng sinh của công chúa Mary)",
         "url": "https://www.awm.gov.au/articles/princess-mary-gift-tin",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20250424192530/https://www.awm.gov.au/articles/princess-mary-gift-tin",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -8923,7 +8955,9 @@
       {
         "label": "Astrid J. Nyland, James Walker và Graeme Warren, Evidence of the Storegga Tsunami 8200 BP? An Archaeological Review of Impact After a Large-Scale Marine Event in Mesolithic Northern Europe (Frontiers in Earth Science, 2021)",
         "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.767460/full",
-        "type": "nghiencuu"
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20260718142422/https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.767460/full",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "bien",
@@ -10037,12 +10071,16 @@
       {
         "label": "Herodotus, Sử ký, quyển VIII, chương 24 và 25, bản dịch tiếng Anh của G. C. Macaulay (1890), Wikisource",
         "url": "https://en.wikisource.org/wiki/The_History_of_Herodotus_(Macaulay)/Book_VIII",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260420133439/https://en.wikisource.org/wiki/The_History_of_Herodotus_(Macaulay)/Book_VIII",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Herodotus, Sử ký, quyển VII, chương 229, bản dịch tiếng Anh của G. C. Macaulay (1890), Wikisource",
         "url": "https://en.wikisource.org/wiki/The_History_of_Herodotus_(Macaulay)/Book_VII",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20251020135304/https://en.wikisource.org/wiki/The_History_of_Herodotus_(Macaulay)/Book_VII",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -11501,22 +11539,30 @@
       {
         "label": "Zosimus, Lịch sử mới, quyển 5, chương 39 (bản dịch tiếng Anh năm 1814, Livius.org)",
         "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.39",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20261002085426/https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.39/",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Zosimus, Lịch sử mới, quyển 5, chương 40 (bản dịch tiếng Anh năm 1814, Livius.org)",
         "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.40/",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20261110101841/https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.40",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Zosimus, Lịch sử mới, quyển 5, chương 41 (bản dịch tiếng Anh năm 1814, Livius.org)",
         "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.41/",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260713180921/https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.41",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Zosimus, Lịch sử mới, quyển 5, chương 42 (bản dịch tiếng Anh năm 1814, Livius.org)",
         "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.42/",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260220042001/https://www.livius.org/sources/content/zosimus/zosimus-new-history-5/zosimus-new-history-5.42/",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -11965,7 +12011,9 @@
       {
         "label": "Wikipedia: Byzantine navy",
         "url": "https://en.wikipedia.org/wiki/Byzantine_navy",
-        "type": "bachkhoa"
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1378343854",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -12619,17 +12667,23 @@
       {
         "label": "Đại học Copenhagen, Greenland's viking settlers gorged on seals (EurekAlert, ngày 19 tháng 11 năm 2012)",
         "url": "https://www.eurekalert.org/news-releases/847648",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20231223215512/https://www.eurekalert.org/news-releases/847648",
+        "accessed": "2026-12-05"
       },
       {
         "label": "D. Erle Nelson, Jeppe Møhl, Jan Heinemeier, Jette Arneborg, Stable Carbon and Nitrogen Isotopic Measurements of the Wild Animals Hunted by the Norse and the Neo-Eskimo People of Greenland (Journal of the North Atlantic, số đặc biệt 3, 2012)",
         "url": "https://eaglehill.us/JONAonline/articles/JONA-Sp-3/11-Nelson.shtml",
-        "type": "nghiencuu"
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20250718003129/https://www.eaglehill.us/JONAonline/articles/JONA-Sp-3/11-Nelson.shtml",
+        "accessed": "2026-12-05"
       },
       {
         "label": "D. Erle Nelson và cộng sự, An Isotopic Analysis of the Diet of the Greenland Norse (Journal of the North Atlantic, số đặc biệt 3, 2012)",
         "url": "https://eaglehill.us/JONAonline/articles/JONA-Sp-3/15-Arneborg.shtml",
-        "type": "nghiencuu"
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20260521080914/https://www.eaglehill.us/JONAonline/articles/JONA-Sp-3/15-Arneborg.shtml",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "bien",
@@ -13485,12 +13539,16 @@
       {
         "label": "SWP số 171: Sổ chi tiêu của các viên chức năm 1692, gồm tài khoản của cai ngục John Arnold (Salem Witch Trials Documentary Archive, Đại học Virginia)",
         "url": "https://salem.lib.virginia.edu/n171.html",
-        "type": "goc"
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260422205948/https://salem.lib.virginia.edu/n171.html",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Wikipedia: Dorothy Good",
         "url": "https://en.wikipedia.org/wiki/Dorothy_Good",
-        "type": "bachkhoa"
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1380353899",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "doi",
@@ -13700,7 +13758,9 @@
       {
         "label": "Zulu warriors 1879 (Military History Matters, ngày 5 tháng 2 năm 2011)",
         "url": "https://military-history.org/soldier-profiles/the-zulu-warriors.htm",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260209075707/https://www.military-history.org/soldier-profiles/the-zulu-warriors.htm",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -14128,12 +14188,16 @@
       {
         "label": "Alan Bellows, Mincemeat and the Imaginary Man (Damn Interesting)",
         "url": "https://www.damninteresting.com/mincemeat-and-the-imaginary-man/",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260609002146/https://www.damninteresting.com/mincemeat-and-the-imaginary-man/",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Evan Andrews, What Was Operation Mincemeat? (History.com, 2013)",
         "url": "https://www.history.com/news/what-was-operation-mincemeat",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20250223190526/https://www.history.com/news/what-was-operation-mincemeat",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "tran",
@@ -14367,17 +14431,23 @@
       {
         "label": "Cell Press, Piecing together the Dead Sea Scrolls with DNA evidence (EurekAlert, ngày 2 tháng 6 năm 2020), về bài của Sarit Anava và cộng sự trên Cell",
         "url": "https://www.eurekalert.org/news-releases/630847",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20240911103221/https://www.eurekalert.org/news-releases/630847",
+        "accessed": "2026-12-05"
       },
       {
         "label": "MIT News, How to make a book last for millennia (ngày 6 tháng 9 năm 2019), về bài The Temple Scroll: Reconstructing an ancient manufacturing practice (Science Advances)",
         "url": "https://news.mit.edu/2019/temple-scroll-ancient-preservation-0906",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261126130540/https://news.mit.edu/2019/temple-scroll-ancient-preservation-0906",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Mladen Popović, Maruf A. Dhali, Lambert Schomaker, Artificial intelligence based writer identification generates new evidence for the unknown scribes of the Dead Sea Scrolls exemplified by the Great Isaiah Scroll (1QIsaa) (PLOS ONE, 2021)",
         "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0249769",
-        "type": "nghiencuu"
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261202125058/https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0249769",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "khampha",
@@ -14596,7 +14666,9 @@
       {
         "label": "James Oberg, Why the Mars probe went off course (IEEE Spectrum, ngày 1 tháng 12 năm 1999)",
         "url": "https://spectrum.ieee.org/why-the-mars-probe-went-off-course",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261115073312/https://spectrum.ieee.org/why-the-mars-probe-went-off-course",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "khampha",
@@ -14745,7 +14817,9 @@
       {
         "label": "Pieta Greaves (quản lý dự án bảo tồn kho báu Staffordshire, Bảo tàng Birmingham), Conserving the Staffordshire Hoard (Popular Archaeology)",
         "url": "https://popular-archaeology.com/article/conserving-the-staffordshire-hoard/",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260509132457/https://popular-archaeology.com/article/conserving-the-staffordshire-hoard/",
+        "accessed": "2026-12-05"
       }
     ],
     "kind": "khampha",
@@ -15664,12 +15738,16 @@
       {
         "label": "Weiwei Wang và Hsiao-chun Hung, Researchers find evidence of a 2,000-year-old curry, the oldest ever found in Southeast Asia (The Conversation, ngày 21 tháng 7 năm 2023)",
         "url": "https://theconversation.com/researchers-find-evidence-of-a-2-000-year-old-curry-the-oldest-ever-found-in-southeast-asia-210192",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260327021405/https://theconversation.com/researchers-find-evidence-of-a-2-000-year-old-curry-the-oldest-ever-found-in-southeast-asia-210192",
+        "accessed": "2026-12-05"
       },
       {
         "label": "O. Rose Broderick, 1,800-Year-Old Spices Are Earliest Evidence of Curry Making in Southeast Asia (Scientific American, ngày 21 tháng 7 năm 2023)",
         "url": "https://www.scientificamerican.com/article/curry-has-been-a-global-phenomenon-for-millenia/",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261011043344/https://www.scientificamerican.com/article/curry-has-been-a-global-phenomenon-for-millenia/",
+        "accessed": "2026-12-05"
       }
     ],
     "images": [
@@ -17030,7 +17108,9 @@
       {
         "label": "Wikipedia: Fei Xin (Phí Tín)",
         "url": "https://en.wikipedia.org/wiki/Fei_Xin",
-        "type": "bachkhoa"
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1380371264",
+        "accessed": "2026-12-05"
       }
     ],
     "images": [
@@ -17762,12 +17842,16 @@
       {
         "label": "Đặng Việt Thủy, Nhìn lại trận Rạch Gầm - Xoài Mút năm 1785 (Giáo dục Việt Nam, ngày 29 tháng 1 năm 2020)",
         "url": "https://giaoduc.net.vn/tieu-diem/nhin-lai-tran-rach-gam-xoai-mut-nam-1785-post205619.gd",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260425061603/https://giaoduc.net.vn/tieu-diem/nhin-lai-tran-rach-gam-xoai-mut-nam-1785-post205619.gd",
+        "accessed": "2026-12-05"
       },
       {
         "label": "Báo Nhân Dân, Tiền Giang tổ chức Kỷ niệm 240 năm Chiến thắng Rạch Gầm - Xoài Mút (2025)",
         "url": "https://nhandan.vn/tien-giang-to-chuc-ky-niem-240-nam-chien-thang-rach-gam-xoai-mut-post854836.html",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20250108153718/https://nhandan.vn/tien-giang-to-chuc-ky-niem-240-nam-chien-thang-rach-gam-xoai-mut-post854836.html",
+        "accessed": "2026-12-05"
       }
     ],
     "images": [
@@ -17998,7 +18082,9 @@
       {
         "label": "Historic Vietnam: Emperor Ham Nghi in Exile (tuyển dịch các bài báo Pháp đương thời, 1889 đến 1926)",
         "url": "https://www.historicvietnam.com/emperor-ham-nghi-in-exile/",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260801194356/https://www.historicvietnam.com/emperor-ham-nghi-in-exile/",
+        "accessed": "2026-12-05"
       }
     ],
     "images": [
@@ -18480,7 +18566,9 @@
       {
         "label": "Lưu trữ Quốc gia Nhật Bản, triển lãm 45 năm quan hệ ngoại giao Nhật Bản Việt Nam: II. Exchange in the Early Modern Era",
         "url": "https://www.archives.go.jp/event/jp_vn45/english/ch02.html",
-        "type": "baochi"
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260529085327/https://www.archives.go.jp/event/jp_vn45/english/ch02.html",
+        "accessed": "2026-12-05"
       }
     ],
     "images": [
@@ -19506,5 +19594,1681 @@
       "object": "đồ gốm và đồ nghề lò gốm ở Hoàng thành",
       "text": "Các hố đào ở Hoàng thành còn trả lại đồ nghề của người thợ gốm: phế phẩm lò, con kê, và nhiều nhất là bao nung, thứ hộp đựng đồ gốm khi đưa vào lò.[6] Bao nung có từ thời Lý, Trần đến đầu thời Lê. Từ đó, nhà nghiên cứu Phạm Thị Oanh cho rằng đã có một lò \"Quan\" ở Thăng Long, chuyên làm gốm cho giới quý tộc và hoạt động liên tục qua nhiều triều.[6] Theo bà, bao nung thời Lý, từ thế kỷ 11 đến thế kỷ 13, đánh dấu lúc gốm men bắt đầu, với nhiều sản phẩm sánh được với gốm nhà Tống.[6] Người thợ không để lại tên, nhưng đồ nghề họ bỏ lại gợi ý rằng bát đĩa trong cung có thể đã được nung ngay tại Thăng Long.[6]"
     }
+  },
+  {
+    "id": "chieu-doi-do",
+    "title": "Chiếu dời đô năm 1010: rồng vàng, thành Cao Biền và một bài chiếu chỉ còn bản chép",
+    "year": 1010,
+    "place": "Hoa Lư và Đại La (Thăng Long)",
+    "lat": 21.035,
+    "lng": 105.84,
+    "kind": "vua",
+    "teaser": "Mùa thu năm 1010, Lý Công Uẩn rời Hoa Lư về thành Đại La và đặt tên mới là Thăng Long. Bài chiếu dời đô nổi tiếng chỉ còn trong bộ sử soạn ở thế kỷ 15, còn con rồng thì sử chỉ chép là hiện ra bên thuyền ngự.",
+    "story": [
+      "Mùa thu năm Canh Tuất, tức năm 1010, thuyền ngự của Lý Công Uẩn rời Hoa Lư, kinh đô nằm giữa núi đá vôi của hai triều Đinh và Tiền Lê. Ông lên ngôi chưa đầy một năm. Khi thuyền tạm đỗ dưới chân thành Đại La, sử chép có rồng vàng hiện ra, và nhà vua đổi tên thành là Thăng Long. Bài chiếu giải thích việc dời đô nay có trong sách giáo khoa, được học sinh đọc thuộc. Nhưng ta đọc bài chiếu ấy qua bản chép nào?",
+      "## Sử sách chép gì",
+      "Đại Việt sử ký toàn thư chép rằng nhà vua thấy thành Hoa Lư ẩm thấp, chật hẹp, không đủ làm chỗ ở của đế vương, nên muốn dời đi.[1] Toàn thư chép tiếp nguyên văn một tờ thủ chiếu, tức chiếu do vua tự tay viết, mà đời sau gọi là Chiếu dời đô. Các quan đều tán thành, nhà vua cả mừng.[1] Mùa thu tháng 7, vua dời đô từ Hoa Lư ra thành Đại La. Thuyền tạm đỗ dưới thành thì có rồng vàng hiện ở thuyền ngự, nhân đó đổi tên là thành Thăng Long.[1]",
+      "Toàn thư chép cả những việc làm ngay trong năm ấy. Vua dựng điện Càn Nguyên làm nơi coi chầu, bên trái điện Tập Hiền, bên phải điện Giảng Võ, mở bốn cửa thành, dựng chùa Hưng Thiên và lầu Ngũ Phượng Tinh trong thành.[1] Ông đổi châu Cổ Pháp, quê mình, thành phủ Thiên Đức, rồi xuất 20.000 quan tiền thuê thợ dựng tám ngôi chùa ở đó.[1][2] Tháng 12, cung Thúy Hoa làm xong, vua đại xá và tha ba năm thuế cho thiên hạ.[1]",
+      "Đại Việt sử lược, bộ sử soạn thời Trần khoảng năm 1377, cũng chép việc dời đô và con rồng vàng, gần như cùng lời.[2][8] Nhưng có một chỗ khác: Việt sử lược không chép bài chiếu.[2]",
+      "## Vì sao là Đại La",
+      "Bài chiếu gọi Đại La là \"kinh đô cũ của Cao Vương\".[1] Cao Vương là Cao Biền, tướng nhà Đường. Toàn thư chép năm 866 ông chiếm phủ trị, xưng vương, đắp La thành chu vi 1.982 trượng 5 thước, thân thành cao 2 trượng 6 thước. Ông còn đắp đê bao quanh và làm hơn 40 vạn gian nhà.[3] Đó không phải lớp thành đầu tiên. Cũng theo Toàn thư, Trương Bá Nghi đắp La thành năm 767, Triệu Xương đắp thêm năm 791, Trương Chu đắp thêm thành Đại La năm 808.[3] Khi Lý Công Uẩn đến, nơi đây đã là thành lũy của chính quyền đô hộ hơn hai thế kỷ.",
+      "Bài chiếu kể lợi thế của đất: ở giữa trời đất, được thế \"rồng cuộn hổ ngồi\", đúng ngôi nam bắc đông tây, tiện hướng nhìn sông tựa núi. Đất rộng mà bằng phẳng, cao mà thoáng, dân không khổ vì ngập lụt, muôn vật tốt tươi. Xem khắp nước Việt, chỉ nơi này là thắng địa, là chốn hội tụ của bốn phương.[1] Cổng thông tin của Chính phủ Việt Nam thêm một lý do mà bài chiếu không nói ra: sông ngòi và núi non hội về vùng này, mở đường ra biển.[5] Cũng nguồn ấy nhận xét lời bài chiếu trách hai nhà Đinh, Lê có phần không công bằng, vì họ đóng đô ở Hoa Lư một phần là để giữ an toàn.[5]",
+      "## Một bài chiếu chỉ còn bản chép",
+      "Bài chiếu dài 214 chữ Hán, không kể chú thích.[4] Nó mở đầu bằng chuyện nhà Thương đến đời Bàn Canh năm lần dời đô, nhà Chu đến đời Thành Vương ba lần dời. Rồi nó trách hai nhà Đinh, Lê theo ý riêng, cứ đóng đô một chỗ, khiến vận nước ngắn ngủi, trăm họ hao tổn.[1]",
+      "Cổng thông tin Chính phủ gọi bài chiếu là một trong những văn bản cổ nhất của Việt Nam, viết từ đầu thế kỷ 11.[5] Nhưng văn bản cổ nhất còn lại của nó là bản trong Toàn thư, bộ sử Ngô Sĩ Liên soạn ở thế kỷ 15, gần năm trăm năm sau năm 1010.[6] Nhà văn Nguyễn Huy Tưởng, viết năm 1941 trên tạp chí Tri Tân, kể thêm Lịch triều hiến chương và Hoàng Việt văn tuyển là những sách có chép nguyên văn; cả hai đều là sách đời sau.[7] Năm 2010, Trung tâm Lưu trữ Quốc gia IV ở Đà Lạt công bố lần đầu tìm thấy ván khắc gỗ bài chiếu, nằm trong kho mộc bản triều Nguyễn.[4]",
+      "Điều đó không có nghĩa bài chiếu là giả. Nó chỉ có nghĩa là không còn bản nào của thế kỷ 11 để đối chiếu, nên không thể biết Ngô Sĩ Liên chép đúng nguyên văn hay các sử gia trước ông đã sửa câu chữ. Cũng không có nguồn nào cho biết ai cầm bút: Toàn thư chỉ ghi đây là chiếu vua tự tay viết.[1]",
+      "## Con rồng và cái tên",
+      "Cả Toàn thư lẫn Việt sử lược đều chỉ chép rồng vàng \"hiện\" ở thuyền ngự.[1][2] Lời kể phổ biến rằng nhà vua thấy rồng bay lên trời là phần tương truyền, dựa vào nghĩa của cái tên: Thăng Long là rồng bay lên.[9] Sử không chép ai đã tận mắt nhìn thấy nó.",
+      "Cái tên sống lâu hơn kinh đô. Đầu thế kỷ 19, khi nhà Nguyễn đã đóng đô ở Huế, vua Gia Long đổi chữ \"long\" nghĩa là rồng thành chữ \"long\" nghĩa là thịnh, vì rồng là biểu tượng của nhà vua mà nơi này không còn là kinh đô.[9] Năm 1831, vua Minh Mạng lập tỉnh Hà Nội.[10] Ngàn năm sau chuyến thuyền năm 1010, Hà Nội làm đại lễ kỷ niệm, đúng lúc ván khắc bài chiếu được tìm thấy.[4]",
+      "Việc dời đô năm 1010 có trong cả hai bộ sử cổ nhất còn lại; còn bài chiếu, ta đọc qua bản chép của thế kỷ 15, và con rồng thì chỉ có sử chép rằng nó hiện ra."
+    ],
+    "verdict": "that",
+    "verdictNote": "Việc dời đô từ Hoa Lư về Đại La năm 1010 có trong cả Việt sử lược lẫn Toàn thư; bài chiếu chỉ còn qua Toàn thư thế kỷ 15 nên câu chữ chưa kiểm chứng được, còn con rồng vàng là điềm lành thuộc về truyền thuyết.",
+    "wiki": "vi:Chiếu_dời_đô",
+    "sources": [
+      {
+        "label": "Đại Việt sử ký toàn thư, Bản kỷ quyển 2, Lý Thái Tổ (nguyên văn chữ Hán, Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%8C",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20250918153413/https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%8C",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Đại Việt sử lược (Việt sử lược), quyển trung, Lý Thái Tổ (nguyên văn chữ Hán, Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E8%B6%8A%E5%8F%B2%E7%95%A5/%E5%8D%B7%E4%B8%AD",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260809035913/https://zh.wikisource.org/wiki/%E8%B6%8A%E5%8F%B2%E7%95%A5/%E5%8D%B7%E4%B8%AD",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Đại Việt sử ký toàn thư, Ngoại kỷ quyển 5, thời thuộc Đường (nguyên văn chữ Hán, Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E5%A4%96%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%94",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260314053006/https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E5%A4%96%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%94",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Lưu Quỳnh, Tìm thấy mộc bản khắc Chiếu dời đô cổ nhất (VnExpress, 31 tháng 8 năm 2010)",
+        "url": "https://vnexpress.net/tim-thay-moc-ban-khac-chieu-doi-do-co-nhat-2174178.html",
+        "type": "baochi"
+      },
+      {
+        "label": "Cổng thông tin Chính phủ Việt Nam, Thăng Long nghìn năm: The royal edict on the transfer of the capital of Thăng Long in the year 1010 (15 tháng 1 năm 2010)",
+        "url": "https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20251206192842/https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Edict on the Transfer of the Capital",
+        "url": "https://en.wikipedia.org/wiki/Edict_on_the_Transfer_of_the_Capital",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1373657797",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Nguyễn Huy Tưởng, Ý nghĩa việc thiên đô của Lý Thái Tổ trong lịch sử Việt Nam (Tri Tân số 23, 14 tháng 11 năm 1941), bản đăng lại của Thư viện Nguyễn Văn Hưởng",
+        "url": "https://thuviennguyenvanhuong.vn/y-nghia-viec-thien-do-cua-ly-thai-to-trong-lich-su-viet-nam.html",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20251109002144/https://thuviennguyenvanhuong.vn/y-nghia-viec-thien-do-cua-ly-thai-to-trong-lich-su-viet-nam.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia tiếng Việt: Đại Việt sử lược",
+        "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_l%C6%B0%E1%BB%A3c",
+        "type": "bachkhoa",
+        "archive": "https://vi.wikipedia.org/w/index.php?oldid=74863951",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia tiếng Việt: Thăng Long",
+        "url": "https://vi.wikipedia.org/wiki/Th%C4%83ng_Long",
+        "type": "bachkhoa",
+        "archive": "https://vi.wikipedia.org/w/index.php?oldid=75744298",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Quốc Dũng, Lần đầu tìm thấy Mộc bản đặt tên Hà Nội (VnExpress, 23 tháng 9 năm 2010)",
+        "url": "https://vnexpress.net/lan-dau-tim-thay-moc-ban-dat-ten-ha-noi-2175834.html",
+        "type": "baochi"
+      }
+    ],
+    "images": [
+      {
+        "file": "File:遷都詔.jpg",
+        "caption": "Bài Thiên đô chiếu, tức Chiếu dời đô, trong một bản Hoàng Việt văn tuyển in năm 1825, ảnh của Thư viện Quốc gia Việt Nam. Như mọi bản ta có hôm nay, đây là một bản chép đời sau.",
+        "credit": "Bản in: Hoàng Việt văn tuyển (1825); ảnh: Thư viện Quốc gia Việt Nam, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Trang sách in chữ Hán xếp theo cột dọc",
+        "auth": "bansao",
+        "img": "d295e42edd78",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Codohoalu2010k4.jpg",
+        "caption": "Cửa Đông đền thờ vua Đinh Tiên Hoàng ở cố đô Hoa Lư, Ninh Bình, ảnh chụp năm 2010. Toàn thư chép Lý Công Uẩn chê kinh đô cũ giữa vùng núi này ẩm thấp, chật hẹp.",
+        "credit": "Ảnh: Kien1980v (Wikipedia tiếng Việt), Wikimedia Commons, phạm vi công cộng",
+        "alt": "Cổng đá ba vòm có lầu mái ngói, treo băng rôn lễ hội Hoa Lư năm 2010",
+        "color": true,
+        "img": "7ae8e4dc5911",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Bản_đồ_kinh_thành_Thăng_Long,_theo_Hồng_Đức_bản_đồ_sách_洪德版圖冊_(1490).jpg",
+        "caption": "Bản đồ kinh thành Thăng Long theo Hồng Đức bản đồ sách, ban hành năm 1490 đời Lê Thánh Tông, qua bản chép đời sau. Kinh thành ấy dựng trên đất thành Đại La mà Lý Công Uẩn chọn năm 1010.",
+        "credit": "Bản đồ: Hồng Đức bản đồ sách (1490), Wikimedia Commons, phạm vi công cộng",
+        "alt": "Bản đồ cổ vẽ tay kinh thành Thăng Long",
+        "auth": "bansao",
+        "img": "5d8ad3f251eb",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "route": [
+      [
+        20.286,
+        105.905,
+        "Hoa Lư"
+      ],
+      [
+        21.035,
+        105.84,
+        "Đại La (Thăng Long)"
+      ]
+    ],
+    "pull": "Điều đó không có nghĩa bài chiếu là giả. Nó chỉ có nghĩa là không còn bản nào của thế kỷ 11 để đối chiếu, nên không thể biết Ngô Sĩ Liên chép đúng nguyên văn hay các sử gia trước ông đã sửa câu chữ.",
+    "quote": {
+      "text": "rồng cuộn hổ ngồi",
+      "by": "Chiếu dời đô"
+    },
+    "fact": "Bạn có biết: Đại Việt sử lược, bộ sử soạn thời Trần, ghi Lý Thái Tổ là người họ Nguyễn ở Cổ Pháp, vì năm 1232 nhà Trần bắt họ Lý đổi sang họ Nguyễn để kiêng húy.",
+    "fact_src": "https://zh.wikisource.org/wiki/%E8%B6%8A%E5%8F%B2%E7%95%A5/%E5%8D%B7%E4%B8%AD",
+    "ponder": "Khi bản cổ nhất của một bài chiếu ra đời gần năm trăm năm sau sự kiện, ta nên tin những câu chữ ấy đến mức nào?",
+    "people": [
+      {
+        "name": "Lý Công Uẩn",
+        "wiki": "vi:Lý_Thái_Tổ",
+        "qid": "Q716945"
+      },
+      {
+        "name": "Cao Biền",
+        "wiki": "vi:Cao_Biền",
+        "qid": "Q5521624"
+      },
+      {
+        "name": "Ngô Sĩ Liên",
+        "wiki": "vi:Ngô_Sĩ_Liên",
+        "qid": "Q716585"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Mùa thu năm 1010, Lý Công Uẩn dời đô từ Hoa Lư ra thành Đại La và đổi tên là Thăng Long.",
+        "status": "chac"
+      },
+      {
+        "text": "Bài Chiếu dời đô ta đọc hôm nay là nguyên văn lời ban năm 1010.",
+        "status": "tranhcai"
+      },
+      {
+        "text": "Thành Đại La từng được các quan cai trị nhà Đường, trong đó có Cao Biền năm 866, đắp và mở rộng.",
+        "status": "chac"
+      },
+      {
+        "text": "Một con rồng vàng hiện ra bên thuyền ngự, nên kinh đô có tên Thăng Long.",
+        "status": "truyenthuyet"
+      },
+      {
+        "text": "Đầu thế kỷ 19, vua Gia Long đổi chữ \"long\" nghĩa là rồng trong tên Thăng Long thành chữ \"long\" nghĩa là thịnh.",
+        "status": "chac"
+      }
+    ],
+    "primary": {
+      "text": "Xưa nhà Thương đến đời Bàn Canh năm lần dời đô, nhà Chu đến đời Thành Vương ba lần dời. Há phải các vua ba đời ấy theo ý riêng mà tự tiện dời đi đâu. Chỉ vì muốn mưu nghiệp lớn, chọn chỗ ở giữa, làm kế cho con cháu muôn vạn đời; trên kính mệnh trời, dưới theo ý dân, hễ thấy thuận tiện thì đổi, nên vận nước lâu dài, phong tục giàu thịnh. Thế mà hai nhà Đinh, Lê lại theo ý riêng, coi thường mệnh trời, không noi dấu cũ Thương, Chu, cứ yên đóng đô ở đây, khiến thế đại không dài, vận số ngắn ngủi, trăm họ hao tổn, muôn vật không thỏa. Trẫm rất đau xót, không thể không dời.",
+      "by": "Lý Thái Tổ (thủ chiếu, theo Đại Việt sử ký toàn thư)",
+      "date": "Ban năm 1010; văn bản cổ nhất còn lại nằm trong Toàn thư, soạn ở thế kỷ 15",
+      "from": "Bản dịch của Nhật Ký Thám Hiểm từ nguyên văn chữ Hán Đại Việt sử ký toàn thư, Bản kỷ quyển 2, bản Wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%8C"
+    },
+    "museum": [
+      {
+        "name": "Khu di tích Hoàng thành Thăng Long",
+        "city": "Hà Nội",
+        "url": "https://hoangthanhthanglong.vn/"
+      }
+    ],
+    "life": {
+      "object": "ván khắc gỗ Chiếu dời đô",
+      "text": "Ván khắc bài chiếu là việc của những người thợ không để lại tên. Họ khắc chữ Hán ngược trên mặt gỗ, để khi quét mực và ép giấy thì chữ in ra mới xuôi.[4] Tờ in từ ván có khổ 20 x 29,5 cm, chứa trọn 214 chữ của bài chiếu, không kể phần chú thích.[4] Ván nằm lẫn trong khối mộc bản triều Nguyễn, đến năm 2010 mới được cán bộ Trung tâm Lưu trữ Quốc gia IV ở Đà Lạt nhận ra; giám đốc trung tâm khi ấy là bà Phan Thị Huệ.[4] Lúc công bố, các nhà lưu trữ còn đang xác định ván được khắc từ thời Lê hay đầu thời Nguyễn.[4] Trước đó, giới nghiên cứu chỉ biết bài chiếu qua sử sách mà chưa từng thấy ván khắc của nó.[4]"
+    },
+    "updated": "2026-12-05",
+    "qid": "Q5102689"
+  },
+  {
+    "id": "cook-hawaii",
+    "title": "Thuyền trưởng Cook ở Hawaii: thần Lono hay tù trưởng?",
+    "year": 1779,
+    "date": "02-14",
+    "place": "Vịnh Kealakekua, đảo Hawaii",
+    "lat": 19.481,
+    "lng": -155.932,
+    "kind": "bien",
+    "teaser": "Năm 1779, người Hawaii gọi James Cook là \"Orono\" và nằm sấp khi ông đi qua. Một tháng sau, họ giết ông trên bãi đá vịnh Kealakekua. Họ tưởng ông là thần Lono, hay đó là huyền thoại của chính người châu Âu?",
+    "story": [
+      "Khoảng bảy giờ sáng Chủ nhật, ngày 14 tháng 2 năm 1779, thuyền trưởng James Cook rời tàu Resolution, chèo vào bờ vịnh Kealakekua trên đảo Hawaii. Theo ông có một trung úy thủy quân lục chiến và chín người lính. Ông định bắt vua Kalaniʻōpuʻu làm con tin, để đòi lại một chiếc xuồng bị lấy trộm đêm trước. Chừng một giờ sau, Cook đã chết bên mép nước. Hai thế kỷ sau, giới học giả vẫn cãi nhau: người Hawaii đã nghĩ Cook là ai?",
+      "## Một vị khách đến đúng mùa",
+      "Ngày 17 tháng 1 năm 1779, hai tàu Resolution và Discovery thả neo ở Kealakekua, đúng vào mùa lễ Makahiki tôn vinh thần Lono.[5] Makahiki kéo dài khoảng bốn tháng, mừng sự hồi sinh hằng năm của đất trời, và hình tượng thần Lono được rước quanh đảo theo chiều kim đồng hồ.[4]",
+      "Trung úy James King ghi rằng khi Cook lên bờ, bốn người cầm gậy có túm lông chó đi trước, hô một câu mà người Anh chỉ nghe rõ một chữ: \"Orono\".[1] Từ đó, mỗi lần Cook lên bờ, một thầy tư tế đi trước báo rằng Orono đã đến và ra lệnh cho dân nằm sấp xuống.[1] Bác sĩ David Samwell viết rằng sự kính trọng dành cho Cook \"chỉ kém sự tôn thờ một chút\".[2]",
+      "Nhưng chính King cũng ghi chú rằng họ không bao giờ hiểu chính xác chữ ấy nghĩa là gì.[1] Có lúc người Hawaii dùng nó để chỉ một vị vô hình sống trên trời, có lúc lại là tước hiệu của một nhân vật quyền thế trên đảo.[1] Người đứng đầu hội tư tế ở vịnh, tên là Omeeah, cũng mang tước Orono.[1] Vậy Cook là thần, hay chỉ là một người được ban tước cao?",
+      "## Cột buồm gãy và chiếc xuồng bị mất",
+      "Ngày 4 tháng 2, hai tàu rời vịnh.[2] Ngày 6, một cơn gió mạnh nổi lên; đêm hôm sau, đầu cột buồm trước của tàu Resolution bị hỏng nặng, và Cook buộc phải quay lại Kealakekua để sửa.[2] Ngày 11 tháng 2, tàu về đến nơi.[5] Theo cách đọc của Marshall Sahlins, lễ hội mùa đông đã kết thúc, và đây là mùa của nhà vua.[3]",
+      "Ngày 13 tháng 2, một người lấy trộm cái kìm của lò rèn trên tàu Discovery và bị đánh roi; buổi chiều lại có người lấy kìm rồi nhảy xuống biển.[2] Đêm ấy, chiếc xuồng lớn của tàu Discovery bị lấy đi.[2] Sáng hôm sau, Cook dùng cách ông vẫn dùng ở các đảo khác: bắt tù trưởng để đòi đồ.[2] Vua Kalaniʻōpuʻu đã đồng ý theo ông ra tàu.[2] Nhưng vợ vua là Kānekapōlei van xin chồng đừng đi.[5] Tin một tù trưởng tên Kalimu bị bắn chết ở phía bên kia vịnh làm đám đông nổi giận.[5]",
+      "Samwell kể rằng một người ném đá, Cook bắn đạn chì nhỏ, rồi lính thủy bắn loạt và đám đông xông tới.[2] Chiếc thuyền lớn do trung úy John Williamson chỉ huy lại lùi ra xa thay vì vào đón.[2] Cook bị đánh một gậy vào sau đầu, rồi bị đâm bằng một con dao găm sắt vào gáy.[2] Lúc ấy khoảng tám giờ sáng, và theo Samwell, người đâm ông tên là Nuaa.[2] Bốn lính thủy chết cùng ông.[2][5]",
+      "## Thần Lono hay một tù trưởng?",
+      "Trong hai cuốn sách đầu về Cook, nhà nhân học Marshall Sahlins ở Đại học Chicago cho rằng người Hawaii coi Cook là chính thần Lono.[3] Cook đến đúng mùa và đi vòng quanh đảo đúng hướng.[3] Khi Cook trở lại ngoài mùa lễ, cái chết của ông khớp với logic nghi lễ, và cách người Hawaii xử lý xương ông là cách dành cho một vị thần kiêm vua đã chết.[3]",
+      "Năm 1992, Gananath Obeyesekere, giáo sư ở Princeton lớn lên tại Sri Lanka, phản bác trong sách The Apotheosis of Captain Cook.[3] Theo ông, người Hawaii coi Cook là một tù trưởng, và chỉ thần thánh hóa ông sau khi chết, vì những lý do chính trị thực dụng.[3] Ông gọi chuyện người da trắng được tôn làm thần là một huyền thoại của chính người châu Âu về chinh phục, đế quốc và văn minh.[4] Ông còn hỏi người Anh làm sao hiểu được tiếng Hawaii.[3]",
+      "Sahlins đáp lại bằng một cuốn sách năm 1995.[3][4] Clifford Geertz thấy Sahlins \"thuyết phục hơn hẳn\".[4] Ian Hacking cũng nghiêng về Sahlins, nhưng chỉ nói đó là nơi \"cán cân xác suất\" nghiêng về.[3] Anne Salmond đi đường giữa: các đại tù trưởng Hawaii vốn đã được coi là akua, tức thần linh, và cả Cook lẫn Kalaniʻōpuʻu đều được xem là hậu duệ của Lono.[5]",
+      "## Nhật ký nói gì, và không nói gì",
+      "Vấn đề gốc là phía Hawaii không để lại văn bản viết, chỉ có ký ức, truyện kể và bài ca, phần lớn do giáo sĩ hoặc người cải đạo ghi lại về sau.[3] Cả hai phe đều dựa vào cùng một kho tài liệu ít ỏi.[4]",
+      "Đêm sau khi Cook chết, người đàn ông từng luôn đi theo làm lễ cho Cook chèo xuồng ra tàu, khóc thương Orono, và mang theo một gói thịt nặng chừng chín, mười pound.[1] Ông nói phần còn lại đã bị cắt ra và đốt, còn đầu và xương ở trong tay nhà vua và các tù trưởng.[1] Người Anh hỏi thẳng họ có ăn thịt Cook không. Theo King, hai người Hawaii tỏ ra kinh hãi và hỏi lại liệu người Anh có tục ấy không.[1] Rồi họ hỏi, với vẻ lo âu: khi nào Orono sẽ trở lại, và ông sẽ làm gì với họ?[1]",
+      "King kết luận rằng họ coi Cook như một sinh thể bậc cao hơn.[1] Nhưng đó là cách một sĩ quan Anh hiểu câu hỏi của người khác. Ai cũng đồng ý rằng người Hawaii gọi Cook là Orono và nằm sấp trước ông; còn chữ ấy có nghĩa gì với chính những người đã nói nó, các cuốn nhật ký không đủ để trả lời."
+    ],
+    "verdict": "chuaro",
+    "verdictNote": "Cái chết của Cook ngày 14 tháng 2 năm 1779 và việc người Hawaii gọi ông là Orono có trong nhiều nhật ký; người Hawaii có thật sự tin ông là thần Lono hay không thì giới học giả vẫn tranh luận.",
+    "wiki": "en:Death_of_James_Cook",
+    "sources": [
+      {
+        "label": "James King, A Voyage to the Pacific Ocean, tập 3 (London, 1784), bản quét Internet Archive",
+        "url": "https://archive.org/details/voyagetopacifico03cook",
+        "type": "goc"
+      },
+      {
+        "label": "David Samwell, A Narrative of the Death of Captain James Cook (London, 1786; Hawaiian Historical Society in lại năm 1917), Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/34634",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260311111939/https://gutenberg.org/ebooks/34634",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Ian Hacking, Aloha, aloha (London Review of Books, tập 17 số 17, ngày 7 tháng 9 năm 1995), điểm sách của Marshall Sahlins",
+        "url": "https://www.lrb.co.uk/v17/n17/ian-hacking/aloha-aloha",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20191213221740/https://www.lrb.co.uk/v17/n17/ian-hacking/aloha-aloha",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Clifford Geertz, Culture War (The New York Review of Books, ngày 30 tháng 11 năm 1995)",
+        "url": "https://www.nybooks.com/articles/1995/11/30/culture-war/",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261015034910/https://www.nybooks.com/articles/1995/11/30/culture-war/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Death of James Cook",
+        "url": "https://en.wikipedia.org/wiki/Death_of_James_Cook",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1381492699",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "images": [
+      {
+        "file": "File:Cook-karakakoa-bay.jpg",
+        "caption": "\"Quang cảnh Karakakooa\", tức vịnh Kealakekua, tranh khắc theo bản vẽ của John Webber, họa sĩ trên chuyến thám hiểm, in trong tập bản đồ của chuyến thám hiểm. Hai con tàu neo giữa vịnh, xung quanh là rất nhiều xuồng của người Hawaii, đúng như King tả cảnh dân chúng kéo đến đông nghịt.",
+        "credit": "Tranh khắc: theo John Webber, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Vịnh biển dưới vách núi, hai tàu buồm và rất nhiều xuồng",
+        "img": "a1cf05d177a0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:An Offering before Captain Cook in the Sandwich Islands - Webber del. ; Walker sculp. LCCN90716637.jpg",
+        "caption": "\"Lễ dâng trước thuyền trưởng Cook ở quần đảo Sandwich\", tranh khắc của Walker theo bản vẽ của John Webber. Đây là hình ảnh người Anh mang về châu Âu: một nghi lễ mà họ thấy tận mắt nhưng không hiểu hết.",
+        "credit": "Tranh khắc: John Webber vẽ, Walker khắc; Thư viện Quốc hội Hoa Kỳ, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Đàn ông ngồi xếp hàng trước người châu Âu, sau là nhà mái lá, cây cọ",
+        "img": "1fde131a9754",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Zoffany Death of Captain Cook.jpg",
+        "caption": "\"Cái chết của thuyền trưởng Cook\", tranh của Johann Zoffany, khoảng năm 1795. Đây là cảnh tưởng tượng của một họa sĩ ở châu Âu, dù Zoffany đã mượn một mũ và áo choàng lông vũ thật của Hawaii để vẽ cho đúng.",
+        "credit": "Tranh: Johann Zoffany, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Cook nằm trên bãi đá, người Hawaii và lính áo đỏ giao chiến",
+        "color": true,
+        "auth": "doisau",
+        "img": "8902594ca6e7",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "pull": "Rồi họ hỏi, với vẻ lo âu: khi nào Orono sẽ trở lại, và ông sẽ làm gì với họ?",
+    "fact": "Bạn có biết: theo James King, người Hawaii thường gọi Cook là \"Orono\", nhưng chính người Anh không bao giờ hiểu được chữ ấy nghĩa là gì.",
+    "fact_src": "https://archive.org/details/voyagetopacifico03cook",
+    "quote": {
+      "text": "chỉ kém sự tôn thờ một chút",
+      "by": "David Samwell"
+    },
+    "ponder": "Khi chỉ một bên ghi lại cuộc gặp gỡ, làm sao ta biết bên kia thật sự đã nghĩ gì?",
+    "people": [
+      {
+        "name": "James Cook",
+        "wiki": "vi:James_Cook",
+        "qid": "Q7324"
+      },
+      {
+        "name": "Kalaniʻōpuʻu",
+        "wiki": "en:Kalaniʻōpuʻu",
+        "qid": "Q13605720"
+      },
+      {
+        "name": "James King",
+        "wiki": "en:James_King_(Royal_Navy_officer)",
+        "qid": "Q3161205"
+      },
+      {
+        "name": "David Samwell",
+        "wiki": "en:David_Samwell",
+        "qid": "Q5239456"
+      },
+      {
+        "name": "Marshall Sahlins",
+        "wiki": "en:Marshall_Sahlins",
+        "qid": "Q345300"
+      },
+      {
+        "name": "Gananath Obeyesekere",
+        "wiki": "en:Gananath_Obeyesekere",
+        "qid": "Q3095070"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Cook bị giết ở vịnh Kealakekua ngày 14 tháng 2 năm 1779, khi định bắt vua Kalaniʻōpuʻu làm con tin để đòi lại chiếc xuồng bị lấy.",
+        "status": "chac"
+      },
+      {
+        "text": "Cook đến Hawaii đúng mùa lễ Makahiki tôn vinh thần Lono.",
+        "status": "chac"
+      },
+      {
+        "text": "Người Hawaii gọi Cook là Orono và nằm sấp khi ông đi qua.",
+        "status": "chac"
+      },
+      {
+        "text": "Người Hawaii thật sự tin Cook là thần Lono.",
+        "status": "tranhcai"
+      },
+      {
+        "text": "Người Hawaii đã ăn thịt Cook.",
+        "status": "truyenthuyet"
+      }
+    ],
+    "primary": {
+      "text": "Captain Cook generally went by this name amongst the natives of Owhyhee; but we could never learn its precise meaning. Sometimes they applied it to an invisible being, who, they said, lived in the heavens. We also found that it was a title belonging to a personage of great rank and power in the island, who resembles pretty much the Delai Lama of the Tartars, and the ecclesiastical emperor of Japan.",
+      "by": "James King",
+      "date": "Ghi về tháng 1 năm 1779, in năm 1784",
+      "from": "Chú thích về chữ \"Orono\", A Voyage to the Pacific Ocean, tập 3 (London, 1784), phạm vi công cộng",
+      "url": "https://archive.org/details/voyagetopacifico03cook"
+    },
+    "debate": [
+      {
+        "view": "Người Hawaii coi Cook là thần Lono trở về trong mùa Makahiki; cái chết của ông khớp với logic nghi lễ khi ông quay lại ngoài mùa.",
+        "who": "Marshall Sahlins, Đại học Chicago",
+        "src": "https://www.lrb.co.uk/v17/n17/ian-hacking/aloha-aloha"
+      },
+      {
+        "view": "Người Hawaii coi Cook là một tù trưởng; chuyện họ tôn ông làm thần là huyền thoại của người châu Âu, và nếu có thần thánh hóa thì chỉ sau khi ông chết, vì lý do chính trị.",
+        "who": "Gananath Obeyesekere (The Apotheosis of Captain Cook, 1992)",
+        "src": "https://www.nybooks.com/articles/1995/11/30/culture-war/"
+      },
+      {
+        "view": "Các đại tù trưởng Hawaii vốn được coi là akua; cả Cook lẫn vua Kalaniʻōpuʻu đều được xem là hậu duệ của Lono.",
+        "who": "Anne Salmond, theo tổng hợp trên Wikipedia",
+        "src": "https://en.wikipedia.org/wiki/Death_of_James_Cook"
+      }
+    ],
+    "museum": [
+      {
+        "name": "Công viên Lịch sử Tiểu bang Vịnh Kealakekua",
+        "city": "Captain Cook, Hawaii",
+        "url": "https://dlnr.hawaii.gov/dsp/parks/hawaii/kealakekua-bay-state-historical-park/"
+      }
+    ],
+    "life": {
+      "object": "trận xô xát ở Kaʻawaloa",
+      "text": "Bốn lính thủy chết cùng Cook là hạ sĩ James Thomas và các binh nhì Theophilus Hinks, Thomas Fatchett, John Allen.[5] Trung úy của họ bị thương nhưng được vớt lên.[2] Phía Hawaii, hai người đến tàu đêm sau kể rằng 17 người đã chết ở Kaʻawaloa, trong đó có năm tù trưởng, và tám người nữa chết ở chỗ đài quan sát.[1] Trong số người chết có Kaneena và em trai, những người King gọi là bạn rất thân.[1] Đêm trước trận đánh, lính gác nghe từ các làng vọng ra những tiếng kêu cao và buồn, và đoán đó là tiếng phụ nữ khóc than.[2] Vài ngày trước, tàu Resolution còn vớt một chiếc xuồng gặp bão chở hai người đàn ông và một đứa trẻ; hai người đàn ông bật khóc khi lên boong.[2]"
+    },
+    "updated": "2026-12-05",
+    "qid": "Q19874865"
+  },
+  {
+    "id": "dai-zimbabwe",
+    "title": "Đại Zimbabwe: không phải Nữ hoàng Saba, mà là tổ tiên người Shona",
+    "year": 1871,
+    "date": "09-05",
+    "place": "Đại Zimbabwe, Masvingo, Zimbabwe",
+    "lat": -20.2711,
+    "lng": 30.9339,
+    "kind": "khampha",
+    "teaser": "Năm 1871, một người Đức ngửi mẩu gỗ ở Đại Zimbabwe và kết luận người Phoenicia đã xây nó. Khảo cổ học bác bỏ điều ấy từ năm 1905, nhưng chính quyền Rhodesia vẫn kiểm duyệt sự thật đến thập niên 1970.",
+    "story": [
+      "Ngày 5 tháng 9 năm 1871, mấy người Karanga dẫn một nhà địa chất trẻ người Đức tên Karl Mauch tới một quần thể tường đá trên cao nguyên miền nam Zimbabwe ngày nay. Những bức tường granit xếp khan, không chút vữa, cao gấp mấy lần đầu người. Mauch tin mình vừa tìm thấy xứ Ophir của vua Solomon. Ông đã sai, nhưng phải hơn một thế kỷ sau, câu hỏi \"ai xây Đại Zimbabwe\" mới thôi là chuyện chính trị.",
+      "## Thành phố đá giữa cao nguyên",
+      "Phế tích rộng khoảng 7 km vuông.[8] Cụm trên đồi là phần cổ nhất, có người ở từ thế kỷ 11 đến thế kỷ 13.[8] Dưới thung lũng là Đại Vòng thành, tường ngoài cao tới 11 m, dài khoảng 250 m.[8] Thợ xây chọn loại granit tự tách theo thớ thành khối vuông, nên xếp chồng được mà không cần vữa.[1] Người Karanga gọi Đại Vòng thành là Mumbahuru, \"ngôi nhà của người phụ nữ lớn\".[1]",
+      "Lúc cực thịnh, thành phố có khoảng 12.000 đến 20.000 người theo một ước tính; một khảo sát gần đây hơn cho rằng chưa bao giờ quá 10.000.[1][8] Nó nằm trên đường đưa vàng và ngà ra cảng Sofala, đổi lấy hạt cườm, vải, gốm Ba Tư và sứ Trung Quốc.[1][8] Vậy mà người châu Âu đầu tiên tới đây lại tìm câu trả lời ở tận Jerusalem.",
+      "## Gỗ bút chì và Nữ hoàng Saba",
+      "Mauch cắt một mẩu gỗ từ thanh dầm cửa, thấy nó đỏ, thơm, giống gỗ cây bút chì của mình, và kết luận đó là gỗ tuyết tùng Liban do người Phoenicia chở tới.[1] Từ đó ông suy ra ngọn đồi là bản sao đền Solomon, còn Đại Vòng thành là bản sao cung điện Nữ hoàng Saba.[1][2] Thật ra đó là gỗ đàn hương châu Phi, mọc ngay tại chỗ.[1]",
+      "Năm 1890, Công ty Nam Phi thuộc Anh của Cecil Rhodes chiếm vùng Mashonaland, và năm sau thuê nhà sưu tầm cổ vật Theodore Bent tới đào.[1][2] Bent tìm thấy mảnh gốm, mũi giáo sắt, nồi nấu vàng, rất giống đồ dùng của người Karanga.[1] Ông vẫn viết rằng người xây là \"một chủng tộc phương bắc đến từ Ả Rập\", họ hàng gần của người Phoenicia và Ai Cập.[2] Chính Bent cũng than rằng tên Solomon và Nữ hoàng Saba bị nhắc nhiều đến mức ông nghe là rùng mình.[2]",
+      "Tệ hơn là Richard Nicklin Hall, nhà báo trông coi phế tích cho chính quyền Rhodesia từ năm 1902 đến năm 1904, người viết về \"những người xây dựng Semit\".[3][1] Để tìm dấu vết của họ, Hall dọn bỏ những lớp đất có địa tầng dày khoảng 1 m đến 3,7 m, coi đó là rác của thời người bản xứ.[1] Một nghiên cứu năm 2013 gọi Đại Zimbabwe là \"di tích bị phá hoại\", vì những người đào đầu tiên đã hủy nhiều loại bằng chứng then chốt.[5]",
+      "## Bằng chứng nói gì",
+      "Năm 1905, nhà khảo cổ David Randall-MacIver kết luận những ngôi nhà trong tường đá \"chắc chắn là của người châu Phi trong mọi chi tiết\" và thuộc thời trung cổ.[1][4] Năm 1929, Gertrude Caton-Thompson đào lại, báo cáo trước Hội Khoa học Anh và viết lại trên tạp chí Antiquity.[4][9] Năm 1931, bà viết rằng mọi bằng chứng \"không đưa ra được một món nào\" trái với nguồn gốc Bantu và niên đại trung cổ.[1] Ít ai nhắc rằng chính bà vẫn gọi công trình là sản phẩm của \"một trí óc ấu trĩ\".[8]",
+      "Theo một chuỗi niên đại carbon phóng xạ công bố năm 2013, tường đá có lẽ bắt đầu được xây cuối thế kỷ 12 hoặc đầu thế kỷ 13, đạt đỉnh vào thế kỷ 14 và 15.[5] Giới khảo cổ nay thống nhất rằng người xây là tổ tiên những cộng đồng nói tiếng Shona.[9] Vì sao thành bị bỏ thì chưa chắc: thương mại dịch lên phía bắc, đất cạn kiệt, và truyền khẩu Shona nhắc chuyện thiếu muối.[1][8]",
+      "Trong thập niên 1960 và 1970, Rhodesia giữ quan điểm chính thức rằng người không phải da đen đã xây Đại Zimbabwe; Garlake và Roger Summers phải rời đi.[1][8] Paul Sinclair, nhà khảo cổ làm việc tại di tích, kể ông bị dọa mất việc nếu nói công khai người da đen đã xây nó, và không được nhắc tới niên đại carbon phóng xạ.[8]",
+      "## Tám con chim đá",
+      "Đại Zimbabwe còn để lại tám con chim tạc bằng đá xà phòng, cao 25 đến 50 cm, từng đứng trên các cột đá.[6][7] Có người cho đó là đại bàng bateleur, tiếng Shona gọi là chapungu.[7] Năm 1889, thợ săn Willi Posselt tách con đẹp nhất khỏi bệ rồi bán cho Cecil Rhodes.[6][7] Năm 1891, Bent đưa bốn con và một mảnh về bảo tàng ở Cape Town.[6]",
+      "Nửa dưới của một con khác được bán cho bảo tàng Berlin khoảng năm 1907, bị Hồng quân Liên Xô mang đi trong Thế chiến II, rồi lặng lẽ về Leipzig năm 1978.[6] Năm 2000, Quỹ Di sản Văn hóa Phổ đồng ý trả nó dưới dạng cho mượn vĩnh viễn, tức là vẫn giữ quyền sở hữu.[6] Ngày 6 tháng 5 năm 2004, hai nửa con chim được ghép lại tại di tích.[6]",
+      "Con chim của Posselt nằm lại trong dinh thự của Rhodes ở Cape Town, vì một đạo luật năm 1910 cấm chuyển nhượng đồ đạc trong đó.[7] Tháng 4 năm 2026, Nam Phi cho Zimbabwe mượn nó hai năm, sau 137 năm xa quê.[7] Hôm nay con chim đá đứng trên quốc kỳ Zimbabwe.[8] Cả một quốc gia mang tên thành phố mà suốt gần một thế kỷ, người cai trị nó không muốn thừa nhận là do người châu Phi xây."
+    ],
+    "verdict": "don",
+    "verdictNote": "Đại Zimbabwe do tổ tiên người nói tiếng Shona xây, chủ yếu từ thế kỷ 13 đến 15; chuyện người Phoenicia, vua Solomon hay Nữ hoàng Saba là giả thuyết thời thuộc địa, không có bằng chứng nào.",
+    "wiki": "vi:Đại_Zimbabwe",
+    "sources": [
+      {
+        "label": "Peter Tyson, Mysteries of Great Zimbabwe (NOVA, PBS)",
+        "url": "https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260801072529/https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "J. Theodore Bent, The Ruined Cities of Mashonaland (London, Longmans, Green and Co., 1892; bản in lại có lời tựa năm 1893 và 1895), Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/69067",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260811113732/https://gutenberg.org/ebooks/69067",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "R. N. Hall, Great Zimbabwe, Mashonaland, Rhodesia: An Account of Two Years' Examination Work in 1902-4 on Behalf of the Government of Rhodesia (London, 1905), Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/62501",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260815071203/https://www.gutenberg.org/ebooks/62501",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "G. Caton-Thompson, Zimbabwe, based on the British Association report (Antiquity, tập 3, số 12, tháng 12 năm 1929, tr. 424 đến 433)",
+        "url": "https://doi.org/10.1017/S0003598X0000377X",
+        "type": "nghiencuu"
+      },
+      {
+        "label": "Shadreck Chirikure, Mark Pollard, Munyaradzi Manyanga và Foreman Bandama, A Bayesian chronology for Great Zimbabwe: re-threading the sequence of a vandalised monument (Antiquity, tập 87, số 337, 2013)",
+        "url": "https://doi.org/10.1017/S0003598X00049516",
+        "type": "nghiencuu"
+      },
+      {
+        "label": "Caroline Renold, Anne Laure Bandle và Alessandro Chechi, Case Great Zimbabwe Bird: Zimbabwe and Prussia Cultural Heritage Foundation, Germany (Art-Law Centre, Đại học Genève, 2013)",
+        "url": "https://plone.unige.ch/art-adr/cases-affaires/great-zimbabwe-bird-2013-zimbabwe-and-prussia-cultural-heritage-foundation-germany/case-note-2013-great-zimbabwe-bird-2013-zimbabwe-and-germany",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20260313141930/https://plone.unige.ch/art-adr/cases-affaires/great-zimbabwe-bird-2013-zimbabwe-and-prussia-cultural-heritage-foundation-germany/case-note-2013-great-zimbabwe-bird-2013-zimbabwe-and-germany",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "BBC News, Zimbabwe's iconic stone birds were taken by colonialists. Finally, they're all back home (đăng lại trên MyJoyOnline, ngày 19 tháng 4 năm 2026)",
+        "url": "https://www.myjoyonline.com/zimbabwes-iconic-stone-birds-were-taken-by-colonialists-finally-theyre-all-back-home/",
+        "type": "baochi"
+      },
+      {
+        "label": "Wikipedia: Great Zimbabwe",
+        "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1387023761",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Gertrude Caton Thompson",
+        "url": "https://en.wikipedia.org/wiki/Gertrude_Caton_Thompson",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1388233030",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "images": [
+      {
+        "file": "File:The Great Zimbabwe Hill Complex.jpg",
+        "caption": "Cụm công trình trên đồi ở Đại Zimbabwe, phần cổ nhất của thành phố, chụp năm 2019. Tường đá được xếp nối vào những tảng granit tự nhiên trên đỉnh đồi.",
+        "credit": "Ảnh: Andrew Moore, Wikimedia Commons, CC BY-SA 2.0",
+        "alt": "Tường đá xám men theo các tảng granit lớn trên đỉnh đồi",
+        "color": true,
+        "img": "a0d934e1fed2",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      {
+        "file": "File:Wall of the great enclosure, Great Zimbabwe.JPG",
+        "caption": "Mặt ngoài bức tường Đại Vòng thành, chụp năm 2010. Từng lớp đá granit được đẽo gần vuông và xếp khan, không dùng vữa.",
+        "credit": "Ảnh: Jens Klinzing, Wikimedia Commons, CC BY 3.0",
+        "alt": "Bức tường đá cong xếp từng lớp ngay ngắn, cây cối phía trước",
+        "color": true,
+        "img": "c0d49ad759fd",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      {
+        "file": "File:Soapstone birds on pedestals.jpg",
+        "caption": "Hình vẽ những con chim đá xà phòng trên cột trong sách The Ruined Cities of Mashonaland của Theodore Bent, năm 1892. Bent đưa bốn con chim như thế về Cape Town.",
+        "credit": "Hình vẽ: James Theodore Bent, The Ruined Cities of Mashonaland (1892), Wikimedia Commons, phạm vi công cộng",
+        "alt": "Hình vẽ đen trắng mấy con chim đá đậu trên cột cao",
+        "img": "09ee14776bb0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Conical Tower - Great Enclosure IV (47561215932).jpg",
+        "caption": "Tháp hình nón trong Đại Vòng thành, cao khoảng 9 m, đường kính 5,5 m, chụp năm 2019. Như mọi bức tường ở đây, nó được xếp bằng đá granit, không dùng vữa.",
+        "credit": "Ảnh: Andrew Moore, Wikimedia Commons, CC BY-SA 2.0",
+        "alt": "Tháp đá hình nón đứng giữa hai bức tường cao",
+        "color": true,
+        "img": "bf00e8a2a18c",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    ],
+    "pull": "Mauch cắt một mẩu gỗ từ thanh dầm cửa, thấy nó đỏ, thơm, giống gỗ cây bút chì của mình, và kết luận đó là gỗ tuyết tùng Liban do người Phoenicia chở tới.",
+    "quote": {
+      "text": "không đưa ra được một món nào",
+      "by": "Gertrude Caton-Thompson (1931)"
+    },
+    "fact": "Bạn có biết: năm 1981, Nam Phi trả bốn con chim đá cho Zimbabwe vừa giành độc lập, đổi lấy một bộ sưu tập ong, ong bắp cày và kiến gồm khoảng 1.000 loài côn trùng của Bảo tàng Lịch sử Tự nhiên Zimbabwe.",
+    "fact_src": "https://www.myjoyonline.com/zimbabwes-iconic-stone-birds-were-taken-by-colonialists-finally-theyre-all-back-home/",
+    "ponder": "Khi một chính quyền đã quyết định trước câu trả lời, nhà khoa học còn có thể làm gì với bằng chứng của mình?",
+    "people": [
+      {
+        "name": "Karl Mauch",
+        "wiki": "en:Karl_Mauch",
+        "qid": "Q63312"
+      },
+      {
+        "name": "Theodore Bent",
+        "wiki": "en:Theodore_Bent",
+        "qid": "Q3523685"
+      },
+      {
+        "name": "Gertrude Caton-Thompson",
+        "wiki": "en:Gertrude_Caton_Thompson",
+        "qid": "Q276177"
+      },
+      {
+        "name": "Cecil Rhodes",
+        "wiki": "vi:Cecil_Rhodes",
+        "qid": "Q19825"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Đại Zimbabwe do tổ tiên những cộng đồng nói tiếng Shona xây, tường đá chủ yếu dựng từ thế kỷ 13 đến 15.",
+        "status": "chac"
+      },
+      {
+        "text": "Người Phoenicia, vua Solomon hay Nữ hoàng Saba đã xây Đại Zimbabwe.",
+        "status": "truyenthuyet"
+      },
+      {
+        "text": "Thanh gỗ Karl Mauch cắt ra năm 1871 là gỗ tuyết tùng Liban.",
+        "status": "truyenthuyet"
+      },
+      {
+        "text": "Chính quyền Rhodesia thập niên 1960 và 1970 ép giới khảo cổ không nói rằng người châu Phi đã xây Đại Zimbabwe.",
+        "status": "chac"
+      },
+      {
+        "text": "Lúc cực thịnh, Đại Zimbabwe có khoảng 18.000 đến 20.000 dân.",
+        "status": "tranhcai"
+      }
+    ],
+    "primary": {
+      "text": "Không một người nào trong số nhiều nhà điểm sách viết về công trình của tôi phê phán quan điểm khảo cổ của tôi về những di tích Nam Phi này; trái lại, tôi vẫn nhận được thư từ khắp nơi về đề tài này, khiến tôi càng tin chắc hơn bao giờ hết rằng những người tạo ra các phế tích này là một chủng tộc phương bắc đến từ Ả Rập, một chủng tộc lan tỏa khắp thế giới rộng hơn nhiều so với những gì ta hình dung hiện nay, rất gần với người Phoenicia và người Ai Cập, giỏi buôn bán, và về sau phát triển thành những dân tộc văn minh hơn của thế giới cổ đại.",
+      "by": "J. Theodore Bent",
+      "date": "Lời tựa lần tái bản thứ hai, ký ngày 26 tháng 5 năm 1893, hai năm sau khi ông đào ở Đại Zimbabwe",
+      "from": "Bản dịch của Nhật Ký Thám Hiểm từ nguyên văn tiếng Anh, The Ruined Cities of Mashonaland, bản Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/69067"
+    },
+    "museum": [
+      {
+        "name": "Di tích quốc gia Đại Zimbabwe và bảo tàng tại di tích",
+        "city": "Masvingo",
+        "url": "https://whc.unesco.org/en/list/364/"
+      }
+    ],
+    "life": {
+      "object": "những con chim đá Đại Zimbabwe",
+      "text": "Không ai biết tên những người thợ đã tạc tám con chim bằng đá xà phòng và dựng chúng trên các cột đá cao ngang người.[8] Bốn con từng đứng trong khu linh thiêng nhất của thành.[6] Với người Shona sống quanh phế tích, chúng vẫn là vật thiêng hàng thế kỷ sau khi thành bị bỏ.[6] Năm 1889, chính họ cầm súng và giáo ra phản đối khi Willi Posselt định mang con chim đi.[7] Theo lời Posselt kể, ông đưa chăn và \"những thứ khác\" để được đi, rồi giấu mấy con còn lại với ý định quay lại lấy.[7] Năm 2026, khi con chim cuối cùng về nước, giáo sư Shenjere-Nyabezi gọi đó là một cuộc trở về nhà về mặt tinh thần.[7]"
+    },
+    "updated": "2026-12-05",
+    "qid": "Q209217"
+  },
+  {
+    "id": "dao-phuc-sinh",
+    "title": "Đảo Phục Sinh: ai đã giết người Rapanui?",
+    "year": 1722,
+    "date": "04-05",
+    "place": "Rapa Nui (đảo Phục Sinh), Chile",
+    "lat": -27.12,
+    "lng": -109.35,
+    "kind": "bian",
+    "teaser": "Rapa Nui là bài học nổi tiếng về một dân tộc chặt cây cọ cuối cùng rồi tự diệt vong. Nhưng bộ gen cổ, ảnh vệ tinh và chuột Polynesia kể một chuyện khác: tai họa thật đến bằng tàu buôn nô lệ năm 1862.",
+    "story": [
+      "Chủ nhật Phục sinh năm 1722, ba con tàu Hà Lan của Jacob Roggeveen nhìn thấy một hòn đảo nhỏ giữa đông Thái Bình Dương. Ông đặt tên nó theo ngày lễ. Trong nhật ký, Roggeveen tả đất đai ở đây rất màu mỡ, có chuối, khoai, mía, nhưng không có cây to. Hơn hai thế kỷ sau, dòng chữ ấy thành một mảnh bằng chứng cho câu chuyện răn đời nổi tiếng nhất về môi trường: một dân tộc tự chặt hết rừng rồi tự diệt vong. Câu hỏi là câu chuyện ấy có đúng không.",
+      "## Câu chuyện \"tự sát sinh thái\"",
+      "Tháng 8 năm 1995, Jared Diamond viết trên tạp chí Discover một bài mang tên \"Easter's End\".[6] Ông đặt câu hỏi: họ đã nghĩ gì khi chặt cây cọ cuối cùng?[6] Diamond dẫn các ước tính dân số từ khoảng 7.000 đến 20.000 người.[6] Theo ông, phấn hoa cổ cho thấy rừng bị phá từ khoảng năm 800, và truyền khẩu của dân đảo đầy chuyện ăn thịt người.[6] Năm 2005, trong sách Collapse, ông gọi lịch sử đảo Phục Sinh là trường hợp gần nhất với một cuộc sụp đổ sinh thái \"thuần túy\".[7]",
+      "Các nhà di truyền học sau này tóm tắt thuyết \"ecocide\" như sau: dân đảo phá rừng, diệt muông thú để nuôi khoảng 15.000 người, rồi rơi vào nạn đói, chiến tranh, ăn thịt người, và sụp đổ vào thế kỷ 17.[1] Khi người châu Âu đến vào thế kỷ 18, họ ước tính chỉ còn 1.500 đến 3.000 người.[1] Nếu thuyết đúng, chỉ khoảng 10 đến 20% dân số đã sống sót.[1]",
+      "## Rừng cọ mất vì ai?",
+      "Không ai cãi rằng rừng đã mất. Ngay năm 1722, Roggeveen đã ghi rằng đảo không có cây to.[8] Câu hỏi là ai làm, và hậu quả ra sao. Nhà khảo cổ Terry Hunt và Carl Lipo cho rằng người Polynesia chỉ đến đảo khoảng năm 1200, muộn hơn nhiều so với niên đại cũ.[4][6] Đi cùng họ là chuột Polynesia. Không có thiên địch, đàn chuột tăng lên hàng triệu con chỉ trong vài năm.[4] Cây cọ trên đảo sống được tới 500 năm nhưng cần khoảng 70 năm mới ra quả, và chuột ăn hạt cọ.[4] Con người phát rừng để trồng khoai lang, còn đàn cừu của các trại chăn nuôi thế kỷ 19 có lẽ đã xóa nốt cây non.[4] Lipo tóm lại rằng đó là một sự mất mát đáng buồn của một khu rừng cọ, nhưng không phải là thảm họa đối với con người.[4]",
+      "Hai ông còn bác một mắt xích khác của câu chuyện: rằng dân đảo cần thân cây to để lăn tượng moai. Năm 2025, họ tổng hợp bằng chứng từ gần 1.000 bức tượng cho thuyết tượng được \"đi bộ\".[5] Trong thí nghiệm, 18 người dùng dây đung đưa một tượng mô phỏng nặng 4,35 tấn, đưa nó đi 100 m trong 40 phút.[5] Những con đường dẫn tượng rộng 4,5 m, mặt cắt lõm, hợp để giữ tượng thăng bằng khi đi.[5] Đây vẫn là một giả thuyết, nhưng nó không cần đến rừng.",
+      "## Vườn đá và những bộ gen",
+      "Năm 2024, hai nghiên cứu tấn công vào con số dân số lớn. Nghiên cứu thứ nhất đo \"vườn đá\", cách canh tác chính của dân đảo: rải đá lên mặt đất trũng để che gió và hơi muối, rồi trồng khoai lang và khoai môn giữa các hòn đá.[3] Nhóm của Dylan Davis dùng ảnh vệ tinh hồng ngoại sóng ngắn và học máy để dò khắp đảo.[3] Kết quả: vườn đá chỉ chiếm khoảng 188 mẫu Anh, tức khoảng 0,76 km², chưa tới nửa phần trăm diện tích đảo.[3] Một nghiên cứu năm 2013 từng ước tính từ 2,5% đến 12,5%.[3] Diện tích ấy nuôi được khoảng 2.000 người nếu chỉ ăn khoai lang, khoảng 3.000 nếu thêm cá và cây trồng khác, gần đúng con số người châu Âu thấy năm 1722.[3] Có nghiên cứu cũ từng đưa ra con số 17.500, thậm chí 25.000.[3]",
+      "Nghiên cứu thứ hai đọc bộ gen của 15 người Rapanui sống trong khoảng năm 1670 đến 1950, hài cốt giữ ở Bảo tàng Con người tại Paris.[1][2] Nhóm của Víctor Moreno-Mayar bác bỏ kịch bản dân số sụt mạnh trong thế kỷ 17.[1] Dữ liệu cho thấy một quần thể tăng đều từ thế kỷ 13 đến khi người châu Âu đến.[2] Một chi tiết bất ngờ: khoảng 10% bộ gen người Rapanui có nguồn gốc châu Mỹ bản địa, từ một lần gặp gỡ vào khoảng năm 1250 đến 1430.[1] Nghĩa là người Polynesia và người châu Mỹ đã gặp nhau trước Columbus, dù các tác giả chưa biết cuộc gặp diễn ra ở đâu.[1]",
+      "## Thảm họa thật đến bằng tàu",
+      "Cuộc sụp đổ có thật, nhưng nó đến từ bên ngoài. Cuối năm 1862, tàu buôn người từ cảng Callao của Peru bắt đầu đến đảo.[9] Ngày 23 tháng 12 năm ấy, một trận vây bắt chung giết khoảng mười người dân và trói khoảng 200 người khác.[9] Tổng cộng, các nhà nghiên cứu ước tính khoảng một phần ba dân đảo bị bắt đi.[1] Khoảng 90% số người bị bắt chết trong vòng hai năm.[9] Vua Maurata cũng chết ở Peru.[9]",
+      "Bị quốc tế lên án, Peru cho đưa một số người về.[1] Trong 470 người lên tàu hồi hương, khi tàu tới đảo chỉ 15 người còn sống.[9] Họ mang theo bệnh đậu mùa.[1][9] Dịch bệnh kéo dân số Rapa Nui xuống chỉ còn khoảng 110 người.[1] Đó mới là cái đáy thật, gần một thế kỷ rưỡi sau ngày Roggeveen đến.",
+      "Đảo Phục Sinh đã mất rừng, đó là sự thật. Nhưng theo những bằng chứng mới nhất, người Rapanui đã thích nghi với hòn đảo trơ trụi suốt nhiều thế kỷ, còn tai họa diệt gần hết họ thì đến từ những con tàu buôn người."
+    ],
+    "verdict": "don",
+    "verdictNote": "Rừng cọ trên đảo mất thật, do cả con người lẫn chuột; nhưng cuộc sụp đổ dân số trước khi người châu Âu đến bị bộ gen cổ và số liệu vườn đá bác bỏ, còn thảm họa có thật là nạn bắt nô lệ và đậu mùa thập niên 1860.",
+    "wiki": "vi:Đảo_Phục_Sinh",
+    "sources": [
+      {
+        "label": "J. Víctor Moreno-Mayar, Bárbara Sousa da Mota và cộng sự, Ancient Rapanui genomes reveal resilience and pre-European contact with the Americas (Nature, tập 633, 2024)",
+        "url": "https://doi.org/10.1038/s41586-024-07881-4",
+        "type": "nghiencuu"
+      },
+      {
+        "label": "ScienceDaily (theo Đại học Copenhagen), Ancient DNA from Rapa Nui (Easter Island) refutes the population collapse theory (ngày 11 tháng 9 năm 2024)",
+        "url": "https://sciencedaily.com/releases/2024/09/240911112147.htm",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261124072522/https://sciencedaily.com/releases/2024/09/240911112147.htm",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "University of Arizona News, Study challenges popular idea that Easter Islanders committed 'ecocide' (ngày 21 tháng 6 năm 2024), về nghiên cứu của Dylan Davis và cộng sự trên Science Advances",
+        "url": "https://news.arizona.edu/news/study-challenges-popular-idea-easter-islanders-committed-ecocide",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260316020116/https://news.arizona.edu/news/study-challenges-popular-idea-easter-islanders-committed-ecocide",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Jennifer Micale, Binghamton News, What happened to Easter Island's trees? New research has an answer (ngày 18 tháng 11 năm 2025), về nghiên cứu của Terry Hunt và Carl Lipo trên Journal of Archaeological Science",
+        "url": "https://www.binghamton.edu/news/story/5910/what-happened-to-easter-islands-trees-new-research-has-an-answer",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260516110519/https://www.binghamton.edu/news/story/5910/what-happened-to-easter-islands-trees-new-research-has-an-answer",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Binghamton News, Easter Island's statues actually walked, and physics backs it up (ngày 7 tháng 10 năm 2025)",
+        "url": "https://www.binghamton.edu/news/story/5830/easter-islands-statues-actually-walked-and-physics-backs-it-up",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261119122458/https://www.binghamton.edu/news/story/5830/easter-islands-statues-actually-walked-and-physics-backs-it-up",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Jared Diamond, Easter's End (Discover, tháng 8 năm 1995)",
+        "url": "https://www.discovermagazine.com/planet-earth/easters-end",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20250519145705/https://www.discovermagazine.com/planet-earth/easters-end",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Keith Kloor, The Demise of Easter Island's Eco-Collapse Parable (Discover, ngày 22 tháng 1 năm 2014)",
+        "url": "https://discovermagazine.com/environment/the-demise-of-easter-islands-eco-collapse-parable",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20250713045245/https://www.discovermagazine.com/environment/the-demise-of-easter-islands-eco-collapse-parable",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Jacob Roggeveen, trích nhật ký chính thức năm 1722, trong Bolton Glanvill Corney (dịch và biên tập), The Voyage of Captain Don Felipe González ... to Easter Island in 1770-1 (Hakluyt Society, 1908)",
+        "url": "https://archive.org/details/voyagecaptaindo00unkngoog",
+        "type": "goc"
+      },
+      {
+        "label": "EBSCO Research Starters, Slave Traders and Easter Island",
+        "url": "https://www.ebsco.com/research-starters/history/slave-traders-and-easter-island",
+        "type": "bachkhoa",
+        "archive": "https://web.archive.org/web/20260907181858/https://www.ebsco.com/research-starters/history/slave-traders-and-easter-island",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "images": [
+      {
+        "file": "File:Ahu Tongariki.jpg",
+        "caption": "Sáu trong số 15 tượng moai trên bệ Ahu Tongariki, chụp năm 2006. Những bức tượng này là lý do người ta hỏi: một hòn đảo nhỏ đã nuôi bao nhiêu người để dựng được chúng?",
+        "credit": "Ảnh: Rivi, Wikimedia Commons, CC BY-SA 3.0",
+        "alt": "Hàng tượng đá khổng lồ đứng trên bệ, quay lưng ra biển",
+        "color": true,
+        "img": "3d16fe1b2306",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "File:Hodges easter-island.jpg",
+        "caption": "\"Quang cảnh các tượng đài trên đảo Phục Sinh\", tranh của William Hodges, họa sĩ đi theo chuyến thám hiểm thứ hai của James Cook, vẽ trong những năm 1774 đến 1777. Quanh tượng chỉ có đá tảng, cỏ thấp và vài bụi cây, không thấy một khu rừng nào.",
+        "credit": "Tranh: William Hodges, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Bốn tượng đá đội mũ đỏ trên bệ, đá tảng và đầu lâu phía trước",
+        "color": true,
+        "auth": "doisau",
+        "img": "af8291de1312",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Rano Raraku quarry.jpg",
+        "caption": "Sườn ngoài núi lửa Rano Raraku, mỏ đá chính nơi đẽo các tượng moai, với nhiều tượng còn dang dở. Từ đây tượng được đưa đi khắp đảo, theo Hunt và Lipo là bằng cách \"đi bộ\".",
+        "credit": "Ảnh: Rivi, Wikimedia Commons, CC BY-SA 3.0",
+        "alt": "Sườn đồi cỏ với nhiều đầu tượng đá nhô lên rải rác",
+        "color": true,
+        "img": "063898d986ca",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "File:Île de Pâques 1872 by Pierre Loti.jpg",
+        "caption": "Bản in lại tranh màu nước của nhà văn Pierre Loti, ghi ngày 7 tháng 1 năm 1872, khoảng 5 giờ sáng: người Rapanui xăm mình ngồi giữa những tượng moai đổ. Loti đến đảo chưa đầy mười năm sau các chuyến tàu bắt nô lệ Peru; tranh là cái nhìn lãng mạn của một người châu Âu, không phải ảnh chụp.",
+        "credit": "Tranh: Pierre Loti, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Người xăm mình ngồi giữa tượng đá đổ và đầu lâu bên bờ biển",
+        "auth": "bansao",
+        "img": "7790962554ab",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "pull": "Lipo tóm lại rằng đó là một sự mất mát đáng buồn của một khu rừng cọ, nhưng không phải là thảm họa đối với con người.",
+    "fact": "Bạn có biết: Roggeveen gọi hòn đảo là Paasch Eyland, \"đảo Phục Sinh\", chỉ vì đoàn tàu của ông nhìn thấy nó đúng vào ngày lễ Phục Sinh.",
+    "fact_src": "https://archive.org/details/voyagecaptaindo00unkngoog",
+    "quote": {
+      "text": "một sự mất mát đáng buồn của một khu rừng cọ, nhưng không phải là thảm họa đối với con người",
+      "by": "Carl Lipo"
+    },
+    "ponder": "Khi một câu chuyện răn đời quá hay, ta có còn đủ tò mò để kiểm tra xem nó có thật không?",
+    "people": [
+      {
+        "name": "Jacob Roggeveen",
+        "wiki": "en:Jacob_Roggeveen",
+        "qid": "Q243375"
+      },
+      {
+        "name": "Jared Diamond",
+        "wiki": "vi:Jared_Diamond",
+        "qid": "Q205772"
+      },
+      {
+        "name": "Terry Hunt",
+        "wiki": "en:Terry_L._Hunt",
+        "qid": "Q107910013"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Rừng cọ trên đảo đã gần như biến mất trước khi người châu Âu đến năm 1722.",
+        "status": "chac"
+      },
+      {
+        "text": "Chính người dân đảo, một mình, đã chặt hết rừng.",
+        "status": "tranhcai"
+      },
+      {
+        "text": "Dân số Rapa Nui sụp đổ trong thế kỷ 17 vì phá rừng, trước khi người châu Âu đến.",
+        "status": "truyenthuyet"
+      },
+      {
+        "text": "Tượng moai được \"đi bộ\" bằng dây thừng chứ không lăn trên thân cây.",
+        "status": "tranhcai"
+      },
+      {
+        "text": "Nạn bắt nô lệ Peru năm 1862 và 1863 cùng dịch đậu mùa kéo dân số xuống khoảng 110 người.",
+        "status": "chac"
+      }
+    ],
+    "primary": {
+      "text": "Nor can the aforementioned land be termed sandy, because we found it not only not sandy but on the contrary exceedingly fruitful, producing bananas, potatoes, sugar-cane of remarkable thickness, and many other kinds of the fruits of the earth; although destitute of large trees and domestic animals, except poultry. This place, as far as its rich soil and good climate are concerned, is such that it might be made into an earthly Paradise, if it were properly worked and cultivated; which is now only done in so far as the Inhabitants are obliged to for the maintenance of life.",
+      "by": "Jacob Roggeveen",
+      "date": "Tháng 4 năm 1722, trong những ngày đoàn tàu ở đảo",
+      "from": "Nhật ký chính thức của Roggeveen, bản dịch tiếng Anh của Bolton Glanvill Corney trong The Voyage of Captain Don Felipe González (Hakluyt Society, 1908), phạm vi công cộng",
+      "url": "https://archive.org/details/voyagecaptaindo00unkngoog"
+    },
+    "debate": [
+      {
+        "view": "Dân đảo phá rừng để nuôi một dân số lớn và dựng tượng, rồi rơi vào đói kém, chiến tranh và sụp đổ trước khi người châu Âu đến.",
+        "who": "Jared Diamond (Discover 1995, sách Collapse 2005)",
+        "src": "https://www.discovermagazine.com/planet-earth/easters-end"
+      },
+      {
+        "view": "Rừng mất vì cả chuột lẫn người, nhưng dân đảo thích nghi được; dân số chỉ vài nghìn người và không có cuộc sụp đổ nào trước năm 1722.",
+        "who": "Terry Hunt và Carl Lipo; nhóm Dylan Davis (2024)",
+        "src": "https://news.arizona.edu/news/study-challenges-popular-idea-easter-islanders-committed-ecocide"
+      },
+      {
+        "view": "Bộ gen của 15 người Rapanui cổ không cho thấy dân số sụt mạnh trong thế kỷ 17; cú sốc dân số lớn là sau nạn bắt nô lệ thập niên 1860.",
+        "who": "J. Víctor Moreno-Mayar và cộng sự (Nature, 2024)",
+        "src": "https://doi.org/10.1038/s41586-024-07881-4"
+      }
+    ],
+    "museum": [
+      {
+        "name": "Bảo tàng Nhân học Padre Sebastián Englert",
+        "city": "Hanga Roa, Rapa Nui",
+        "url": "https://www.museorapanui.gob.cl/"
+      }
+    ],
+    "life": {
+      "object": "15 bộ hài cốt ở Paris",
+      "text": "Mười lăm người Rapanui trong nghiên cứu năm 2024 không có tên. Mười một người được Alphonse Pinart thu năm 1877, bốn người còn lại do Alfred Métraux thu năm 1935.[1] Hài cốt đến từ vịnh La Pérouse và Vaihou.[1] Họ nằm trong kho của Bảo tàng Lịch sử Tự nhiên Quốc gia Pháp, ở Bảo tàng Con người tại Paris.[1] Để lấy ADN, nhóm nghiên cứu dùng răng rụng của bốn người, và 60 đến 120 mg bột xương tai của mười một người kia.[1] Không có hai người nào là họ hàng gần của nhau.[1] Hai ủy ban của cộng đồng Rapanui đã nghe trình bày và bỏ phiếu đồng ý cho nghiên cứu.[1] Kết quả cho thấy họ gần nhất với người Rapanui ngày nay, điều sẽ giúp việc đưa hài cốt về đảo.[1]"
+    },
+    "updated": "2026-12-05",
+    "qid": "Q14452"
+  },
+  {
+    "id": "ly-long-tuong",
+    "title": "Lý Long Tường: hoàng tử nhà Lý ở Cao Ly, câu chuyện của một cuốn gia phả",
+    "year": 1226,
+    "place": "Ongjin, Hwanghae, Triều Tiên",
+    "lat": 37.93,
+    "lng": 125.36,
+    "kind": "bian",
+    "teaser": "Một dòng họ Hàn Quốc tin rằng tổ tiên mình là hoàng tử nhà Lý vượt biển sang Cao Ly năm 1226 và đánh thắng quân Mông Cổ. Câu chuyện đến từ một cuốn gia phả in năm 1921; sử Việt lẫn sử Cao Ly đều không chép.",
+    "story": [
+      "Năm 1994, một kỹ sư người Hàn Quốc tên Lee Chang-geun đến đền Đô ở làng Đình Bảng, Bắc Ninh, nơi thờ tám vị vua nhà Lý, để thắp hương bái tổ. Ông nói mình là hậu duệ đời thứ 31 của Lý Thái Tổ, và người Việt gọi ông bằng tên Lý Xương Căn. Ông tìm về theo dấu một người tổ tên là Lý Long Tường, hoàng tử nhà Lý được kể là đã vượt biển sang Cao Ly năm 1226. Báo chí hai nước đã kể câu chuyện ấy nhiều lần. Ít ai hỏi nó được chép trong sách nào.",
+      "## Câu chuyện mà dòng họ kể",
+      "Phiên bản quen thuộc như sau. Lý Long Tường là con thứ bảy của vua Lý Anh Tông, sinh năm 1174.[9] Năm 1226, sau khi họ Trần đoạt ngôi, ông đem gia thuộc lên thuyền rời Đại Việt. Đoàn thuyền gặp bão phải ghé Đài Loan, nơi con trai ông là Lý Long Hiền ốm nặng nên ở lại.[9] Thuyền đi tiếp lên phía bắc, đến bờ biển Hwanghae ở phía tây bán đảo Triều Tiên, nay thuộc Bắc Triều Tiên.[9] Vua Cao Ly cho ông đất ở, mang họ Lý, tiếng Hàn đọc là Yi hoặc Lee. Tên Hàn của ông là Yi Yong-sang.[8][9]",
+      "Phần kịch tính nhất là chuyện đánh Mông Cổ. Theo lời kể, năm 1253 quân Mông Cổ đánh vào Hwanghae cả đường biển lẫn đường bộ. Lý Long Tường khi ấy đã ngoài 70, dạy dân làng và lính Cao Ly cách đánh của Đại Việt, giữ vùng này suốt năm tháng cho đến khi quân Mông Cổ phải hàng.[4] Nơi quân Mông Cổ đầu hàng được gọi là Thụ hàng môn, nghĩa là \"cửa nhận hàng\".[4] Vua Cao Ly đổi tên Trấn Sơn thành Hoa Sơn và phong ông làm tướng quân Hoa Sơn.[4] Từ đó dòng họ mang tên Lý Hoa Sơn, tiếng Hàn là Hwasan Lee.",
+      "## Sử sách hai nước chép gì",
+      "Đại Việt sử ký toàn thư chép khá kỹ những năm cuối nhà Lý, nhưng trong các quyển ấy không có cái tên Long Tường.[1][2] Toàn thư có nhắc con trưởng của Lý Anh Tông là Long Xưởng, bị phế làm thường dân năm 1174, và Long Cán, con thứ sáu, về sau lên ngôi tức Lý Cao Tông.[1]",
+      "Toàn thư cũng cho thấy vì sao một người họ Lý có lý do để ra đi. Năm 1226, Trần Thủ Độ giết Lý Huệ Tông ở chùa Chân Giáo.[2] Mùa đông năm 1232, theo Toàn thư, Thủ Độ ngầm đào hố sâu, dựng nhà lên trên, đợi tôn thất họ Lý về lễ tổ ở Thái Đường, Hoa Lâm uống rượu say thì giật máy chôn sống cả.[2] Cũng năm ấy, nhà Trần ban lệnh kiêng húy: vì tổ nhà Trần tên là Lý, họ Lý phải đổi thành họ Nguyễn, \"cũng để dứt lòng dân mong nhớ họ Lý\".[2] Nhưng ngay dưới chuyện chôn sống, chính Toàn thư ghi một lời chú: đời sau vẫn còn tướng họ Lý, sử gia Phan Phu Tiên lại không chép việc này, nên \"chưa chắc đã có\", chỉ tạm ghi vào.[2]",
+      "Phía Cao Ly cũng im lặng. Cao Ly sử, bộ chính sử về triều Cao Ly, không nhắc đến việc Yi Yong-sang định cư hay đánh Mông Cổ.[3] Vậy câu chuyện từ đâu ra?",
+      "## Một cuốn gia phả in năm 1921",
+      "Năm 2014, nhà nghiên cứu Heo In-uk đăng trên tạp chí Baeksan Hakbo một bài khảo sát chính văn bản gốc của câu chuyện: truyện Hoa Sơn quân trong bộ Hoa Sơn Lý thị thế phả, tức gia phả họ Lý Hoa Sơn.[3] Ông chỉ ra ba vấn đề. Gia phả được hoàn thành vào cuối thời Triều Tiên và chỉ được in năm 1921. Phần kể chuyện bên Việt Nam có chỗ không khớp với Toàn thư. Còn việc định cư và chiến công thời vua Cao Tông của Cao Ly thì không thấy trong Cao Ly sử.[3]",
+      "Heo In-uk không bác bỏ hẳn. Theo ông, truyền thuyết về việc định cư đã có từ trước năm 1700, và phần chuyện đánh Mông Cổ, đặt cạnh Cao Ly sử, có thể giúp hiểu thêm vài sự kiện của cuộc chiến. Nhưng ông khuyên phải dùng thận trọng, vì người biên soạn đời sau có thể đã thêm thắt.[3] Theo báo Thanh Niên, năm 1711 có một tấm bia ghi công Lý Long Tường được dựng ở Thụ hàng môn.[4] Nếu đúng niên đại ấy, tấm bia vẫn ra đời sau trận đánh hơn bốn trăm năm. Như vậy, gốc Việt của dòng họ là một truyền thống có từ lâu, nhưng chưa có sử liệu đương thời nào xác nhận.",
+      "## Từ Bonghwa về Đình Bảng",
+      "Dù gốc tích chưa kiểm chứng được, dòng họ thì có thật. Theo trang tin của Chính phủ Hàn Quốc, con trai thứ hai của Yi Yong-sang được cử làm quan ở Andong, và con cháu lập làng ở Andong và Bonghwa, tỉnh Gyeongsang Bắc.[8] Một hội viên dòng họ cho biết họ Lý Hoa Sơn ở Hàn Quốc có khoảng 2.700 người.[5]",
+      "Lý Xương Căn sinh năm 1958 ở Seoul. Năm 1967, khi báo chí Hàn Quốc lần đầu viết về hậu duệ họ Lý, ông khoảng mười tuổi.[6] Hàn Quốc và Việt Nam lập quan hệ ngoại giao ngày 22 tháng 12 năm 1992. Năm 1994, ông về đền Đô bái tổ.[6][7] Năm 2000, ông bán tài sản ở Hàn Quốc, đưa vợ con sang Việt Nam sinh sống.[6] Năm 2010, gia đình ông được nhập quốc tịch Việt Nam.[9] Ở Bonghwa, chính quyền huyện đang làm dự án \"K-Vietnam Valley\", dự kiến đầu tư khoảng 200 tỷ won đến năm 2033.[8]",
+      "Dòng họ Lý Hoa Sơn và những chuyến về Đình Bảng là có thật; còn chuyến vượt biển năm 1226 và trận Ongjin năm 1253, đến nay chỉ có một cuốn gia phả in năm 1921 làm chỗ dựa."
+    ],
+    "verdict": "chuaro",
+    "verdictNote": "Dòng họ Lý Hoa Sơn, gia phả của họ và những chuyến về Đình Bảng là có thật; chuyến vượt biển năm 1226 chỉ có trong gia phả in năm 1921, còn trận thắng Mông Cổ năm 1253 là truyền thuyết dòng họ, không có trong Toàn thư hay Cao Ly sử.",
+    "wiki": "vi:Lý_Long_Tường",
+    "sources": [
+      {
+        "label": "Đại Việt sử ký toàn thư, Bản kỷ quyển 4, Lý Anh Tông và Lý Cao Tông (nguyên văn chữ Hán, Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E5%9B%9B",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20250901015355/https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E5%9B%9B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Đại Việt sử ký toàn thư, Bản kỷ quyển 5, Trần Thái Tông (nguyên văn chữ Hán, Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%94",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20251214140031/https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%94",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Heo In-uk (허인욱), Examination on the Records Relevant to 'Hwasan Yi Clan' Yi Yong-sang's Goryeo settlement under King Gojong's Reign, Baeksan Hakbo số 100 (tháng 12 năm 2014), tr. 423 đến 456 (tóm tắt trên Kyobo Scholar)",
+        "url": "https://scholar.kyobobook.co.kr/article/detail/4010024708402",
+        "type": "nghiencuu"
+      },
+      {
+        "label": "Kiều Mai Sơn, Gần 8 thế kỷ vọng cố hương (Kỳ 2): Lý Long Tường chống quân Mông Cổ xâm lược Cao Ly (Thanh Niên, 2015)",
+        "url": "https://thanhnien.vn/gan-8-the-ky-vong-co-huong-ky-2-ly-long-tuong-chong-quan-mong-co-xam-luoc-cao-ly-185514350.htm",
+        "type": "baochi"
+      },
+      {
+        "label": "Trong Giap, Korean descendants of Vietnamese king ripped apart for 70 years (VnExpress International, 21 tháng 6 năm 2018)",
+        "url": "https://e.vnexpress.net/news/news/korean-descendants-of-vietnamese-king-ripped-apart-for-70-years-3763322.html",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20251014100701/https://e.vnexpress.net/news/news/korean-descendants-of-vietnamese-king-ripped-apart-for-70-years-3763322.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Sade Ho, Hậu duệ vua Lý - Lý Xương Căn: Hành trình về cố quốc sau hơn 800 năm (Tatler Asia, 14 tháng 5 năm 2025)",
+        "url": "https://www.tatlerasia.com/power-purpose/impact/ly-xuong-can-descedant-of-king-ly-thai-to-return-to-vietnam-journey-vn",
+        "type": "baochi"
+      },
+      {
+        "label": "Liên hiệp các tổ chức hữu nghị Việt Nam (VUFO), theo Thời Đại: Hậu duệ dòng họ Lý Hoa Sơn tại Hàn Quốc tìm về nguồn cội (2017)",
+        "url": "https://www.vufo.org.vn/Hau-due-dong-ho-Ly-Hoa-Son-tai-Han-Quoc-tim-ve-nguon-coi-25-2876.html?lang=vn",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20190504221406/https://vufo.org.vn:80/Hau-due-dong-ho-Ly-Hoa-Son-tai-Han-Quoc-tim-ve-nguon-coi-25-2876.html?lang=vn",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Park Hye Ri, Provincial valley to mark 1,000 years of relations with Vietnam (Korea.net, 1 tháng 9 năm 2025)",
+        "url": "https://www.korea.net/NewsFocus/Society/view?articleId=278081",
+        "type": "baochi"
+      },
+      {
+        "label": "Wikipedia: Lý Long Tường",
+        "url": "https://en.wikipedia.org/wiki/L%C3%BD_Long_T%C6%B0%E1%BB%9Dng",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1383792204",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "images": [
+      {
+        "file": "File:Đền_Đô_Đình_Bảng.jpeg",
+        "caption": "Đền Đô ở làng Đình Bảng, Bắc Ninh, nơi thờ tám vị vua nhà Lý, ảnh chụp năm 2015. Đây là nơi Lý Xương Căn về thắp hương bái tổ năm 1994.",
+        "credit": "Ảnh: Truongson78, Wikimedia Commons, CC BY-SA 4.0",
+        "alt": "Nghi môn mái ngói cong, rồng đá hai bên bậc, sân gạch đỏ ướt mưa",
+        "color": true,
+        "img": "d034c9ac9fa9",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "File:Complete_Annals_of_Great_Viet,_University_of_Tokyo_2014-03-08.jpg",
+        "caption": "Bộ Đại Việt sử ký toàn thư bản hiệu đính ba tập do Trần Kinh Hòa biên soạn, Đại học Tokyo xuất bản. Các quyển chép cuối đời Lý và đầu đời Trần không có cái tên Lý Long Tường.",
+        "credit": "Ảnh: 林浩生, Wikimedia Commons, CC BY-SA 3.0",
+        "alt": "Ba tập sách bìa xám, gáy in tên Đại Việt sử ký toàn thư bằng chữ Hán",
+        "color": true,
+        "img": "3856e8df79c4",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    ],
+    "pull": "Nhưng ngay dưới chuyện chôn sống, chính Toàn thư ghi một lời chú: đời sau vẫn còn tướng họ Lý, sử gia Phan Phu Tiên lại không chép việc này, nên \"chưa chắc đã có\", chỉ tạm ghi vào.",
+    "quote": {
+      "text": "cũng để dứt lòng dân mong nhớ họ Lý",
+      "by": "Đại Việt sử ký toàn thư"
+    },
+    "fact": "Bạn có biết: theo truyền thuyết của dòng họ, mộ Lý Long Tường nằm dưới chân một ngọn núi gần Bàn Môn Điếm, làng đình chiến giữa hai miền Triều Tiên ngày nay.",
+    "fact_src": "https://en.wikipedia.org/wiki/L%C3%BD_Long_T%C6%B0%E1%BB%9Dng",
+    "ponder": "Một cuốn gia phả in sau sự kiện gần bảy thế kỷ có thể làm nên lịch sử của một dòng họ, nhưng có đủ để viết lại lịch sử của hai quốc gia không?",
+    "people": [
+      {
+        "name": "Lý Long Tường",
+        "wiki": "vi:Lý_Long_Tường",
+        "qid": "Q704432"
+      },
+      {
+        "name": "Lý Anh Tông",
+        "wiki": "vi:Lý_Anh_Tông",
+        "qid": "Q705869"
+      },
+      {
+        "name": "Trần Thủ Độ",
+        "wiki": "vi:Trần_Thủ_Độ",
+        "qid": "Q712473"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Hoàng tử Lý Long Tường rời Đại Việt sang Cao Ly năm 1226 và lập ra họ Lý Hoa Sơn.",
+        "status": "tranhcai"
+      },
+      {
+        "text": "Năm 1253, Lý Long Tường giữ Hwanghae năm tháng và buộc quân Mông Cổ đầu hàng ở Thụ hàng môn.",
+        "status": "truyenthuyet"
+      },
+      {
+        "text": "Câu chuyện chép trong gia phả họ Lý Hoa Sơn in năm 1921, không có trong Toàn thư hay Cao Ly sử.",
+        "status": "chac"
+      },
+      {
+        "text": "Năm 1232, nhà Trần buộc họ Lý đổi thành họ Nguyễn để kiêng húy.",
+        "status": "chac"
+      },
+      {
+        "text": "Năm 1994, Lý Xương Căn về đền Đô bái tổ; năm 2010 gia đình ông nhập quốc tịch Việt Nam.",
+        "status": "chac"
+      }
+    ],
+    "primary": {
+      "text": "Mùa hạ, tháng 6, ban quốc húy và miếu húy. Nguyên Tổ [tổ nhà Trần] tên húy là Lý, nhân đó đổi họ Lý của triều trước thành họ Nguyễn, cũng để dứt lòng dân mong nhớ họ Lý. [...] Trần Thủ Độ giết hết tôn thất họ Lý. [...] Mùa đông năm ấy, các người họ Lý về lễ tiên hậu ở Thái Đường, Hoa Lâm; Thủ Độ ngầm đào hố sâu, dựng nhà lên trên, đợi khi rượu say thì giật máy chôn sống cả. [Lời chú: Xét đời Trần Anh Tông vẫn còn tướng thuộc họ Lý, vả lại Phan Phu Tiên không chép việc này, chưa chắc đã có, tạm ghi vào.]",
+      "by": "Ngô Sĩ Liên và các sử thần đời Lê (soạn Đại Việt sử ký toàn thư)",
+      "date": "Soạn năm 1479; chép sự kiện năm 1232, tức khoảng hai thế kỷ rưỡi sau",
+      "from": "Bản dịch của Nhật Ký Thám Hiểm từ nguyên văn chữ Hán Đại Việt sử ký toàn thư, Bản kỷ quyển 5, năm Nhâm Thìn, bản Wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%94"
+    },
+    "debate": [
+      {
+        "view": "Gia phả hoàn thành cuối thời Triều Tiên, in năm 1921, có chỗ lệch với Toàn thư và không được Cao Ly sử xác nhận; chỉ nên dùng làm tư liệu bổ trợ, thận trọng với phần thêm thắt của đời sau.",
+        "who": "Heo In-uk, tạp chí Baeksan Hakbo số 100 (2014)",
+        "src": "https://scholar.kyobobook.co.kr/article/detail/4010024708402"
+      },
+      {
+        "view": "Truyền thống dòng họ, tấm bia năm 1711 ở Thụ hàng môn và ký ức truyền đời cho thấy hoàng tử nhà Lý đã định cư và đánh Mông Cổ ở Hwanghae.",
+        "who": "Dòng họ Lý Hoa Sơn, theo loạt bài của Kiều Mai Sơn trên báo Thanh Niên (2015)",
+        "src": "https://thanhnien.vn/gan-8-the-ky-vong-co-huong-ky-2-ly-long-tuong-chong-quan-mong-co-xam-luoc-cao-ly-185514350.htm"
+      }
+    ],
+    "life": {
+      "object": "gia phả họ Lý Hoa Sơn",
+      "text": "Trong dòng họ Lý Hoa Sơn, ông Lee Young-taek thuộc đời thứ 28.[5] Ông sinh năm 1903 ở miền bắc bán đảo Triều Tiên. Thời chiến tranh Triều Tiên, ông chạy vào nam cùng vợ, con trai Lee Sang-hyup và con gái út.[5] Một cô con gái khác, Soon Nyeo, ở lại miền bắc để chăm một người bà đã 80 tuổi.[5] Ông mất ở Incheon cuối năm 1978, không gặp lại con.[5] Cháu nội ông, Lee Hoon, đã tìm người cô ấy suốt hai mươi năm: qua truyền hình, qua Hội Chữ thập đỏ, và trả 6.500 đô la cho một người môi giới ở Trung Quốc, đều không có kết quả.[5] Theo Lee Hoon, trong khoảng 2.700 người họ Lý Hoa Sơn ở Hàn Quốc, chừng 1.200 người thuộc các gia đình ly tán.[5]"
+    },
+    "updated": "2026-12-05",
+    "qid": "Q704432"
+  },
+  {
+    "id": "machu-picchu",
+    "title": "Machu Picchu: Bingham có thật sự \"khám phá\" thành phố Inca?",
+    "year": 1911,
+    "date": "07-24",
+    "place": "Machu Picchu, Peru",
+    "lat": -13.1631,
+    "lng": -72.545,
+    "kind": "khampha",
+    "teaser": "Ngày 24 tháng 7 năm 1911, Hiram Bingham leo lên Machu Picchu và được ghi vào sách là người khám phá. Nhưng một nông dân dẫn đường cho ông, hai gia đình đang trồng ngô trên ruộng bậc thang, và trên tường đá đã có sẵn một cái tên viết từ năm 1902.",
+    "story": [
+      "Sáng ngày 24 tháng 7 năm 1911, hẻm núi Urubamba mưa phùn lạnh, và nông dân Melchor Arteaga không muốn leo núi. Hiram Bingham, giảng viên sử Mỹ Latinh của Đại học Yale, trả ông một sol, và Arteaga nhận lời dẫn đường. Vài giờ sau, Bingham đứng giữa những bức tường đá phủ rêu của Machu Picchu, và sách vở ghi ông là người \"khám phá\" nó. Nhưng khi ông tới, trên núi đã có người ở.",
+      "## Ai đã ở đó trước Bingham",
+      "Bingham tự kể buổi sáng ấy trong cuốn Inca Land, in năm 1922. Một sol, ông ghi, bằng ba, bốn lần tiền công một ngày ở vùng ấy.[1] Qua sông trên mấy khúc gỗ buộc dây leo, Bingham thú nhận mình phải bò bằng tay và đầu gối.[1] Leo dốc hơn một giờ, họ tới một túp lều cỏ. Hai nông dân bản địa tên Richarte và Alvarez mời khách nước mát và khoai lang luộc.[1] Qua lời phiên dịch của trung sĩ cảnh sát Carrasco, Bingham biết họ đã sống trên các ruộng bậc thang cổ này bốn năm.[1] Người dẫn Bingham đi xem phế tích là một cậu bé.[1][2]",
+      "Bingham cũng không tự tìm ra đường. Theo nhà địa lý Daniel Gade, tháng 1 năm 1911, Albert Giesecke, hiệu trưởng người Mỹ của Đại học Cuzco, đi ngựa qua Mandor Pampa và nghe chính Arteaga kể về những ngôi nhà đá trên núi.[2] Tháng 7, Giesecke kể lại cho Bingham.[2] Gade cho rằng nhờ biết trước phải hỏi ai, Bingham sắp xếp được một cuộc khám phá của riêng mình: các thành viên khác trong đoàn được cử đi nơi khác.[2] Đó là suy luận của Gade.",
+      "## Dòng chữ than năm 1902",
+      "Một bức ảnh Bingham chụp hôm ấy ở đền Ba Cửa Sổ cho thấy, trên ô cửa quay về phía đỉnh Huayna Picchu, một dòng chữ viết bằng than, ghi tên Lizárraga và tháng 7 năm 1902.[3] Agustín Lizárraga là người thuê đất ngay dưới cầu San Miguel.[1] Theo các bản tiểu sử, hôm sau Bingham ghi vào sổ tay rằng Lizárraga là người khám phá Machu Picchu.[7]",
+      "Inca Land cũng gọi Lizárraga là người Peru thời nay đầu tiên viết tên lên tường đá Machu Picchu.[1] Sách còn chép rằng năm 1875, nhà thám hiểm Pháp Charles Wiener đã nghe nói ở Ollantaytambo về phế tích \"Huaina-Picchu hay Matcho-Picchu\", nhưng không tìm được đường lên.[1] Lạ là cùng cuốn sách, có trang ghi Lizárraga tới đó lần đầu năm 1904, có trang ghi năm 1902.[1]",
+      "Lizárraga chết đuối ở sông Urubamba tháng 2 năm 1912, sau khi ngã từ một cây cầu gỗ.[7] Dòng chữ của ông nay không còn. Năm 2011, ông Fernando Astete, giám đốc khu khảo cổ, kể rằng một đốc công tên Enríquez đã cho lau sạch nó.[3] Theo Gade, trong các bài viết đầu, Bingham còn dè dặt khi nói mình là người đầu tiên. Đến cuốn Lost City of the Incas năm 1948, ông đã thành người khám phá không cần điều kiện.[2]",
+      "## Một cái tên có lẽ đã bị nhầm",
+      "Trong Inca Land, Bingham viết rằng Arteaga kể cho ông về phế tích \"ở Machu Picchu\".[1] Ông cũng kể một người dò mỏ già ở Cuzco từng nói về những phế tích \"đẹp hơn Choqquequirau\" ở một nơi tên Huayna Picchu.[1] Machu Picchu là tên ngọn núi cao nhất gần đó, còn Huayna Picchu là đỉnh đá sát phế tích.[4]",
+      "Năm 2022, sử gia Donato Amado Gonzales của Bộ Văn hóa Peru và nhà khảo cổ Brian S. Bauer của Đại học Illinois Chicago đọc lại sổ ghi chép của Bingham, bản đồ cũ và giấy tờ đất đai, rồi công bố kết quả trên tạp chí Ñawpa Pacha.[4] Một tập bản đồ in năm 1904, bảy năm trước chuyến đi của Bingham, đã ghi phế tích một thị trấn Inca tên Huayna Picchu.[4] Năm 1912, con trai một chủ đất cũng nói với Bingham rằng phế tích tên là Huayna Picchu.[4] Bằng chứng mạnh nhất là một bản tường thuật của người Tây Ban Nha cuối thế kỷ 16, kể chuyện người bản địa tính quay về ở lại nơi họ gọi là Huayna Picchu.[4] Bauer kết luận thành phố Inca có lẽ tên là Picchu, hoặc nhiều khả năng hơn là Huayna Picchu.[4]",
+      "Giới khảo cổ coi Machu Picchu là điền trang của vua Inca Pachacuti, dựng trong thế kỷ 15.[2] Năm 2021, nhóm của Richard Burger ở Yale định tuổi bằng carbon phóng xạ xương của 26 người chôn ở đây, và thấy nơi này có người ở từ khoảng năm 1420 đến khoảng năm 1530, sớm hơn ít nhất 20 năm so với sử liệu thời thuộc địa.[5] Những người ấy có lẽ là gia nhân của điền trang, không phải thợ xây.[5]",
+      "## Những thùng hiện vật từ New Haven",
+      "Bingham trở lại năm 1912 và năm 1914, gửi về New Haven hàng nghìn hiện vật, kể cả xương người.[8] Tùy cách đếm, bộ sưu tập có từ 4.000 đến 40.000 món.[8] Thỏa thuận cho phép mang chúng ra khỏi Peru, ký dưới thời tổng thống Augusto Leguía, ghi rằng hiện vật thuộc về Peru, và Peru giữ quyền đòi lại.[8] Năm 1916, chính Bingham viết rằng chúng \"không thuộc về chúng ta, mà thuộc về chính phủ Peru\".[8]",
+      "Sau nhiều năm tranh chấp, Yale và chính phủ Peru đạt thỏa thuận tháng 11 năm 2010, rồi Yale lập một trung tâm nghiên cứu chung với Đại học Quốc gia San Antonio Abad del Cusco.[6] Chuyến hàng đầu tiên đi tháng 3 năm 2011, kịp dịp kỷ niệm 100 năm chuyến leo núi của Bingham. Hai chuyến còn lại đi tháng 12 năm 2011 và tháng 11 năm 2012.[6] Nay hiện vật nằm ở Museo Machu Picchu trong Casa Concha, một dinh thự Inca ở Cusco.[6]",
+      "Bingham không phải người đầu tiên đặt chân lên Machu Picchu; ông là người đo vẽ, chụp ảnh và đưa nó ra thế giới, kèm theo một cái tên có lẽ không phải tên gốc."
+    ],
+    "verdict": "don",
+    "verdictNote": "Bingham thật sự tới Machu Picchu ngày 24 tháng 7 năm 1911 và đưa nó ra thế giới, nhưng ông được nông dân địa phương dẫn đường, có người đang sống ở đó, và Lizárraga đã viết tên lên tường từ năm 1902; tên gốc Huayna Picchu là giả thuyết có cơ sở nhưng còn bàn.",
+    "wiki": "vi:Machu_Picchu",
+    "sources": [
+      {
+        "label": "Hiram Bingham, Inca Land: Explorations in the Highlands of Peru (Boston và New York, Houghton Mifflin, 1922), Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/10772",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260714232301/https://www.gutenberg.org/ebooks/10772",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Daniel W. Gade, Albert A. Giesecke (1883-1968): A Philadelphian in the Land of the Incas, Expedition 48, số 3 (Bảo tàng Penn, 2006)",
+        "url": "https://www.penn.museum/documents/publications/expedition/48-3/Gade.pdf",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20240330213054/https://www.penn.museum/documents/publications/expedition/48-3/Gade.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Andina, Fotografía de Hiram Bingham evidencia escrito de Agustín Lizárraga en 1902 en Machu Picchu (23 tháng 7 năm 2011)",
+        "url": "https://andina.pe/agencia/noticia-fotografia-hiram-bingham-evidencia-escrito-agustin-lizarraga-1902-machu-picchu-370573.aspx",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260714123031/https://andina.pe/agencia/noticia-fotografia-hiram-bingham-evidencia-escrito-agustin-lizarraga-1902-machu-picchu-370573.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "UIC Today, Study reconsiders name of Peru's Machu Picchu (22 tháng 3 năm 2022), về bài của Donato Amado Gonzales và Brian S. Bauer trên Ñawpa Pacha",
+        "url": "https://today.uic.edu/study-reconsiders-name-of-perus-machu-picchu/",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261106233920/https://today.uic.edu/study-reconsiders-name-of-perus-machu-picchu/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Yale News, Machu Picchu older than expected, study reveals (4 tháng 8 năm 2021), về bài của Richard Burger và cộng sự trên Antiquity",
+        "url": "https://news.yale.edu/2021/08/04/machu-picchu-older-expected-study-reveals",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261106233920/https://news.yale.edu/2021/08/04/machu-picchu-older-expected-study-reveals",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Yale News, Peru-Yale partnership for the future of Machu Picchu artifacts (4 tháng 6 năm 2015)",
+        "url": "https://news.yale.edu/2015/06/04/peru-yale-partnership-future-machu-picchu-artifacts",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260930194659/https://news.yale.edu/2015/06/04/peru-yale-partnership-future-machu-picchu-artifacts",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Agustín Lizárraga",
+        "url": "https://en.wikipedia.org/wiki/Agust%C3%ADn_Liz%C3%A1rraga",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1354690981",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Peru-Yale University dispute",
+        "url": "https://en.wikipedia.org/wiki/Peru%E2%80%93Yale_University_dispute",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1369930552",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "images": [
+      {
+        "file": "File:80 - Machu Picchu - Juin 2009 - edit.jpg",
+        "caption": "Machu Picchu lúc chạng vạng năm 2009, với đỉnh Huayna Picchu nhô lên sau phế tích. Theo một nghiên cứu năm 2022, chính tên đỉnh núi này có lẽ mới là tên gốc của thành phố.",
+        "credit": "Ảnh: Martin St-Amant, Wikimedia Commons, CC BY-SA 3.0",
+        "alt": "Phế tích đá trên sống núi, đỉnh núi nhọn xanh phía sau",
+        "color": true,
+        "img": "3f483c5d17e6",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "file": "File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg",
+        "caption": "Trung sĩ Carrasco, người cùng Bingham qua cây cầu gỗ, đứng ở đền Ba Cửa Sổ trong ảnh Bingham chụp ngày 24 tháng 7 năm 1911. Trên ô cửa bên trái là dòng chữ than \"A. Lizárraga 1902\", nay đã không còn.",
+        "credit": "Ảnh: Hiram Bingham III, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Ô cửa sổ đá, cột đá lớn và người lính đội mũ rộng vành",
+        "img": "a7546129dfd0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Machupicchu hb10.jpg",
+        "caption": "Machu Picchu năm 1912, sau khi đoàn của Bingham phát quang cây cối, với đỉnh Huayna Picchu phía sau. Bingham in ảnh này trên tạp chí National Geographic tháng 4 năm 1913.",
+        "credit": "Ảnh: Hiram Bingham III, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Ảnh đen trắng phế tích đá trên sườn núi, đỉnh núi nhọn phía sau",
+        "img": "5a07c5eb8a25",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Artifact collected on Bingham's 1912 expedition to Macchu Picchu.jpg",
+        "caption": "Một bình gốm có vẽ mặt người do đoàn Bingham thu năm 1912, nay trưng bày ở Museo Machu Picchu trong Casa Concha, Cusco. Nó đã nằm gần một thế kỷ ở New Haven trước khi về lại Peru.",
+        "credit": "Hiện vật: bình gốm từ Machu Picchu; ảnh: Pi3.124, Wikimedia Commons, CC BY-SA 4.0",
+        "alt": "Bình gốm cổ cao, vẽ mắt, mũi, miệng trên cổ bình",
+        "color": true,
+        "img": "ed9b3062a4bf",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ],
+    "pull": "Theo các bản tiểu sử, hôm sau Bingham ghi vào sổ tay rằng Lizárraga là người khám phá Machu Picchu.",
+    "quote": {
+      "text": "không thuộc về chúng ta, mà thuộc về chính phủ Peru",
+      "by": "Hiram Bingham, thư năm 1916"
+    },
+    "fact": "Bạn có biết: khi soạn sách khoa học về Machu Picchu, Bingham nhờ nhà Peru học Philip Ainsworth Means viết bản thảo, rồi gạch tên Means khỏi trang bìa trước khi in.",
+    "fact_src": "https://www.penn.museum/documents/publications/expedition/48-3/Gade.pdf",
+    "ponder": "Một nơi đã có người sống và cày cấy thì có thể được \"khám phá\" theo nghĩa nào?",
+    "people": [
+      {
+        "name": "Hiram Bingham",
+        "wiki": "en:Hiram_Bingham_III",
+        "qid": "Q237220"
+      },
+      {
+        "name": "Agustín Lizárraga",
+        "wiki": "en:Agustín_Lizárraga",
+        "qid": "Q106864521"
+      },
+      {
+        "name": "Pachacuti",
+        "wiki": "en:Pachacuti",
+        "qid": "Q213758"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Bingham tới Machu Picchu ngày 24 tháng 7 năm 1911, do nông dân Melchor Arteaga dẫn đường.",
+        "status": "chac"
+      },
+      {
+        "text": "Khi Bingham tới, hai gia đình Richarte và Alvarez đang sống và trồng trọt trên các ruộng bậc thang.",
+        "status": "chac"
+      },
+      {
+        "text": "Agustín Lizárraga đã lên Machu Picchu và viết tên mình lên tường đá năm 1902.",
+        "status": "chac"
+      },
+      {
+        "text": "Bingham là người ngoài đầu tiên tìm ra một thành phố bị lãng quên hoàn toàn.",
+        "status": "truyenthuyet"
+      },
+      {
+        "text": "Tên gốc của thành phố Inca là Huayna Picchu, không phải Machu Picchu.",
+        "status": "tranhcai"
+      }
+    ],
+    "primary": {
+      "text": "Two pleasant Indian farmers, Richarte and Alvarez, had chosen this eagle's nest for their home. They said they had found plenty of terraces here on which to grow their crops and they were usually free from undesirable visitors. They did not speak Spanish, but through Sergeant Carrasco I learned that there were more ruins \"a little farther along.\" [...] Arteaga had \"been here once before,\" and decided to rest and gossip with Richarte and Alvarez in the hut. They sent a small boy with me as a guide.",
+      "by": "Hiram Bingham",
+      "date": "In năm 1922, kể chuyến leo núi ngày 24 tháng 7 năm 1911",
+      "from": "Inca Land: Explorations in the Highlands of Peru (Houghton Mifflin, 1922), chương 17, nguyên văn tiếng Anh, phạm vi công cộng",
+      "url": "https://www.gutenberg.org/ebooks/10772"
+    },
+    "debate": [
+      {
+        "view": "Bingham tự viết rằng, có lẽ trừ một người dò mỏ, không ai ở Cuzco từng thấy hay hiểu tầm quan trọng của phế tích, và chính ông là người đưa nó ra ánh sáng.",
+        "who": "Hiram Bingham, Inca Land (1922)",
+        "src": "https://www.gutenberg.org/ebooks/10772"
+      },
+      {
+        "view": "Bingham được Giesecke chỉ đường và nông dân dẫn lối, đã biết trước nơi cần đến; câu chuyện \"khám phá\" là do chính ông dựng lên và ngày càng tô đậm.",
+        "who": "Daniel W. Gade, nhà địa lý, Đại học Vermont (2006)",
+        "src": "https://www.penn.museum/documents/publications/expedition/48-3/Gade.pdf"
+      }
+    ],
+    "museum": [
+      {
+        "name": "Khu bảo tồn lịch sử Machu Picchu",
+        "city": "Machu Picchu, Cusco",
+        "url": "https://www.machupicchu.gob.pe/"
+      }
+    ],
+    "life": {
+      "object": "ruộng bậc thang Machu Picchu",
+      "text": "Những ruộng bậc thang Bingham thấy năm 1911 không bỏ hoang. Theo lời Richarte, gia đình anh và gia đình Alvarez đã sống ở đây bốn năm.[1] Họ trồng ngô, khoai lang, khoai tây, mía, đậu, ớt, cà chua cây và lý chua.[1] Lúc đầu họ ở trong vài ngôi nhà cổ, lợp lại mái bằng gỗ và cỏ tranh. Nhưng gần đó không có nước, nên họ dọn ra những túp lều cạnh mạch suối.[1] Đường ra ngoài là cây cầu gỗ qua thác hoặc một lối mòn men vách đá, nên họ chỉ xuống núi khoảng một tháng một lần.[1] Arteaga cho các nông dân khác thuê lại đất trên núi.[2] Sau chuyến đi đầu, Richarte và Alvarez còn giúp hai người của Bingham đo vẽ phế tích trong mười ngày.[1]"
+    },
+    "updated": "2026-12-05",
+    "qid": "Q676203"
+  },
+  {
+    "id": "tenochtitlan-1521",
+    "title": "Tenochtitlan: người Aztec có tưởng Cortés là thần Quetzalcoatl?",
+    "year": 1521,
+    "date": "08-13",
+    "place": "Tenochtitlan (nay là Thành phố México)",
+    "lat": 19.4346,
+    "lng": -99.1332,
+    "kind": "tran",
+    "teaser": "Sách vở kể người Aztec tưởng Hernán Cortés là thần Quetzalcoatl trở về nên mở cửa thành cho ông. Nhưng chính thư của Cortés không nói thế, và câu chuyện vị thần chỉ hiện rõ hàng chục năm sau khi Tenochtitlan đã thất thủ.",
+    "story": [
+      "Ngày 8 tháng 11 năm 1519, trên con đê dài dẫn vào Tenochtitlan, hoàng đế Moctezuma II ra đón Hernán Cortés. Chưa đầy hai năm sau, thành phố giữa hồ ấy thất thủ. Người đời sau giải thích bằng một câu chuyện dễ nhớ: người Aztec tưởng Cortés là thần Quetzalcoatl trở về, nên đã tự mở cửa cho kẻ xâm lược. Nhưng câu chuyện ấy từ đâu ra?",
+      "## Lá thư của Cortés nói gì",
+      "Cortés tả cuộc gặp trong lá thư thứ hai gửi hoàng đế Charles V, đề ngày 30 tháng 10 năm 1520.[1] Theo thư, Moctezuma kể rằng tổ tiên người Mexica từng theo một vị chúa từ phương xa đến, rồi vị chúa ấy bỏ đi. Họ vẫn tin con cháu ông sẽ trở về, và vì người Tây Ban Nha đến từ phía mặt trời mọc, vua của họ hẳn là chúa tể chính đáng.[1] Moctezuma hứa sẽ tuân phục.[1]",
+      "Trong cùng bài nói ấy, theo chính Cortés, Moctezuma bác bỏ chuyện thần thánh. Ông nói kẻ thù đã đồn rằng ông là thần, rồi vén áo: \"hãy nhìn ta, ta bằng xương bằng thịt như ngươi\".[1] Trong thư không có tên Quetzalcoatl. Sử gia Camilla Townsend nhấn mạnh rằng Cortés chưa bao giờ viết là mình bị tưởng là thần.[3] Bà cho rằng bài nói có thể dựa lỏng lẻo trên lời thật của Moctezuma, nói theo lối lễ nghi khiêm nhường của người Nahua.[3]",
+      "Sử gia Matthew Restall đi xa hơn: ông coi chuyện Moctezuma đầu hàng là chuyện Cortés dựng lên. Ông chỉ ra rằng suốt 235 ngày ở Tenochtitlan, không người Tây Ban Nha nào gửi thư hay báo cáo ra ngoài nói rằng họ đã nắm thành phố và đế quốc.[5] Nhà văn Mexico Álvaro Enrigue, khi điểm sách của Restall, phản bác rằng Moctezuma có vẻ đã chấp nhận một hình thức thần phục vua Tây Ban Nha, và Restall đã bỏ qua lời các nhân chứng.[4] Vậy câu chuyện vị thần từ đâu ra?",
+      "## Vị thần xuất hiện muộn",
+      "Theo Townsend, một trong những người đầu tiên viết trên sách in rằng người Mexico tưởng quân Tây Ban Nha là thần là Francisco López de Gómara, năm 1552.[3] Tu sĩ dòng Phanxicô Motolinía, đến Mexico năm 1524, có kể chuyện những cánh buồm gợi nhớ một nhân vật trở về.[3] Nhưng Townsend dẫn nhà nghiên cứu Susan Gillespie: câu chuyện như ta biết ngày nay chưa tồn tại cho tới khi Bernardino de Sahagún biên tập Bộ sách Florentine (Florentine Codex) vào thập niên 1560.[3]",
+      "Quyển 12 của bộ sách kể cuộc chinh phục từ phía người thua. Nhóm của Sahagún thu thập lời kể của các bô lão từng sống ở Tenochtitlan, khoảng năm 1553 đến 1555.[2] Những người chép là học trò người Nahua của trường Tlatelolco, con cháu giới quý tộc cũ.[3] Townsend cho rằng họ có lý do để kể rằng tổ tiên mình đã đọc thấy điềm báo, nếu không thì giới quý tộc trông như bị bất ngờ hoàn toàn.[3] Văn bản Nahua đầu tiên gộp mọi mảnh của truyện là Biên niên Cuauhtitlan, khoảng năm 1570.[3] Restall cũng cho rằng ý tưởng vị thần hẹn trở về là một khung chuyện Kitô giáo phủ lên thần thoại Aztec, được các tu sĩ dòng Phanxicô phổ biến.[5]",
+      "Sự nhầm lẫn còn nằm ở chữ. Người Nahua gọi người Tây Ban Nha là teotl, người Tây Ban Nha nghe thành teules và dịch là \"thần\".[3] Townsend chỉ ra rằng chữ ấy rộng nghĩa hơn, có thể chỉ một sinh vật đầy quyền lực, khó lường, hoặc người hóa trang thành thần trong nghi lễ.[3] Bà kết luận có rất ít bằng chứng người bản địa thật sự tin những kẻ mới đến là thần.[3] Vậy vì sao Tenochtitlan thất thủ?",
+      "## Ai thật sự đánh bại Tenochtitlan",
+      "Câu trả lời đầu tiên là người bản địa khác. Trong bài nói chào mừng, Moctezuma gọi người Tlaxcala là kẻ thù đã nổi dậy để giúp Cortés.[1] Theo Restall, quân Tây Ban Nha chỉ là một đơn vị nhỏ trong đạo quân của thành Tlaxcala, và quân đồng minh đông gấp khoảng năm lần quân Aztec.[4] Restall tính được 980 lính Tây Ban Nha ở Tenochtitlan vào ngày cuối của cuộc vây, khoảng gấp bốn con số truyền thống.[4] Có lúc khoảng 20.000 chiến binh Tlaxcala, Huexotzinco và Cholula đánh cùng Cortés.[7]",
+      "Câu trả lời thứ hai là tàu. Mười ba chiếc thuyền buồm nhỏ được đóng ở Tlaxcala, dưới sự chỉ huy của thợ đóng tàu Martín López, rồi đưa xuống hồ quanh thành phố.[7] Townsend viết rằng tàu quan trọng hơn mọi vũ khí hay ngựa mà người Tây Ban Nha mang theo.[3] Cuộc vây kéo dài từ ngày 26 tháng 5 đến ngày 13 tháng 8 năm 1521, khi vị vua cuối cùng Cuauhtémoc bị bắt trên một chiếc thuyền.[7]",
+      "## Kẻ thù không nhìn thấy",
+      "Trước đó, thành phố đã bị một kẻ thù khác tàn phá. Theo các nguồn Tây Ban Nha, bệnh đậu mùa đến cùng đoàn quân của Pánfilo de Narváez, qua một người nô lệ da đen tên Francisco de Eguía.[7] Dịch bùng ở Tenochtitlan cuối tháng 10 năm 1520 và kéo dài khoảng sáu mươi ngày.[7] Cuitláhuac, người lên ngôi sau khi Moctezuma chết, chỉ trị vì 80 ngày rồi mất, có lẽ vì đậu mùa.[8] Các nhà nghiên cứu ước tính trận dịch năm 1519 đến 1520 giết khoảng 5 đến 8 triệu người ở Mexico.[6]",
+      "Townsend lưu ý dịch bệnh làm suy yếu cả người Mexica lẫn các đồng minh bản địa của Tây Ban Nha, nên theo bà nó không phải yếu tố quyết định duy nhất.[3] Restall cho rằng bản kể chính thức sống được hàng thế kỷ một phần vì người sống sót phải chấp nhận nó để được yên thân.[5]",
+      "Tenochtitlan thất thủ vì đồng minh bản địa, tàu thuyền, súng thép và dịch bệnh; chuyện người Aztec tưởng Cortés là Quetzalcoatl có lẽ là cách người đời sau kể lại thất bại ấy, không phải điều người Aztec nghĩ năm 1519."
+    ],
+    "verdict": "don",
+    "verdictNote": "Cuộc gặp năm 1519 và việc Tenochtitlan thất thủ năm 1521 là thật; chuyện người Aztec tưởng Cortés là thần Quetzalcoatl không có trong thư của Cortés và chỉ thành hình trong các nguồn viết hàng chục năm sau cuộc chinh phục.",
+    "wiki": "vi:Tây_Ban_Nha_chinh_phục_Đế_quốc_Aztec",
+    "sources": [
+      {
+        "label": "Hernán Cortés, Lá thư thứ hai gửi Charles V, 30 tháng 10 năm 1520, bản dịch tiếng Anh của Francis Augustus MacNutt, Letters of Cortes (1908), Wikisource",
+        "url": "https://en.wikisource.org/wiki/Letters_of_Cortes_to_Emperor_Charles_V_-_Vol_1/Second_Letter,_October_30,_1520",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260904014847/https://en.wikisource.org/wiki/Letters_of_Cortes_to_Emperor_Charles_V_-_Vol_1/Second_Letter,_October_30,_1520",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Bernardino de Sahagún, Bộ sách Florentine, quyển 12 (trích, bản dịch tiếng Anh, chú giải của Raymond Hyser), World History Commons",
+        "url": "https://worldhistorycommons.org/florentine-codex",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20251206085325/https://worldhistorycommons.org/florentine-codex",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Camilla Townsend, Burying the White Gods: New Perspectives on the Conquest of Mexico, American Historical Review 108, số 3 (2003), bản trên History Cooperative",
+        "url": "https://historycooperative.org/journal/burying-the-white-gods-new-perspectives-on-the-conquest-of-mexico/",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261201020413/https://historycooperative.org/journal/burying-the-white-gods-new-perspectives-on-the-conquest-of-mexico/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Álvaro Enrigue, The Curse of Cortés, The New York Review of Books (24 tháng 5 năm 2018), điểm sách When Montezuma Met Cortés của Matthew Restall",
+        "url": "https://www.nybooks.com/articles/2018/05/24/mexico-curse-of-cortes/",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261117010528/https://www.nybooks.com/articles/2018/05/24/mexico-curse-of-cortes/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Jessica Pearce Rotondi, 4 Myths About When Montezuma Met Cortés, HISTORY (2022)",
+        "url": "https://www.history.com/articles/montezuma-cortez-encounter-myths",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260812092924/https://www.history.com/articles/montezuma-cortez-encounter-myths",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Rodolfo Acuna-Soto và cộng sự, Megadrought and Megadeath in 16th Century Mexico, Emerging Infectious Diseases 8, số 4 (2002)",
+        "url": "https://wwwnc.cdc.gov/eid/article/8/4/01-0175_article",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261117235349/https://wwwnc.cdc.gov/eid/article/8/4/01-0175_article",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Fall of Tenochtitlan",
+        "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1386660113",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Cuitláhuac",
+        "url": "https://en.wikipedia.org/wiki/Cuitl%C3%A1huac",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1389416289",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "images": [
+      {
+        "file": "File:Map of Tenochtitlan, 1524.jpg",
+        "caption": "Bản đồ Tenochtitlan in ở Nuremberg năm 1524, có lẽ theo bản vẽ của một người trong đoàn Cortés. Thành phố nằm giữa hồ, nối với bờ bằng những con đê dài, nên ai muốn chiếm nó phải làm chủ mặt nước.",
+        "credit": "Bản đồ: Friedrich Peypus, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Bản đồ khắc gỗ tô màu, thành phố tròn giữa hồ nối bằng các con đê",
+        "color": true,
+        "auth": "doisau",
+        "img": "5dbfe2bedde1",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Cortez & La Malinche.jpg",
+        "caption": "Cuộc gặp ngày 8 tháng 11 năm 1519 trong Lienzo de Tlaxcala, tấm vải vẽ của các họa sĩ Tlaxcala khoảng năm 1550: Cortés ngồi ghế, Malinche đứng sau ông làm phiên dịch, Moctezuma và các quý tộc ở phía đối diện. Người Tlaxcala vẽ nó để nhắc vua Tây Ban Nha nhớ công của họ.",
+        "credit": "Tranh: họa sĩ Tlaxcala vô danh, bản sao in khoảng năm 1890, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Hình vẽ nét: hai người ngồi ghế đối diện, một phụ nữ đứng sau",
+        "auth": "bansao",
+        "img": "5eae8b444f45",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:FlorentineCodex BK12 F54 smallpox.jpg",
+        "caption": "Tờ 54, quyển 12 Bộ sách Florentine: người Nahua mắc đậu mùa nằm phủ kín mụn. Đây là bộ sách mà, theo nhiều nhà nghiên cứu, câu chuyện Quetzalcoatl trở về lần đầu được kể trọn vẹn.",
+        "credit": "Tranh: họa sĩ Nahua vô danh thế kỷ 16, trong Bộ sách Florentine do Bernardino de Sahagún biên soạn, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Hình vẽ người nằm trên chiếu, thân phủ đầy chấm mụn",
+        "img": "59a8d47f2d20",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Lienzo de Tlaxcala Teciquauhtitla.jpg",
+        "caption": "Quân Tây Ban Nha và Tlaxcala cùng tấn công, có Cortés và Malinche, trong bản chép năm 1773 của Lienzo de Tlaxcala. Trong tranh của người Tlaxcala, chiến binh bản địa đứng ngang hàng với người Tây Ban Nha.",
+        "credit": "Tranh: bản chép năm 1773 từ Lienzo de Tlaxcala, tác giả không rõ, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Chiến binh bản địa và lính Tây Ban Nha cầm khiên, phía trên là thuyền",
+        "color": true,
+        "auth": "bansao",
+        "img": "16d804a323f0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "pull": "Ông chỉ ra rằng suốt 235 ngày ở Tenochtitlan, không người Tây Ban Nha nào gửi thư hay báo cáo ra ngoài nói rằng họ đã nắm thành phố và đế quốc.",
+    "quote": {
+      "text": "hãy nhìn ta, ta bằng xương bằng thịt như ngươi",
+      "by": "Moctezuma, theo thư của Cortés"
+    },
+    "fact": "Bạn có biết: theo Restall, con số người bị hiến tế ở Tenochtitlan cứ phình ra qua từng tác giả Tây Ban Nha, từ 15.000 đến 20.000 người mỗi năm ở Valadés lên 50.000 ở López de Gómara, trong khi khảo cổ học không xác nhận những con số ấy.",
+    "fact_src": "https://www.nybooks.com/articles/2018/05/24/mexico-curse-of-cortes/",
+    "ponder": "Vì sao một câu chuyện giải thích thất bại bằng sự cả tin lại dễ được cả người thắng lẫn người thua chấp nhận?",
+    "people": [
+      {
+        "name": "Hernán Cortés",
+        "wiki": "vi:Hernán_Cortés",
+        "qid": "Q7326"
+      },
+      {
+        "name": "Moctezuma II",
+        "wiki": "vi:Moctezuma_II",
+        "qid": "Q141791"
+      },
+      {
+        "name": "Camilla Townsend",
+        "wiki": "en:Camilla_Townsend",
+        "qid": "Q64391106"
+      },
+      {
+        "name": "Matthew Restall",
+        "wiki": "en:Matthew_Restall",
+        "qid": "Q6019363"
+      },
+      {
+        "name": "Bernardino de Sahagún",
+        "wiki": "en:Bernardino_de_Sahagún",
+        "qid": "Q379972"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Moctezuma II gặp Cortés ở Tenochtitlan ngày 8 tháng 11 năm 1519.",
+        "status": "chac"
+      },
+      {
+        "text": "Tenochtitlan thất thủ ngày 13 tháng 8 năm 1521 trước quân Tây Ban Nha và hàng vạn đồng minh bản địa.",
+        "status": "chac"
+      },
+      {
+        "text": "Người Aztec tưởng Cortés là thần Quetzalcoatl trở về.",
+        "status": "truyenthuyet"
+      },
+      {
+        "text": "Moctezuma đã tự nguyện trao đế quốc cho vua Tây Ban Nha trong bài nói chào mừng.",
+        "status": "tranhcai"
+      },
+      {
+        "text": "Dịch đậu mùa năm 1520 làm suy yếu nặng Tenochtitlan trước cuộc vây.",
+        "status": "chac"
+      }
+    ],
+    "primary": {
+      "text": "I know they have told you also that I have houses, with walls of gold, and that the furniture of my halls, and other things of my service, were also of gold, and that I am, or make myself, a god, and many other things. The houses you have seen are of lime and stone and earth.\" And then he held up his robes, and showing me his body he said to me, \"Look at me, and see that I am flesh and bones, the same as you, and everybody, and that I am mortal, and tangible.\"",
+      "by": "Hernán Cortés, thuật lại lời Moctezuma II",
+      "date": "Thư đề ngày 30 tháng 10 năm 1520, kể cuộc gặp ngày 8 tháng 11 năm 1519",
+      "from": "Lá thư thứ hai gửi hoàng đế Charles V, bản dịch tiếng Anh của Francis Augustus MacNutt, Letters of Cortes (1908), phạm vi công cộng",
+      "url": "https://en.wikisource.org/wiki/Letters_of_Cortes_to_Emperor_Charles_V_-_Vol_1/Second_Letter,_October_30,_1520"
+    },
+    "debate": [
+      {
+        "view": "Có rất ít bằng chứng người bản địa từng thật sự tin quân Tây Ban Nha là thần; câu chuyện Quetzalcoatl thành hình sau cuộc chinh phục, qua Gómara và Bộ sách Florentine.",
+        "who": "Camilla Townsend, sử gia (bài trên American Historical Review, 2003)",
+        "src": "https://historycooperative.org/journal/burying-the-white-gods-new-perspectives-on-the-conquest-of-mexico/"
+      },
+      {
+        "view": "Chuyện vị thần hẹn trở về là khung chuyện Kitô giáo do các tu sĩ Phanxicô phổ biến, còn chuyện Moctezuma đầu hàng là bản chính thức mà người bị chinh phục buộc phải chấp nhận; không có báo cáo đương thời nào cho thấy người Tây Ban Nha nắm được thành phố.",
+        "who": "Matthew Restall, sử gia, Đại học bang Pennsylvania (sách năm 2018)",
+        "src": "https://www.history.com/articles/montezuma-cortez-encounter-myths"
+      },
+      {
+        "view": "Moctezuma có vẻ đã chấp nhận một hình thức thần phục vua Tây Ban Nha; Restall bỏ qua lời kể của các nhân chứng nên Cortés trông như chỉ nói dối.",
+        "who": "Álvaro Enrigue, nhà văn, điểm sách trên New York Review of Books (2018)",
+        "src": "https://www.nybooks.com/articles/2018/05/24/mexico-curse-of-cortes/"
+      }
+    ],
+    "museum": [
+      {
+        "name": "Bảo tàng Templo Mayor",
+        "city": "Thành phố México",
+        "url": "https://lugares.inah.gob.mx/en/node/4236"
+      }
+    ],
+    "updated": "2026-12-05",
+    "qid": "Q828435"
+  },
+  {
+    "id": "tuong-dong-benin",
+    "title": "Đồ đồng Benin: chiến lợi phẩm năm 1897 và cuộc tranh cãi trả cho ai",
+    "year": 1897,
+    "date": "02-18",
+    "place": "Benin City, Nigeria",
+    "lat": 6.335,
+    "lng": 5.6037,
+    "kind": "tran",
+    "teaser": "Tháng 2 năm 1897, quân Anh chiếm và đốt kinh đô Benin, mang đi hàng nghìn tượng đồng của nhà vua. Hơn một thế kỷ sau, Đức và nhiều bảo tàng bắt đầu trả lại, rồi một sắc lệnh năm 2023 khiến chính câu hỏi trả cho ai trở nên rối hơn.",
+    "story": [
+      "Ngày 18 tháng 2 năm 1897, quân Anh tiến vào Benin City, kinh đô của vương quốc Benin ở miền nam Nigeria ngày nay. Phần lớn dân trong thành đã bỏ chạy, và Oba Ovonramwen, nhà vua, đã trốn vào rừng. Trong cung điện, binh lính tìm thấy rất nhiều tấm phù điêu và tượng bằng đồng thau, cùng những ngà voi chạm khắc. Hơn 125 năm sau, những đồ vật ấy vẫn đứng giữa một câu hỏi chưa xong: trả về thì trả cho ai?",
+      "## Xưởng đúc của nhà vua",
+      "Vương quốc Benin, còn gọi là Edo, được lập vào khoảng năm 900.[2] Đến thế kỷ 16, kinh đô đã có đường phố quy hoạch, cống thoát nước, tường đất và hào bao quanh.[2] Thành chia thành các khu, mỗi khu mang tên phường hội sống và làm việc ở đó.[2] Phường đúc kim loại tên là Igun Eronmwon. Thợ của họ đúc tượng và phù điêu theo lối khuôn sáp mất: rót kim loại nóng chảy vào khuôn đất sét làm từ một mẫu sáp.[2]",
+      "Những tấm phù điêu chép lại các sự kiện lịch sử được treo trên tường cung điện.[2] Tượng đầu bằng đồng tưởng niệm từng Oba và từng Iyoba, tức hoàng thái hậu, được đặt trên bàn thờ tổ tiên.[2] Phần lớn hiện vật có niên đại thế kỷ 15 và 16, và đa số làm bằng đồng thau chứ không phải đồng thiếc.[12] Dự án Digital Benin gọi chúng bằng một từ Edo, Emwin Arre, nghĩa là di sản tổ tiên của hoàng tộc.[10] Năm 1897, quân Anh thu gom chúng ngay trong khuôn viên cung điện.[2]",
+      "## Tháng 2 năm 1897",
+      "Cuối năm 1896, quan chức Anh James Phillips dẫn khoảng 250 người tiến về Benin City, dù nhà vua đã cấm họ tới.[1][11] Ngày 4 tháng 1 năm 1897, đoàn bị phục kích trong rừng. Hầu hết bị giết hoặc bắt; chỉ hai người Anh sống sót là Alan Boisragon và Ralph Locke.[1][11] Theo Bảo tàng Pitt Rivers, đó là một nhóm quan chức và thương nhân không vũ trang.[2]",
+      "Năm tuần sau, chuẩn đô đốc Harry Rawson dẫn khoảng 1.200 lính thủy và quân bảo hộ đánh vào.[11] Chiến dịch kéo dài từ ngày 9 đến ngày 18 tháng 2; ba ngày sau khi chiếm thành, cung điện bốc cháy.[11] Phía Anh có tám người tử trận.[11] Phía Benin không ai đếm, nhưng có lẽ là hàng trăm người.[2] Quân Anh nói đã thấy dấu vết hiến tế người trong thành.[2] Sử gia Robin Law cho rằng người Anh đã thổi phồng chuyện này để biện minh, còn Bảo tàng Pitt Rivers viết rằng cuộc tấn công cũng nhằm mở rộng quyền kiểm soát kinh tế.[11][2] Ngày 5 tháng 8 năm 1897, Ovonramwen ra hàng sau sáu tháng trốn trong rừng, rồi bị đày tới Calabar, nơi ông mất khoảng năm 1914.[13]",
+      "## Hàng nghìn món đồ đi đâu",
+      "Theo số liệu chính thức, khoảng 2.500 món được gửi về Anh.[11] Bộ Hải quân đem bán đấu giá để bù chi phí chiến dịch; khoảng 40% về Bảo tàng Anh.[11] Nhiều món khác được chia cho sĩ quan và binh lính làm chiến lợi phẩm.[2] Tháng 3 năm 1897, Frederick Horniman, người lập bảo tàng mang tên ông ở London, đã mua đồ ngà từ W. J. Hider, một lính hải quân trực tiếp tham gia cướp bóc.[3]",
+      "Năm 1900, tướng Pitt-Rivers in một cuốn sách về bộ sưu tập Benin của mình. Ông ghi ngày chiếm thành là 18 tháng 1, sai mất một tháng, và cho rằng nghệ thuật ấy hẳn chịu ảnh hưởng của người Bồ Đào Nha.[1] Ước tính tổng số hiện vật bị lấy đi dao động từ ít nhất 3.000 đến khoảng 5.000.[5][8] Cơ sở dữ liệu Digital Benin liệt kê hơn 130 tổ chức ở khoảng 20 nước đang hoặc từng giữ đồ Benin.[10][12] Bảo tàng Anh giữ hơn 900 món, và theo luật năm 1963, bảo tàng không được phép trao trả.[8]",
+      "## Trả lại cho ai",
+      "Ngày 1 tháng 7 năm 2022, Đức và Nigeria ký tuyên bố chung về việc trả \"vô điều kiện\" mọi đồ đồng Benin trong các bảo tàng công của Đức, khi ấy đã thống kê được 1.130 món.[4] Quyền sở hữu chuyển cho Ủy ban Quốc gia về Bảo tàng và Di tích Nigeria (NCMM), và một phần được ở lại Đức theo hợp đồng cho mượn.[4][6] Ngày 20 tháng 12 năm 2022, 20 món đầu tiên về tới Abuja.[12] Ngày 28 tháng 11 năm 2022, Bảo tàng Horniman ký chuyển quyền sở hữu 72 món, trả ngay sáu món, số còn lại tạm ở London theo thỏa thuận mượn.[3] Smithsonian ở Washington trả 29 món cùng năm.[7]",
+      "Ngày 23 tháng 3 năm 2023, tổng thống sắp mãn nhiệm Muhammadu Buhari ra tuyên bố công nhận Oba Ewuare II là chủ sở hữu và người giữ các hiện vật hồi hương.[5] Với nhiều người Edo, điều đó là đúng, vì đồ vật bị lấy từ cung điện của cụ kỵ nhà vua.[5] Nhưng nó làm NCMM bất ngờ, và các bảo tàng châu Âu không còn biết ai là đối tác.[5] Chủ tịch Quỹ Di sản Văn hóa Phổ Hermann Parzinger nhận xét sắc lệnh \"không có một chữ nào\" về vai trò của NCMM, dù ông không tin đồ vật sẽ biến mất vào kho.[6]",
+      "Ở Mỹ, nhóm Restitution Study Group của bà Deadria Farmer-Paellmann, một hậu duệ người nô lệ, kiện để giữ đồ đồng lại Smithsonian, lập luận rằng chúng gắn với buôn bán nô lệ và hậu duệ nô lệ ở Mỹ cũng có quyền được nhìn thấy chúng.[7] Tháng 10 năm 2024, Tối cao Pháp viện Mỹ từ chối xét đơn.[7]",
+      "Việc quân Anh cướp phá cung điện năm 1897 nay hầu như không ai còn cãi. Còn đồ vật nên thuộc về nhà nước, nhà vua hay ai khác, thì chính người Nigeria và các bảo tàng vẫn đang thương lượng."
+    ],
+    "verdict": "that",
+    "verdictNote": "Cuộc tấn công tháng 2 năm 1897 và việc cướp đồ từ cung điện Oba có trong cả hồ sơ Anh lẫn sách của chính người sưu tầm; tổng số hiện vật bị lấy chỉ là ước tính, và việc ai nên sở hữu chúng hôm nay vẫn đang tranh cãi.",
+    "wiki": "en:Benin_Bronzes",
+    "sources": [
+      {
+        "label": "Augustus Pitt-Rivers, Antique Works of Art from Benin (London, in riêng, 1900), Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/44014",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260713132605/https://www.gutenberg.org/ebooks/44014",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Bảo tàng Pitt Rivers, Đại học Oxford, The Kingdom of Benin (trang trưng bày, đồng giám tuyển với Uwagbale Edward-Ekpu và Kokunre Agbontaen-Eghafona)",
+        "url": "https://prm.ox.ac.uk/node/3624741",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261025032228/https://www.prm.ox.ac.uk/node/3624741",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Bảo tàng Horniman, Six objects to return to Nigeria as Horniman formally transfers ownership of 'Benin Bronzes' (thông cáo, ngày 28 tháng 11 năm 2022)",
+        "url": "https://www.horniman.ac.uk/story/six-objects-to-return-to-nigeria-as-horniman-formally-transfers-ownership-of-benin-bronzes/",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20260812152014/https://www.horniman.ac.uk/story/six-objects-to-return-to-nigeria-as-horniman-formally-transfers-ownership-of-benin-bronzes/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Joint Declaration on the Return of Benin Bronzes and Bilateral Museum Cooperation giữa Đức và Nigeria (ngày 1 tháng 7 năm 2022)",
+        "url": "https://kulturstaatsministerin.de/fileadmin/user_upload/Downloads/Aufarbeiten/2022-07-01-Joint-Declaration-Benin-Bronzes.pdf",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20250424210517/https://kulturstaatsministerin.de/fileadmin/user_upload/Downloads/Aufarbeiten/2022-07-01-Joint-Declaration-Benin-Bronzes.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "The Art Newspaper, Nigeria transfers ownership of Benin Bronzes to royal ruler, confusing European museums' plans to return artefacts (ngày 26 tháng 4 năm 2023)",
+        "url": "https://www.theartnewspaper.com/2023/04/26/who-will-museums-partner-with-over-benin-bronzes-now-eyebrows-raised-as-latest-nigerian-government-announcement-makes-oba-owner-of-artefacts",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261119010621/https://www.theartnewspaper.com/2023/04/26/who-will-museums-partner-with-over-benin-bronzes-now-eyebrows-raised-as-latest-nigerian-government-announcement-makes-oba-owner-of-artefacts",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Quỹ Di sản Văn hóa Phổ (SPK), Parzinger: Benin Bronzes Must Be Publicly Exhibited (ngày 9 tháng 5 năm 2023)",
+        "url": "https://www.preussischer-kulturbesitz.de/en/news-detail/article/2023/05/09/parzinger-benin-bronzen-muessen-oeffentlich-gezeigt-werden.html",
+        "type": "goc",
+        "archive": "https://web.archive.org/web/20250423084559/https://www.preussischer-kulturbesitz.de/en/news-detail/article/2023/05/09/parzinger-benin-bronzen-muessen-oeffentlich-gezeigt-werden.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "The Art Newspaper, US Supreme Court declines to hear case challenging Smithsonian's restitution of Benin Bronzes (ngày 11 tháng 10 năm 2024)",
+        "url": "https://www.theartnewspaper.com/2024/10/11/supreme-court-benin-bronzes-smithsonian-restitution-lawsuit",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20260511235330/https://www.theartnewspaper.com/2024/10/11/supreme-court-benin-bronzes-smithsonian-restitution-lawsuit",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Emma Gregg, National Geographic, Nigeria's stolen Benin Bronzes are coming home (cập nhật ngày 12 tháng 4 năm 2023)",
+        "url": "https://www.nationalgeographic.com/travel/article/nigeria-stolen-benin-bronzes-london-museum",
+        "type": "baochi",
+        "archive": "https://web.archive.org/web/20261029213028/https://www.nationalgeographic.com/travel/article/nigeria-stolen-benin-bronzes-london-museum",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Orji Sunday, Al Jazeera, 'If it dies, it's on you': Saving Nigeria's Benin bronze casting (ngày 3 tháng 7 năm 2026)",
+        "url": "https://www.aljazeera.com/features/longform/2026/7/3/if-it-dies-its-on-you-saving-nigerias-benin-bronze-casting",
+        "type": "baochi"
+      },
+      {
+        "label": "Digital Benin (cơ sở dữ liệu hiện vật Benin, MARKK Hamburg)",
+        "url": "https://digitalbenin.org/",
+        "type": "nghiencuu",
+        "archive": "https://web.archive.org/web/20261203100229/https://digitalbenin.org./",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Benin Expedition of 1897",
+        "url": "https://en.wikipedia.org/wiki/Benin_Expedition_of_1897",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1384815157",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Benin Bronzes",
+        "url": "https://en.wikipedia.org/wiki/Benin_Bronzes",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1386107283",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Wikipedia: Ovonramwen",
+        "url": "https://en.wikipedia.org/wiki/Ovonramwen",
+        "type": "bachkhoa",
+        "archive": "https://en.wikipedia.org/w/index.php?oldid=1385164518",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "images": [
+      {
+        "file": "File:Ancestral shrine Royal Palace, Benin City, 1891 (cropped).jpg",
+        "caption": "Bàn thờ tổ tiên trong cung điện Oba ở Benin City, tháng 5 năm 1891, bức ảnh sớm nhất được biết về cung điện. Sáu năm sau, những tượng đầu bằng đồng và ngà voi chạm khắc như thế này bị quân Anh mang đi.",
+        "credit": "Ảnh: Cyril Punch, Bảo tàng Nghệ thuật châu Phi Quốc gia Smithsonian, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Hai tượng đầu đồng đội ngà voi chạm khắc trên bệ đất",
+        "img": "505efa7dc374",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Benin Bronzes at the British Museum.jpg",
+        "caption": "Những tấm phù điêu đồng Benin trưng bày ở Bảo tàng Anh, London, năm 2010. Chúng từng được treo trên tường cung điện Oba, khắc những cảnh lịch sử của vương quốc.",
+        "credit": "Ảnh: Mike Peel (www.mikepeel.net), Wikimedia Commons, CC BY-SA 4.0",
+        "alt": "Hàng chục tấm phù điêu đồng treo thành cột trên khung kim loại",
+        "color": true,
+        "img": "7ebdb24b3937",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "File:Ovonramwen Nogbaisi with his two wives in Calabar, c1912 (cropped).jpg",
+        "caption": "Oba Ovonramwen cùng hai bà vợ, Queen Egbe và Queen Aighobahi, trong cảnh lưu đày ở Calabar, khoảng năm 1912. Ông sống ở đó từ năm 1897 cho tới khi mất.",
+        "credit": "Ảnh: không rõ tác giả, Wikimedia Commons, phạm vi công cộng",
+        "alt": "Người đàn ông ngồi giữa, hai phụ nữ và trẻ em đứng quanh",
+        "img": "ccf03ebe149d",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "File:Benin Bronzes, Horniman Museum.jpg",
+        "caption": "Một tấm phù điêu đồng thau Benin khắc hình một nhân vật đội mũ cao, cầm khiên, trưng bày ở Bảo tàng Horniman, London, năm 2010. Năm 2022, bảo tàng này chuyển quyền sở hữu toàn bộ 72 hiện vật Benin cho Nigeria.",
+        "credit": "Ảnh: Mike Peel (www.mikepeel.net), Wikimedia Commons, CC BY-SA 4.0",
+        "alt": "Phù điêu đồng vàng sẫm, người đội mũ cao cầm khiên, góc dưới vỡ",
+        "color": true,
+        "img": "1081f7ae5085",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ],
+    "pull": "Ông ghi ngày chiếm thành là 18 tháng 1, sai mất một tháng, và cho rằng nghệ thuật ấy hẳn chịu ảnh hưởng của người Bồ Đào Nha.",
+    "quote": {
+      "text": "không có một chữ nào",
+      "by": "Hermann Parzinger"
+    },
+    "fact": "Bạn có biết: trong nhà thờ St Paul ở London có một tấm đồng thau tưởng niệm năm 1913 dành cho đô đốc Harry Rawson, người chỉ huy cuộc tấn công Benin năm 1897; năm 2022, nghệ sĩ gốc Nigeria Victor Ehikhamenor làm tác phẩm Still Standing để đáp lại nó.",
+    "fact_src": "https://prm.ox.ac.uk/node/3624741",
+    "ponder": "Khi một món đồ bị cướp từ một vị vua, rồi vương quốc ấy trở thành một phần của một quốc gia mới, ai mới là người chủ chính đáng?",
+    "people": [
+      {
+        "name": "Ovonramwen",
+        "wiki": "en:Ovonramwen",
+        "qid": "Q7114198"
+      },
+      {
+        "name": "Harry Rawson",
+        "wiki": "en:Harry_Rawson",
+        "qid": "Q723992"
+      },
+      {
+        "name": "Ewuare II",
+        "wiki": "en:Ewuare_II",
+        "qid": "Q28059509"
+      },
+      {
+        "name": "Pitt-Rivers",
+        "wiki": "en:Augustus_Pitt_Rivers",
+        "qid": "Q681866"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Tháng 2 năm 1897, quân Anh chiếm và đốt Benin City, mang đi đồ đồng và ngà voi từ cung điện Oba.",
+        "status": "chac"
+      },
+      {
+        "text": "Cuộc tấn công chỉ nhằm trả đũa vụ phục kích đoàn Phillips và chấm dứt hiến tế người.",
+        "status": "tranhcai"
+      },
+      {
+        "text": "Tổng cộng khoảng 3.000 đến 5.000 hiện vật đã bị lấy đi.",
+        "status": "tranhcai"
+      },
+      {
+        "text": "Năm 2022, Đức cam kết trả vô điều kiện quyền sở hữu khoảng 1.130 đồ đồng Benin cho Nigeria.",
+        "status": "chac"
+      },
+      {
+        "text": "Các hiện vật hồi hương thuộc về Oba của Benin chứ không phải nhà nước Nigeria.",
+        "status": "tranhcai"
+      }
+    ],
+    "primary": {
+      "text": "Những cổ vật này được các thành viên của cuộc viễn chinh trừng phạt mang đi và bán ở London cùng nhiều nơi khác. Người bản xứ hầu như không cho biết được gì về chúng, và vì cuộc viễn chinh, như thường lệ, không có nhà thám hiểm khoa học nào đi theo để lo tìm hiểu những vấn đề lịch sử và cổ vật, nên không thu được thông tin đáng tin cậy nào về chúng.",
+      "by": "Augustus Pitt-Rivers",
+      "date": "1900, ba năm sau cuộc tấn công",
+      "from": "Bản dịch của Nhật Ký Thám Hiểm từ nguyên văn tiếng Anh, Antique Works of Art from Benin, bản Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/44014"
+    },
+    "debate": [
+      {
+        "view": "Đồ vật bị lấy từ cung điện của cụ kỵ Oba hiện nay, nên phải về tay Oba và được giữ trong một bảo tàng hoàng gia gần cung điện.",
+        "who": "Oba Ewuare II và tuyên bố của tổng thống Buhari năm 2023, theo The Art Newspaper",
+        "src": "https://www.theartnewspaper.com/2023/04/26/who-will-museums-partner-with-over-benin-bronzes-now-eyebrows-raised-as-latest-nigerian-government-announcement-makes-oba-owner-of-artefacts"
+      },
+      {
+        "view": "Quyền sở hữu đã được chuyển cho cơ quan bảo tàng quốc gia Nigeria; điều cốt yếu là hiện vật được trưng bày công khai, với vai trò của Oba trong một giải pháp chung.",
+        "who": "Hermann Parzinger, Quỹ Di sản Văn hóa Phổ",
+        "src": "https://www.preussischer-kulturbesitz.de/en/news-detail/article/2023/05/09/parzinger-benin-bronzen-muessen-oeffentlich-gezeigt-werden.html"
+      },
+      {
+        "view": "Đồ đồng gắn với buôn bán nô lệ, nên hậu duệ nô lệ ở Mỹ cũng có quyền được tiếp cận, và chúng nên ở lại bảo tàng Mỹ.",
+        "who": "Deadria Farmer-Paellmann và Restitution Study Group",
+        "src": "https://www.theartnewspaper.com/2024/10/11/supreme-court-benin-bronzes-smithsonian-restitution-lawsuit"
+      }
+    ],
+    "museum": [
+      {
+        "name": "Bảo tàng Anh",
+        "city": "London",
+        "url": "https://www.britishmuseum.org/"
+      },
+      {
+        "name": "Bảo tàng Horniman",
+        "city": "London",
+        "url": "https://www.horniman.ac.uk/"
+      },
+      {
+        "name": "Bảo tàng Pitt Rivers",
+        "city": "Oxford",
+        "url": "https://prm.ox.ac.uk/"
+      }
+    ],
+    "life": {
+      "object": "đồ đồng Benin",
+      "text": "Phố Igun ở Benin City vẫn là nơi ở của phường đúc đồng, nghề mà nhiều sử gia cho là có từ đầu thế kỷ 15.[9] Thợ nặn lõi đất sét, phủ sáp ong lên để khắc hoa văn, bọc thêm một lớp đất có dây thép, rồi nung cho sáp chảy hết trước khi rót đồng.[9] Kim loại xưa là vòng manilla và thìa cũ.[9] Đến khoảng hai mươi năm trước, dạy nghề cho người ngoài dòng họ vẫn là điều cấm kỵ.[9] Năm 2026, phóng viên đếm được chưa tới 40 cửa hàng còn mở, và giá đồng thau đã tăng từ 500 lên gần 8.000 naira trong năm năm.[9] Khi giao xưởng, cha của thợ Omoruyi Otasowie dặn: \"Nếu nghề chết, đó là lỗi của con.\"[9]"
+    },
+    "updated": "2026-12-05",
+    "qid": "Q248101"
   }
 ]

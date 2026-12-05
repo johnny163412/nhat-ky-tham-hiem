@@ -492,6 +492,8 @@ label.chip { display: inline-block; cursor: pointer; }
 .mini-tl-here::after { content: ""; display: block; width: 13px; height: 13px; margin: 0 auto; border-radius: 50%; background: var(--rust); box-shadow: 0 0 0 3px var(--paper); }
 .mini-tl-here b { display: block; margin-bottom: 3px; font: 700 .9rem var(--serif); color: var(--rust); white-space: nowrap; }
 .mini-tl figcaption { margin-top: 44px; font: .9rem var(--hand); color: var(--ink-soft); text-align: center; }
+/* the three anchors sit closer than their labels are wide (even at full width), so the middle label drops a row */
+.mini-tl-anchor:nth-child(2) small { top: 50px; } .mini-tl figcaption { margin-top: 88px; }
 /* read next */
 .next-reads { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
 .next-reads a { display: grid; gap: 4px; text-decoration: none; color: var(--ink); }
